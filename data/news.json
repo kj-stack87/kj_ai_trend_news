@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T08:07:55.990Z",
+  "lastUpdated": "2026-12-01T15:58:49.627Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -80,6 +80,14 @@
       "description": "AI가 실제 업무와 서비스에 어떻게 들어가는지 보는 관점",
       "items": [
         {
+          "title": "How to catch AI privacy violations in data pipelines and agent workflows before release - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQZlZyOUk0T0xGNEc0Y01HLXV1anM5UXRKdjRfT3hiYkpGRjBVa0drc2VDNFhmYXJLaE1QVFVTREF2dVNhN0tRbDNxNHdESm1ETHhSeHlNUG5RS1lna21iMVNkVjhINWtCajdjRVZpanNCakdka2hxdlRkMlZ4c2liclR5b1NCZXJvZGl6SmxrRk1PZVU4MTEwYXd1ZHlSaG80UTBZY2FMYlVFdDhGcjBrVExWakxEaXNKdjdodTZUMU56RzlQTEpYQjNn?oc=5\" target=\"_blank\">How to catch AI privacy violations in data pipelines and agent workflows before release</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZlZyOUk0T0xGNEc0Y01HLXV1anM5UXRKdjRfT3hiYkpGRjBVa0drc2VDNFhmYXJLaE1QVFVTREF2dVNhN0tRbDNxNHdESm1ETHhSeHlNUG5RS1lna21iMVNkVjhINWtCajdjRVZpanNCakdka2hxdlRkMlZ4c2liclR5b1NCZXJvZGl6SmxrRk1PZVU4MTEwYXd1ZHlSaG80UTBZY2FMYlVFdDhGcjBrVExWakxEaXNKdjdodTZUMU56RzlQTEpYQjNn?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-11-30",
+          "views": "18.0K"
+        },
+        {
           "title": "Agentic apps push enterprise software beyond the system of record - TechCrunch",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzMyOTdHak9vN21GTjdVZzBfYVg5cVJQb2xzeHlMT3Qtb0Vod3J0cmtwbXpIX0N3Vm5uc2pGTWhrb3BGTWtYLTMyQ3d1b3VWdHNRdlBkNjVRZHU1QU9Vb2FfY1lkSzRobWI1QVRkUWtlRzJHVWU3TGZSX1UtcHlJTHZ6c1NGUHFKYXk1dWpDOHZnRWF1clZNQ3pvNnNFR2N6TnQ2MHdidw?oc=5\" target=\"_blank\">Agentic apps push enterprise software beyond the system of record</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzMyOTdHak9vN21GTjdVZzBfYVg5cVJQb2xzeHlMT3Qtb0Vod3J0cmtwbXpIX0N3Vm5uc2pGTWhrb3BGTWtYLTMyQ3d1b3VWdHNRdlBkNjVRZHU1QU9Vb2FfY1lkSzRobWI1QVRkUWtlRzJHVWU3TGZSX1UtcHlJTHZ6c1NGUHFKYXk1dWpDOHZnRWF1clZNQ3pvNnNFR2N6TnQ2MHdidw?oc=5",
@@ -88,19 +96,11 @@
           "views": "18.0K"
         },
         {
-          "title": "Korea to debut gov't-backed AI agents, heating up competition with Pickle - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFRpTnV0QjRvVF9Cc0FFNTI0WVRndER4WU5wMmRSMjBHc21HdTFVcVVGY19tc2lBOEFvV2xJVnI3NHBXamVDVHhsR2lWbGN4c1Jtc1p4VmFtTWFZTWlWb3lZMTlkcUJXaWVNOTgzX0RBeE11LVRqcGVyVzU4LUgxZ0V2cld0WmF6SFJMc0FXeWhvOHdoY1Z6QWJ3WFhTTnBBcmt2dE9VLWttSXZIc200dnpfZU5VbWdxOEh1ZVFQcXVkQ1Blak800gHMAUFVX3lxTE5lNXdLZ3ZNemY2bHZMRGFxRF9TZ21zQ0NOWGczU0xMU2dvN0ZPZGR1aDhnSFEtRWczSXRkdHBzUGpwVkZLOUpXNlVKcHlXMmhFV2tpRkhESkpRblJ6OXBTQmF5akZVTjFLX0RVU0VlYTlWVUJqaDQ1a2VGcVFmdHMwY3FXcFNycjIyMDlqNGZWQWtDdHhlNTQ1X2E5Z3dVaFlvWmkwdjVkaUYyVEdXWF9tcjNMdFF4RWE3Q3h0UXo4UzRoNWhBWVlJc2U1OQ?oc=5\" target=\"_blank\">Korea to debut gov't-backed AI agents, heating up competition with Pickle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFRpTnV0QjRvVF9Cc0FFNTI0WVRndER4WU5wMmRSMjBHc21HdTFVcVVGY19tc2lBOEFvV2xJVnI3NHBXamVDVHhsR2lWbGN4c1Jtc1p4VmFtTWFZTWlWb3lZMTlkcUJXaWVNOTgzX0RBeE11LVRqcGVyVzU4LUgxZ0V2cld0WmF6SFJMc0FXeWhvOHdoY1Z6QWJ3WFhTTnBBcmt2dE9VLWttSXZIc200dnpfZU5VbWdxOEh1ZVFQcXVkQ1Blak800gHMAUFVX3lxTE5lNXdLZ3ZNemY2bHZMRGFxRF9TZ21zQ0NOWGczU0xMU2dvN0ZPZGR1aDhnSFEtRWczSXRkdHBzUGpwVkZLOUpXNlVKcHlXMmhFV2tpRkhESkpRblJ6OXBTQmF5akZVTjFLX0RVU0VlYTlWVUJqaDQ1a2VGcVFmdHMwY3FXcFNycjIyMDlqNGZWQWtDdHhlNTQ1X2E5Z3dVaFlvWmkwdjVkaUYyVEdXWF9tcjNMdFF4RWE3Q3h0UXo4UzRoNWhBWVlJc2U1OQ?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-11-29",
-          "views": "13.0K"
-        },
-        {
-          "title": "AI agents could make Big Tech bigger - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQSlVmMFluYVJJX1NyVkw3RV9FZE5TYlRkbGYyTmZZYktOUGhmRktLdnVXQ24zM2c1RV8zZU92R0oxb3NGWW9SMEtvRVJOVDlkUXViWG5GbVpNamN1WWFBX1NKN2tfU2lmN1ZGcFhKbmdPNzVBNC1YMmFRSEE3ODFjVWVyVDR6WFR2YWpxOVdRWdIBjwFBVV95cUxQSlVmMFluYVJJX1NyVkw3RV9FZE5TYlRkbGYyTmZZYktOUGhmRktLdnVXQ24zM2c1RV8zZU92R0oxb3NGWW9SMEtvRVJOVDlkUXViWG5GbVpNamN1WWFBX1NKN2tfU2lmN1ZGcFhKbmdPNzVBNC1YMmFRSEE3ODFjVWVyVDR6WFR2YWpxOVdRWQ?oc=5\" target=\"_blank\">AI agents could make Big Tech bigger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSlVmMFluYVJJX1NyVkw3RV9FZE5TYlRkbGYyTmZZYktOUGhmRktLdnVXQ24zM2c1RV8zZU92R0oxb3NGWW9SMEtvRVJOVDlkUXViWG5GbVpNamN1WWFBX1NKN2tfU2lmN1ZGcFhKbmdPNzVBNC1YMmFRSEE3ODFjVWVyVDR6WFR2YWpxOVdRWdIBjwFBVV95cUxQSlVmMFluYVJJX1NyVkw3RV9FZE5TYlRkbGYyTmZZYktOUGhmRktLdnVXQ24zM2c1RV8zZU92R0oxb3NGWW9SMEtvRVJOVDlkUXViWG5GbVpNamN1WWFBX1NKN2tfU2lmN1ZGcFhKbmdPNzVBNC1YMmFRSEE3ODFjVWVyVDR6WFR2YWpxOVdRWQ?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-11-29",
+          "title": "AI Ticketing Agents Spark Fairness Concerns as Platforms Tighten Controls - ETNEWS",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WdHp0VWx5ZE1MUnFueUdGbGNGZU13NUdmS3A5UnVkSnR6Z0I5ak5XRlg1Tnlmc1ZFNjZ0Z3pNZXZQbkNzMWl0R2JFUUs?oc=5\" target=\"_blank\">AI Ticketing Agents Spark Fairness Concerns as Platforms Tighten Controls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WdHp0VWx5ZE1MUnFueUdGbGNGZU13NUdmS3A5UnVkSnR6Z0I5ak5XRlg1Tnlmc1ZFNjZ0Z3pNZXZQbkNzMWl0R2JFUUs?oc=5",
+          "source": "전자신문",
+          "publishedAt": "2026-12-01",
           "views": "13.0K"
         }
       ]
@@ -111,27 +111,27 @@
       "description": "규제, 책임, 신뢰, 저작권 같은 문제를 보는 관점",
       "items": [
         {
-          "title": "Fed policymakers at odds over causes of high inflation - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2Vtdjdia2xUaVF5bWxRSVlPUTZjc1JmWG9Uam1QSHpNcXZuREdQVmRyX2hkNEtMbWhFd1VFb3l6QVJGYkJHZlZXUDJLVlM4cDdDR0RSVTRPMmZaUHAtMlhtSDlQeFF4UGJadUhrQmhlaWlJT1cwSG9IRnF1cC1COEtKdTBsUWVsXzhkYWhUWHNKTjJsUVJuNw?oc=5\" target=\"_blank\">Fed policymakers at odds over causes of high inflation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2Vtdjdia2xUaVF5bWxRSVlPUTZjc1JmWG9Uam1QSHpNcXZuREdQVmRyX2hkNEtMbWhFd1VFb3l6QVJGYkJHZlZXUDJLVlM4cDdDR0RSVTRPMmZaUHAtMlhtSDlQeFF4UGJadUhrQmhlaWlJT1cwSG9IRnF1cC1COEtKdTBsUWVsXzhkYWhUWHNKTjJsUVJuNw?oc=5",
+          "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5\" target=\"_blank\">OpenAI asks Indian court to rule copyright law cannot cover overseas AI training</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-11-25",
+          "publishedAt": "2026-11-30",
           "views": "18.0K"
         },
         {
-          "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkFqaldSSEQwUkpqVmpDd0s4VWM3R1FZOXgtbjhqOFB3a0N1ZmZiNS1rQ3FURF9PTV84SndmdXNOdjVvTTJmQ2VrdlR1Q3dVc09YbjY0Ynh6Z3lwNmpOM3QzLWJhRUswZFVXaE5sR0lkQjlzY2x0NlJHVXFQWVNDZjJTalBuRmtFakNxclFBYWEwcHpJTHF2LWt2Z3pDNDdGX0o2dV9IeEVCcmMtUHJ1Mi16TUVoeUI4bldLeUpUTkRyVXFqWGNxT19lX3RJN0R5ZFdydnlBdi0wU2fSAeABQVVfeXFMUGF1Y1lWM0t5dndSSXJHaHh2M3VoejM4RzJjU1lpVWVVcFk0UFFtVnVSYXBTS2ktSE1uRlVzYWR0RlM1bmpOLW1iVWg0dVhFUXVkcDBzSVBzeWFZM3FzMkRVNmtLUEtpYTREQ0MxV1hHYVE2LVdEbFBJdWw3SEt4cnVDOW9XMWZXeFpGV0dxdGg2YklhMTItdURrZ3o3bGxRYUpWUWMyVXloY3NHTnFyY0pEcDVlNmtKVmwtN3lHZVRDUkNvajZfM0MtUzBEUmxHNFdEaTRwMzMzUFhVMklxU2M?oc=5\" target=\"_blank\">White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkFqaldSSEQwUkpqVmpDd0s4VWM3R1FZOXgtbjhqOFB3a0N1ZmZiNS1rQ3FURF9PTV84SndmdXNOdjVvTTJmQ2VrdlR1Q3dVc09YbjY0Ynh6Z3lwNmpOM3QzLWJhRUswZFVXaE5sR0lkQjlzY2x0NlJHVXFQWVNDZjJTalBuRmtFakNxclFBYWEwcHpJTHF2LWt2Z3pDNDdGX0o2dV9IeEVCcmMtUHJ1Mi16TUVoeUI4bldLeUpUTkRyVXFqWGNxT19lX3RJN0R5ZFdydnlBdi0wU2fSAeABQVVfeXFMUGF1Y1lWM0t5dndSSXJHaHh2M3VoejM4RzJjU1lpVWVVcFk0UFFtVnVSYXBTS2ktSE1uRlVzYWR0RlM1bmpOLW1iVWg0dVhFUXVkcDBzSVBzeWFZM3FzMkRVNmtLUEtpYTREQ0MxV1hHYVE2LVdEbFBJdWw3SEt4cnVDOW9XMWZXeFpGV0dxdGg2YklhMTItdURrZ3o3bGxRYUpWUWMyVXloY3NHTnFyY0pEcDVlNmtKVmwtN3lHZVRDUkNvajZfM0MtUzBEUmxHNFdEaTRwMzMzUFhVMklxU2M?oc=5",
+          "title": "Kim Jong-un calls China ties North Korea's 'top foreign policy priority' - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ1pIcm1PUDNaRDBqLTBvalhmR2xnMzU5UUQ3NU9yNU41d2FscEJIQVpfOGZzTVYyUlFKVzJ3RWJWV3pRQ0hOcWNyanJPY0ViT0lWV3lxdXh1cE5NM0hDcG9rUTRwMjEtTWs4cWQyTVBtNVZuTjZDZDJqa3RJSktMVVFIcXVxSlJsNHoyUTFQWEU1X3psa2xzdkFrajNhTFBCOEN6dnZsc3JlTEhQRlh3cDRZdWRIelRuMnBYRXA5ZXN5TUNmb1FsdGhWbnNBZ9IB0wFBVV95cUxNbDl1VVd1UnFrOWRieFJZZ2h1M2JXeFpHRVgwZmw5SGtaQjhHMEVTdUZBWGVWM2NVaDN6c1NXWk05SlFNNVNjVXlteUl5WnVHLW9rMWJ4TzRXVF9uakdWQ3VuMzJaaUIweWRRUXZJeTBhMlRCTnA1TFVxRzhuT3pXai04T2hac0tIdUtyRklKcG41bU4xNTh0c3RmTzMwclVJNTRnLWlEZmZVeWV3eDVKRlVCTDYybjZ4MEZtWG43UmRuc3RCM0hUcUxtclBuRVZkdHdR?oc=5\" target=\"_blank\">Kim Jong-un calls China ties North Korea's 'top foreign policy priority'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ1pIcm1PUDNaRDBqLTBvalhmR2xnMzU5UUQ3NU9yNU41d2FscEJIQVpfOGZzTVYyUlFKVzJ3RWJWV3pRQ0hOcWNyanJPY0ViT0lWV3lxdXh1cE5NM0hDcG9rUTRwMjEtTWs4cWQyTVBtNVZuTjZDZDJqa3RJSktMVVFIcXVxSlJsNHoyUTFQWEU1X3psa2xzdkFrajNhTFBCOEN6dnZsc3JlTEhQRlh3cDRZdWRIelRuMnBYRXA5ZXN5TUNmb1FsdGhWbnNBZ9IB0wFBVV95cUxNbDl1VVd1UnFrOWRieFJZZ2h1M2JXeFpHRVgwZmw5SGtaQjhHMEVTdUZBWGVWM2NVaDN6c1NXWk05SlFNNVNjVXlteUl5WnVHLW9rMWJ4TzRXVF9uakdWQ3VuMzJaaUIweWRRUXZJeTBhMlRCTnA1TFVxRzhuT3pXai04T2hac0tIdUtyRklKcG41bU4xNTh0c3RmTzMwclVJNTRnLWlEZmZVeWV3eDVKRlVCTDYybjZ4MEZtWG43UmRuc3RCM0hUcUxtclBuRVZkdHdR?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-11-30",
+          "publishedAt": "2026-12-01",
           "views": "13.0K"
         },
         {
-          "title": "Hyundai, Kia deliver 1st mass-produced MobED robot for radioactive waste site safety - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdW1VYTRTWjJPUllZemhiajdJWmJXZmg5UFc3RUxQQWcySHR5NFVUYWFkT2VsTW5xMEM1Um51ZkJwY2VUNlIxNWZOV3QxN1drZXNmZ1EwYmR6dXR0X002OVlOd1JMdXRPSUI2QUtSVmxVR0NHcTFxdFQwOXgtSFZKSjVZNWZub2VQVUZqNmpXNU42VENhUTlzSGJKcWliVkhrLWF4bE90WnNzeXprQlZMano2cHAxZlNIUWtNRmdRVDA1eUZDbE5Fd0tiSWNKZVpLeEtETEk3Z9IB3AFBVV95cUxPZXhoZkVNOXZ3bld6ZmNXY0stNktkMmMyOUN2ZlJHZXllUGFLSWxWbnpDdjFlNHhHczA0T3gxYVE3bTNCQkVkRzZ3cHRTYlhvTkEtRnJfeWdpZDFYQzdBUGY1ekp0dkd1amNqbDM1SkhrZGtzOVNzSzAwaDlKd1FSdkhad0JwY1QwdGJoVXB6bUFFTnZMTHMwT2hwaVRRVkhXWWtoeFo3UHV1eVdybmgydEJVZVRoZGFUUm1UaTE5STRZQ3o4WWlzd0VWOWtRbUFFbDRXVmhZV0Rtd0pD?oc=5\" target=\"_blank\">Hyundai, Kia deliver 1st mass-produced MobED robot for radioactive waste site safety</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdW1VYTRTWjJPUllZemhiajdJWmJXZmg5UFc3RUxQQWcySHR5NFVUYWFkT2VsTW5xMEM1Um51ZkJwY2VUNlIxNWZOV3QxN1drZXNmZ1EwYmR6dXR0X002OVlOd1JMdXRPSUI2QUtSVmxVR0NHcTFxdFQwOXgtSFZKSjVZNWZub2VQVUZqNmpXNU42VENhUTlzSGJKcWliVkhrLWF4bE90WnNzeXprQlZMano2cHAxZlNIUWtNRmdRVDA1eUZDbE5Fd0tiSWNKZVpLeEtETEk3Z9IB3AFBVV95cUxPZXhoZkVNOXZ3bld6ZmNXY0stNktkMmMyOUN2ZlJHZXllUGFLSWxWbnpDdjFlNHhHczA0T3gxYVE3bTNCQkVkRzZ3cHRTYlhvTkEtRnJfeWdpZDFYQzdBUGY1ekp0dkd1amNqbDM1SkhrZGtzOVNzSzAwaDlKd1FSdkhad0JwY1QwdGJoVXB6bUFFTnZMTHMwT2hwaVRRVkhXWWtoeFo3UHV1eVdybmgydEJVZVRoZGFUUm1UaTE5STRZQ3o4WWlzd0VWOWtRbUFFbDRXVmhZV0Rtd0pD?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-11-30",
+          "title": "China extends visa-free policy to end-2028 - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmYzcVU3cVZDQU5rV3dpWE9LaDY4SXpMX0FTdWMwTS0tcG5hdEZDNlV1VGhkUENiM2JUSl9KZnpCU3FVYjljSkR2X0JvWERnR3A4NXRJSi12RWdweFd1MUlIUDAyeU94RVZyV1VWNEtHblZUSk1tbFFNN1pJM1FLb0tPQXFNVmpkSzZwZGJ6R3VvYkpoSFNieVlB?oc=5\" target=\"_blank\">China extends visa-free policy to end-2028</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmYzcVU3cVZDQU5rV3dpWE9LaDY4SXpMX0FTdWMwTS0tcG5hdEZDNlV1VGhkUENiM2JUSl9KZnpCU3FVYjljSkR2X0JvWERnR3A4NXRJSi12RWdweFd1MUlIUDAyeU94RVZyV1VWNEtHblZUSk1tbFFNN1pJM1FLb0tPQXFNVmpkSzZwZGJ6R3VvYkpoSFNieVlB?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-01",
           "views": "13.0K"
         }
       ]
@@ -142,6 +142,14 @@
       "description": "투자, 고용, 생산성, 산업 구조 변화를 보는 관점",
       "items": [
         {
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDVRczNhTmltRjZjbW41SUdLYjVHYURBWnoxeWJHYmZ1NjRGT2FUU3p5UXo5SG8wSElfWUpEWEh4dGlFeHN6Slp1ekxILXNQMjhMeEdLLURTZ0hoOTczZ0Y3QlF3ZFN5U05YUnN0Q0pieE9TckdIT2pkTGZTYXgwakY2aHcxdmJ3d3ZSaFBtOEl3c1ltR1l0cmVZNzc4MklTckNYRy1XN3ZFQVcxRk4yMkJpajREalZvLWZlTjNXZw?oc=5\" target=\"_blank\">AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDVRczNhTmltRjZjbW41SUdLYjVHYURBWnoxeWJHYmZ1NjRGT2FUU3p5UXo5SG8wSElfWUpEWEh4dGlFeHN6Slp1ekxILXNQMjhMeEdLLURTZ0hoOTczZ0Y3QlF3ZFN5U05YUnN0Q0pieE9TckdIT2pkTGZTYXgwakY2aHcxdmJ3d3ZSaFBtOEl3c1ltR1l0cmVZNzc4MklTckNYRy1XN3ZFQVcxRk4yMkJpajREalZvLWZlTjNXZw?oc=5",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-01",
+          "views": "18.0K"
+        },
+        {
           "title": "Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next tests - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWRTQ0tlUW54X0tjS2R6bWdzblVkUnZ5VnBCa2NjWkd5Q2xIWUh0MUFWVW4weVlRTTBpbDhFWTFsbmYwc2NqOERDdGxTZmpHTzdHRVk2b2o5U0RZYm1WMXZhaEJMRXFrQmxKaUViQXNNdE1XZ3RTT05VbmxqX3BYOXNONGFkMVFTU1VLVVRjTzdfUTloYnhJaVpsWS1YMV9FVGlmeUdYRmk0clkzM3FhQjZuUnRfYXdZRnVHdTE2Smo1V2M?oc=5\" target=\"_blank\">Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next tests</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWRTQ0tlUW54X0tjS2R6bWdzblVkUnZ5VnBCa2NjWkd5Q2xIWUh0MUFWVW4weVlRTTBpbDhFWTFsbmYwc2NqOERDdGxTZmpHTzdHRVk2b2o5U0RZYm1WMXZhaEJMRXFrQmxKaUViQXNNdE1XZ3RTT05VbmxqX3BYOXNONGFkMVFTU1VLVVRjTzdfUTloYnhJaVpsWS1YMV9FVGlmeUdYRmk0clkzM3FhQjZuUnRfYXdZRnVHdTE2Smo1V2M?oc=5",
@@ -150,19 +158,11 @@
           "views": "18.0K"
         },
         {
-          "title": "Stock market turmoil, rising borrowing costs weigh on Lee's approval rating - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFdmUWxQU3hlNkNDUzFQZ3YxV0Z0NHZfVml4NW5WQk1mbDR6NGk1Um9aYTVDcWJyNXdmR3h4RGotTVhzNjJRUC1DOExrQkZ6cWwxbm1feUR0RVcxQ3dHQ2JMeHZWMkF2a2xfUEoxNU5qckdEWm9ad1ltZE81OC1yemxCNkdndklwa0VlM0FsVkNOSno4d2FqRk1hc3YxMGZEaUgzaV82QXZ0RVcxYlNULVlDQUZDa0hzTkpr0gHAAUFVX3lxTE9sTi1MU3JDbzdCOFVOa2w2XzBsQ3ZFV21paVhkTU5iZHVFbk9wazRSNWh1NUhsNnBYVEhmMldlNDRtOFBfMzU5YmQxRDBxQ2MxSUsxd1JvM25NdFdBWWJVMWs5WFcxbHlhNGNWSmI4NjBrdnZaRE5XSlhSeldvbzFheDduVWwwNHQ4aUxoY2NobzVwdFZ5aDliNF9VcGF2QzNvc3pmUHR2b3ZMRDlwbWl6aGNCU0gwd1U1aUpRTnRjRA?oc=5\" target=\"_blank\">Stock market turmoil, rising borrowing costs weigh on Lee's approval rating</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFdmUWxQU3hlNkNDUzFQZ3YxV0Z0NHZfVml4NW5WQk1mbDR6NGk1Um9aYTVDcWJyNXdmR3h4RGotTVhzNjJRUC1DOExrQkZ6cWwxbm1feUR0RVcxQ3dHQ2JMeHZWMkF2a2xfUEoxNU5qckdEWm9ad1ltZE81OC1yemxCNkdndklwa0VlM0FsVkNOSno4d2FqRk1hc3YxMGZEaUgzaV82QXZ0RVcxYlNULVlDQUZDa0hzTkpr0gHAAUFVX3lxTE9sTi1MU3JDbzdCOFVOa2w2XzBsQ3ZFV21paVhkTU5iZHVFbk9wazRSNWh1NUhsNnBYVEhmMldlNDRtOFBfMzU5YmQxRDBxQ2MxSUsxd1JvM25NdFdBWWJVMWs5WFcxbHlhNGNWSmI4NjBrdnZaRE5XSlhSeldvbzFheDduVWwwNHQ4aUxoY2NobzVwdFZ5aDliNF9VcGF2QzNvc3pmUHR2b3ZMRDlwbWl6aGNCU0gwd1U1aUpRTnRjRA?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-11-30",
-          "views": "13.0K"
-        },
-        {
-          "title": "Gold poised for third monthly decline; US jobs data in focus - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5\" target=\"_blank\">Gold poised for third monthly decline; US jobs data in focus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-11-30",
+          "title": "South Korea to Activate, Expand KRW10.76 Trillion Stock Market Stabilization Fund - ETNEWS",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2Rm16MFdCU2F1NDVuaXRQN1VkbDMyOGtXZEl3cDY2Q3h5Z2ZIU3dQNjM1aEdGSjRfUmJxbWZzNVJmRGtiTjBaRHl4aTE?oc=5\" target=\"_blank\">South Korea to Activate, Expand KRW10.76 Trillion Stock Market Stabilization Fund</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2Rm16MFdCU2F1NDVuaXRQN1VkbDMyOGtXZEl3cDY2Q3h5Z2ZIU3dQNjM1aEdGSjRfUmJxbWZzNVJmRGtiTjBaRHl4aTE?oc=5",
+          "source": "전자신문",
+          "publishedAt": "2026-12-01",
           "views": "13.0K"
         }
       ]
@@ -181,19 +181,19 @@
           "views": "18.0K"
         },
         {
-          "title": "Non-Developer Designs AI…Innovating Manufacturing Sites - ETNEWS",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IdFdZZy01cVluRnpJTS0zY25wY0Z4QXdyNExFVzVQUVdZS01tSlNNT1lPMUdWamRjWUZNLUlXenNPdWFDQUJQOFV3djU?oc=5\" target=\"_blank\">Non-Developer Designs AI…Innovating Manufacturing Sites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IdFdZZy01cVluRnpJTS0zY25wY0Z4QXdyNExFVzVQUVdZS01tSlNNT1lPMUdWamRjWUZNLUlXenNPdWFDQUJQOFV3djU?oc=5",
-          "source": "전자신문",
-          "publishedAt": "2026-11-30",
+          "title": "Over half of Korea's game industry workers think AI could threaten job security: survey - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPemZoZTB0RU5YdDlJRThCcmdmM2tFRTQ0RWh3TlM0dy1ZRzh5LS1CZE1UZUpCajg1cTVlelZMTG80bGgyYlFOTzhQZ2s2X2t4dVlxNWZYVlZRLS1US0ZwaHFIZU5mNmd1aGlRQUItRnJvckxRbmVTaUxWTlZJcmZkcW50OUU2UFFqRnpuR1FwZnRXVUZGVXVDaE96TWNaWm5sb2RWcFg5SHBUVklvU09GOThNRmtjakpTQ3JYckhST1o0emdhcDdUM2hRc3luQ0XSAdQBQVVfeXFMT3BJSEVsYktxcWhPc0JTNk5CZndKTTNMX0lZNmlCM0VKSXkwTWNVbFpBbWdmZWU0Q0h1eEE0TnVDc1gxUUJHV2huc2N0NFdEVjBYUEhVZEViNzJ5SUtfNnBDOGVPNThhNTQ2YVJCMi1fVDF3MF9UajBCYmJnaUEzb01MSk9TSFpJaGpZdEtqd0sxTkFmNlN2NHJyWHAwMkpaYXFhM2t5WU5vb1oyeDIwdm1FZmFQSVJFR0dUaC00bjFYOWJ5VlZaQ0VnXzdFdnNXZjctcG0?oc=5\" target=\"_blank\">Over half of Korea's game industry workers think AI could threaten job security: survey</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPemZoZTB0RU5YdDlJRThCcmdmM2tFRTQ0RWh3TlM0dy1ZRzh5LS1CZE1UZUpCajg1cTVlelZMTG80bGgyYlFOTzhQZ2s2X2t4dVlxNWZYVlZRLS1US0ZwaHFIZU5mNmd1aGlRQUItRnJvckxRbmVTaUxWTlZJcmZkcW50OUU2UFFqRnpuR1FwZnRXVUZGVXVDaE96TWNaWm5sb2RWcFg5SHBUVklvU09GOThNRmtjakpTQ3JYckhST1o0emdhcDdUM2hRc3luQ0XSAdQBQVVfeXFMT3BJSEVsYktxcWhPc0JTNk5CZndKTTNMX0lZNmlCM0VKSXkwTWNVbFpBbWdmZWU0Q0h1eEE0TnVDc1gxUUJHV2huc2N0NFdEVjBYUEhVZEViNzJ5SUtfNnBDOGVPNThhNTQ2YVJCMi1fVDF3MF9UajBCYmJnaUEzb01MSk9TSFpJaGpZdEtqd0sxTkFmNlN2NHJyWHAwMkpaYXFhM2t5WU5vb1oyeDIwdm1FZmFQSVJFR0dUaC00bjFYOWJ5VlZaQ0VnXzdFdnNXZjctcG0?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-01",
           "views": "13.0K"
         },
         {
-          "title": "President defends state backing for chip industry against US tariff scheme - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPQXBaWGRpaFNoaUJ3UFdjSHpqSHVWTjRTdm9aYXNRNGozd1p1TG5HeXhpR0VRcFBXamY1Y09NemR6NlJXRnh1YW5LYjV5Tl9aQUhpWUptbF94Q2ZtLWU3bEpYQVJ6NFRqVDEyRHRheElhcmRCUXhmWGZiNUtjbzNnd0RBNHctRmdnM0Q3X1I3WGU3bm5LeDEzOXE4VGxmWFRWRzR6aXNRRUxIbDB2eVJtSTNab01ydG9CT2lsbVJ3cURXZkkwZlRQVXJMUE3SAdIBQVVfeXFMUDdhckN4ZzE3SWdSOU5ZY2RUSmVfXy1mOUMxXzY1ZzBhc2taZnZVa21MSFhvR25VdTUzZk85dEV6bXFYallIRlVkbjlMY243Mlpld3pEQk1HUzBkUmZlX1JJMWplZlJ4N3RIRVFDX2pfMlI2RGVTeV9Cckt0LTRoYk5SVTJBVkdLaGp3b0haVWxjakpSSDVrQnVZaWI4LUI3SnZ0aFNOcmhFTlJaaTVwMUZiSDVqQzJ3ekVwVllyWWt6VXYwY2ozYmNqcFpSR0lNVmFR?oc=5\" target=\"_blank\">President defends state backing for chip industry against US tariff scheme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQXBaWGRpaFNoaUJ3UFdjSHpqSHVWTjRTdm9aYXNRNGozd1p1TG5HeXhpR0VRcFBXamY1Y09NemR6NlJXRnh1YW5LYjV5Tl9aQUhpWUptbF94Q2ZtLWU3bEpYQVJ6NFRqVDEyRHRheElhcmRCUXhmWGZiNUtjbzNnd0RBNHctRmdnM0Q3X1I3WGU3bm5LeDEzOXE4VGxmWFRWRzR6aXNRRUxIbDB2eVJtSTNab01ydG9CT2lsbVJ3cURXZkkwZlRQVXJMUE3SAdIBQVVfeXFMUDdhckN4ZzE3SWdSOU5ZY2RUSmVfXy1mOUMxXzY1ZzBhc2taZnZVa21MSFhvR25VdTUzZk85dEV6bXFYallIRlVkbjlMY243Mlpld3pEQk1HUzBkUmZlX1JJMWplZlJ4N3RIRVFDX2pfMlI2RGVTeV9Cckt0LTRoYk5SVTJBVkdLaGp3b0haVWxjakpSSDVrQnVZaWI4LUI3SnZ0aFNOcmhFTlJaaTVwMUZiSDVqQzJ3ekVwVllyWWt6VXYwY2ozYmNqcFpSR0lNVmFR?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-11-29",
+          "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXpwNGhuSV9ZM3M0Y2piOWVQblA2enVjclVRall3dE5uLV9TbUV0SThZcW9Za3VSaHRBblJ5WXNqU3UxdUZNaVp2UDRyQWNYeGtZNjFnTWxKd2RwYjhTWE50NGp1N2ZhMjhMb0YzVjdHMVZXRmxTdzVYN29KNUZHb1RnTDIwMjRDUUxkeTFkZ2ZPcVh5Rmw4N0ZpZEZ6ZFpVb052NVYwTmdyRzlzcFpZMzUzejhCX3l5STN1ZE1nVjJ4RTg5?oc=5\" target=\"_blank\">Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXpwNGhuSV9ZM3M0Y2piOWVQblA2enVjclVRall3dE5uLV9TbUV0SThZcW9Za3VSaHRBblJ5WXNqU3UxdUZNaVp2UDRyQWNYeGtZNjFnTWxKd2RwYjhTWE50NGp1N2ZhMjhMb0YzVjdHMVZXRmxTdzVYN29KNUZHb1RnTDIwMjRDUUxkeTFkZ2ZPcVh5Rmw4N0ZpZEZ6ZFpVb052NVYwTmdyRzlzcFpZMzUzejhCX3l5STN1ZE1nVjJ4RTg5?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-01",
           "views": "13.0K"
         }
       ]
