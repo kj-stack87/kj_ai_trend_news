@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T21:35:53.292Z",
+  "lastUpdated": "2026-12-04T01:01:28.233Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,6 +49,14 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
+          "title": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPUC01UEc3c0lPMWZtbkxxOTg1WGxnS05oeWppaG9YTEhIYXNCUWdoZkM1MENWVHRRb1laMzNraS1STTlGbzVWMWwyQmdnZkVHOWJHYVhfNWRmc29vM3NpMTltUFZXTm80R256S3dHUXVvSE56a3ktenl0b3hGaDUwejhHSmV3bFFGdDFsTlpYNTB2UFA2cHp1WHJzazhzSTlKcmp6WkdwZGFCbS13Y1lBNm50dFpqWlRYMUdYNmNhRV9VS0dUVWp2ZzZIaw?oc=5\" target=\"_blank\">MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUC01UEc3c0lPMWZtbkxxOTg1WGxnS05oeWppaG9YTEhIYXNCUWdoZkM1MENWVHRRb1laMzNraS1STTlGbzVWMWwyQmdnZkVHOWJHYVhfNWRmc29vM3NpMTltUFZXTm80R256S3dHUXVvSE56a3ktenl0b3hGaDUwejhHSmV3bFFGdDFsTlpYNTB2UFA2cHp1WHJzazhzSTlKcmp6WkdwZGFCbS13Y1lBNm50dFpqWlRYMUdYNmNhRV9VS0dUVWp2ZzZIaw?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-03",
+          "views": "18.0K"
+        },
+        {
           "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x - VentureBeat",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5\" target=\"_blank\">Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5",
@@ -63,14 +71,6 @@
           "source": "The Korea Times",
           "publishedAt": "2026-12-01",
           "views": "18.0K"
-        },
-        {
-          "title": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHJOaVZ2M1RObjhTdlc4dzJ6eFJDRlRwejM2cF9rWkItMVN6bHZhVUtOZ2UycldsMWZYZXgtTVdIcTk2MkgtcG1YdkVUSmRHd3p6YXhfdFQzVVl6bTlRZmppZDExQUUtZnhpcHZZNlJ0TmxIdkdiTGhfVkdud1EwS3BSV0N6d3FoZGhPN3hWbEFvVDNJS1RONU5leUJpMTJycl9mU0JQdlBRSHEzck82ME5MN1IzemRMNkNVZVo1MG9HbmxNQXBqSG51UzNDX1RnMHVVTA?oc=5\" target=\"_blank\">Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHJOaVZ2M1RObjhTdlc4dzJ6eFJDRlRwejM2cF9rWkItMVN6bHZhVUtOZ2UycldsMWZYZXgtTVdIcTk2MkgtcG1YdkVUSmRHd3p6YXhfdFQzVVl6bTlRZmppZDExQUUtZnhpcHZZNlJ0TmxIdkdiTGhfVkdud1EwS3BSV0N6d3FoZGhPN3hWbEFvVDNJS1RONU5leUJpMTJycl9mU0JQdlBRSHEzck82ME5MN1IzemRMNkNVZVo1MG9HbmxNQXBqSG51UzNDX1RnMHVVTA?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-01",
-          "views": "18.0K"
         }
       ]
     },
@@ -79,6 +79,14 @@
       "hashtag": "#활용사례",
       "description": "AI가 실제 업무와 서비스에 어떻게 들어가는지 보는 관점",
       "items": [
+        {
+          "title": "INT21 deploys AI agent swarms for enterprise threat response - AI News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5\" target=\"_blank\">INT21 deploys AI agent swarms for enterprise threat response</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI News</font>",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5",
+          "source": "AI News",
+          "publishedAt": "2026-12-03",
+          "views": "18.0K"
+        },
         {
           "title": "Why vertical AI platforms are gaining ground in enterprise adoption - VentureBeat",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOLUJpcTQ2V1NTTVRXbmRPU0t2d1A1eWRrVzR1bnItb3NvZzM2ZHVhTW5YSzNlODdGQ0FhTVUzQXdXdVR5dFBJRXRiclFCZWdjNlJibzk2OUhLOGI4UnNuVEZQTzA5VHdpczlGakMzbmRlVVhwSFpOQkFwQWNEbFZoaU8tUlRlTnRwdk5pdWJtaTRjaDVWRUp3Vm03S3RPeEFqV1E?oc=5\" target=\"_blank\">Why vertical AI platforms are gaining ground in enterprise adoption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
@@ -94,14 +102,6 @@
           "source": "VentureBeat AI",
           "publishedAt": "2026-11-30",
           "views": "18.0K"
-        },
-        {
-          "title": "Agentic apps push enterprise software beyond the system of record - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzMyOTdHak9vN21GTjdVZzBfYVg5cVJQb2xzeHlMT3Qtb0Vod3J0cmtwbXpIX0N3Vm5uc2pGTWhrb3BGTWtYLTMyQ3d1b3VWdHNRdlBkNjVRZHU1QU9Vb2FfY1lkSzRobWI1QVRkUWtlRzJHVWU3TGZSX1UtcHlJTHZ6c1NGUHFKYXk1dWpDOHZnRWF1clZNQ3pvNnNFR2N6TnQ2MHdidw?oc=5\" target=\"_blank\">Agentic apps push enterprise software beyond the system of record</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzMyOTdHak9vN21GTjdVZzBfYVg5cVJQb2xzeHlMT3Qtb0Vod3J0cmtwbXpIX0N3Vm5uc2pGTWhrb3BGTWtYLTMyQ3d1b3VWdHNRdlBkNjVRZHU1QU9Vb2FfY1lkSzRobWI1QVRkUWtlRzJHVWU3TGZSX1UtcHlJTHZ6c1NGUHFKYXk1dWpDOHZnRWF1clZNQ3pvNnNFR2N6TnQ2MHdidw?oc=5",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-11-27",
-          "views": "18.0K"
         }
       ]
     },
@@ -111,27 +111,27 @@
       "description": "규제, 책임, 신뢰, 저작권 같은 문제를 보는 관점",
       "items": [
         {
-          "title": "UNICEF chief warns on AI risks for children, calls for regulation - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNWU4wWkZIdFBGY1EtZUpvUXFkdmhmTUhoRTNVdk9GeVdyR3ZzYllqQ3Zjcll2c3VoN3U0aTVpTXBFNzY2MWhiS3EzekVKZkFKaHVTR09BOElCRWRvUFU0eVVJNzdzOWVac2RvdlRkN3NGSV9LRTdqZXRNVU9xemhPZGVTcmRmdGVWTTFkUnBMeEFxQng0aG8ybGVweHhnZkQwTDFPMGNVSjhDc3VTbkRZbUJR?oc=5\" target=\"_blank\">UNICEF chief warns on AI risks for children, calls for regulation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWU4wWkZIdFBGY1EtZUpvUXFkdmhmTUhoRTNVdk9GeVdyR3ZzYllqQ3Zjcll2c3VoN3U0aTVpTXBFNzY2MWhiS3EzekVKZkFKaHVTR09BOElCRWRvUFU0eVVJNzdzOWVac2RvdlRkN3NGSV9LRTdqZXRNVU9xemhPZGVTcmRmdGVWTTFkUnBMeEFxQng0aG8ybGVweHhnZkQwTDFPMGNVSjhDc3VTbkRZbUJR?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-01",
-          "views": "18.0K"
+          "title": "Rights commission apologizes for recommendation on Yoon's right to defense in martial law trial - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxORlZnTTI0RElQMk55UzlKUy1iMHhtZUxjNTkyRzdDNUlxdUEwLUZXVW03X3BYWmJDRmJTTkJkMmNJNUlyZGVqOHkxV1ZmWG96aXVDeGZYNHU1NjFFeldmVjlOdnZTY2ZvMlR5dm02ZHZ2V3lHUEdPVHlfMUtkQmMyTG1oMnVWRHVUbW1oVHhxMzNzVmFJVUQ1elQyTXRTZE1rYzBja2sta0RjbGZtZFdOVTFRMUlzdUFEYmd6Z29zeGI2TXlRZy1mOGU2TDdNNTZvakJVOEVZVjhMb2pWNllRU0kxdlNVQdIB6wFBVV95cUxONXBYT2xJNVJYLWQ5TFM1NlBZR0ViTzVpaDhPX3NZaHUtY2tYazRKYXJZcjlkbnlSdGFzdGVnVm1DcHlXUkRrSFFpM1RORHZ1RFY0SFV5NWJFWEV5Q3pmYW52WVpELWpvQ0xoVHRJYnF3T0lEei1TbW9KMmhIdzV1SEdoSjhVQlZDaU9FWG9hbk1IMDVKV2N0cDVMa0duY2Z4R0NUTmZHUVhJT0hTZnphOGJtc0FxNEthX3BOMENKaGI4TXp1OElOTXlQZmVoYkl0c3NBSlVDWjkxRC1oaGthOUdvYlplMDA5YUZj?oc=5\" target=\"_blank\">Rights commission apologizes for recommendation on Yoon's right to defense in martial law trial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORlZnTTI0RElQMk55UzlKUy1iMHhtZUxjNTkyRzdDNUlxdUEwLUZXVW03X3BYWmJDRmJTTkJkMmNJNUlyZGVqOHkxV1ZmWG96aXVDeGZYNHU1NjFFeldmVjlOdnZTY2ZvMlR5dm02ZHZ2V3lHUEdPVHlfMUtkQmMyTG1oMnVWRHVUbW1oVHhxMzNzVmFJVUQ1elQyTXRTZE1rYzBja2sta0RjbGZtZFdOVTFRMUlzdUFEYmd6Z29zeGI2TXlRZy1mOGU2TDdNNTZvakJVOEVZVjhMb2pWNllRU0kxdlNVQdIB6wFBVV95cUxONXBYT2xJNVJYLWQ5TFM1NlBZR0ViTzVpaDhPX3NZaHUtY2tYazRKYXJZcjlkbnlSdGFzdGVnVm1DcHlXUkRrSFFpM1RORHZ1RFY0SFV5NWJFWEV5Q3pmYW52WVpELWpvQ0xoVHRJYnF3T0lEei1TbW9KMmhIdzV1SEdoSjhVQlZDaU9FWG9hbk1IMDVKV2N0cDVMa0duY2Z4R0NUTmZHUVhJT0hTZnphOGJtc0FxNEthX3BOMENKaGI4TXp1OElOTXlQZmVoYkl0c3NBSlVDWjkxRC1oaGthOUdvYlplMDA5YUZj?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-03",
+          "views": "13.0K"
         },
         {
-          "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5\" target=\"_blank\">OpenAI asks Indian court to rule copyright law cannot cover overseas AI training</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-11-30",
-          "views": "18.0K"
+          "title": "Lee vows sweeping social reforms, eradication of injustices on martial law anniv. - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUZLMXBsLVF2T2w5dFNrX000SmJLYVQ2bEd2WkE3WVpwa056alNaaUJVQmJiUUltNU5lMzd6dlUtYnh3M2tRNklIaWYwajJRVFA3bFZFYXFjTVpGUFNHbXM2WHVBaFpjV0ZWMlhYSGxhTE9WTnJ0OHgzZkJuTG5XOUhjUndfYXhOSUtRY3dhaUg1djBVTU8zRWJySFJXWWZ6WFpIaVZvaldXSXZIMXlxVU8zNmJueUs0ZjU0b0dPdEhONHFFOU00LW1RMzRpWjJiSllV0gHYAUFVX3lxTE9DV3RZOUVES3B2Sl9KNlhEenFmOUNJSVJ6MERzeWdSMi1XaEZGREFOLVZrbVAzaHR6WmlTXzl5OGlYNlhUWjRiZmprNWRNMHZpaEd3a3JCRmpxWENiTGdPS3AyWWFNNkNCdE50aFEtbWJiUkdvX21TM0lwQklNWi1BZ1hBSnVJcEh6cWZJdVlzSUpvc01CTEJ5Umw1LVQ2QTBfdC02RHItRHZ1YTV0WURod01RQU9IeUV6SVhvbnprNV91cTJ1UWpDckZWQU5oQlZFM2R5QnNIdQ?oc=5\" target=\"_blank\">Lee vows sweeping social reforms, eradication of injustices on martial law anniv.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUZLMXBsLVF2T2w5dFNrX000SmJLYVQ2bEd2WkE3WVpwa056alNaaUJVQmJiUUltNU5lMzd6dlUtYnh3M2tRNklIaWYwajJRVFA3bFZFYXFjTVpGUFNHbXM2WHVBaFpjV0ZWMlhYSGxhTE9WTnJ0OHgzZkJuTG5XOUhjUndfYXhOSUtRY3dhaUg1djBVTU8zRWJySFJXWWZ6WFpIaVZvaldXSXZIMXlxVU8zNmJueUs0ZjU0b0dPdEhONHFFOU00LW1RMzRpWjJiSllV0gHYAUFVX3lxTE9DV3RZOUVES3B2Sl9KNlhEenFmOUNJSVJ6MERzeWdSMi1XaEZGREFOLVZrbVAzaHR6WmlTXzl5OGlYNlhUWjRiZmprNWRNMHZpaEd3a3JCRmpxWENiTGdPS3AyWWFNNkNCdE50aFEtbWJiUkdvX21TM0lwQklNWi1BZ1hBSnVJcEh6cWZJdVlzSUpvc01CTEJ5Umw1LVQ2QTBfdC02RHItRHZ1YTV0WURod01RQU9IeUV6SVhvbnprNV91cTJ1UWpDckZWQU5oQlZFM2R5QnNIdQ?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-03",
+          "views": "13.0K"
         },
         {
-          "title": "OpenAI, Anthropic Warn of AI Risks and Loss of Control - ETNEWS",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kNWhHbW5MWVM4bFU5Z1ROR2ZET0FnVjAtMFU5OWRULVlCYXdNeV9NajlPbjVOMHl3bTdvTGxUazdMcUVsZzJKLU8zTDI?oc=5\" target=\"_blank\">OpenAI, Anthropic Warn of AI Risks and Loss of Control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kNWhHbW5MWVM4bFU5Z1ROR2ZET0FnVjAtMFU5OWRULVlCYXdNeV9NajlPbjVOMHl3bTdvTGxUazdMcUVsZzJKLU8zTDI?oc=5",
-          "source": "전자신문",
-          "publishedAt": "2026-12-02",
+          "title": "Rival parties trade barbs on 2nd anniv. of martial law declaration - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2lxNkM0QkVlTkljN2JKQTVBZWNLVU4tNU52NlFMRVR0LWtOUU11ZkJhSWduN2cyelBkUWtSN2FONHBYckgydFZLUDFlbndmQzBIV1N2WW9WbjBubElpdUFrWms0REVkWEdLRDBKa3B5SGJTT1hiUHM3VXBMYWNtS1NmMUs2U3h2N3pFb1h3amVwMHhETkJrODFmeEdyVHU2MUVqUGhB0gG6AUFVX3lxTE1vQmRQX05IM09QS0NZOV9sejROdlhiNUdIR3oyckdRa1RHUjM1cVBlaTlrSF9aZ1RuOHJMcDdkNnJScXFmeDVQTjg1Z1QtanpEazUyNHZXRnFSYWpPMDZUa0h2RmxWYU9VUGw0UFNDaUszXzNGb0tGQl9mU0JpRGtJQUJtTFRIaWE1TmRsRC1Vb013SGg0cHU1YVl2dElsYnA4UnZYM3JXN0tZQlpnTTlFMGJxQW5PaFhzQQ?oc=5\" target=\"_blank\">Rival parties trade barbs on 2nd anniv. of martial law declaration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2lxNkM0QkVlTkljN2JKQTVBZWNLVU4tNU52NlFMRVR0LWtOUU11ZkJhSWduN2cyelBkUWtSN2FONHBYckgydFZLUDFlbndmQzBIV1N2WW9WbjBubElpdUFrWms0REVkWEdLRDBKa3B5SGJTT1hiUHM3VXBMYWNtS1NmMUs2U3h2N3pFb1h3amVwMHhETkJrODFmeEdyVHU2MUVqUGhB0gG6AUFVX3lxTE1vQmRQX05IM09QS0NZOV9sejROdlhiNUdIR3oyckdRa1RHUjM1cVBlaTlrSF9aZ1RuOHJMcDdkNnJScXFmeDVQTjg1Z1QtanpEazUyNHZXRnFSYWpPMDZUa0h2RmxWYU9VUGw0UFNDaUszXzNGb0tGQl9mU0JpRGtJQUJtTFRIaWE1TmRsRC1Vb013SGg0cHU1YVl2dElsYnA4UnZYM3JXN0tZQlpnTTlFMGJxQW5PaFhzQQ?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-03",
           "views": "13.0K"
         }
       ]
@@ -142,6 +142,14 @@
       "description": "투자, 고용, 생산성, 산업 구조 변화를 보는 관점",
       "items": [
         {
+          "title": "AI startup Cognition valued at $78 billion in $3 billion funding round - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5\" target=\"_blank\">AI startup Cognition valued at $78 billion in $3 billion funding round</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-03",
+          "views": "18.0K"
+        },
+        {
           "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst - TechCrunch",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDVRczNhTmltRjZjbW41SUdLYjVHYURBWnoxeWJHYmZ1NjRGT2FUU3p5UXo5SG8wSElfWUpEWEh4dGlFeHN6Slp1ekxILXNQMjhMeEdLLURTZ0hoOTczZ0Y3QlF3ZFN5U05YUnN0Q0pieE9TckdIT2pkTGZTYXgwakY2aHcxdmJ3d3ZSaFBtOEl3c1ltR1l0cmVZNzc4MklTckNYRy1XN3ZFQVcxRk4yMkJpajREalZvLWZlTjNXZw?oc=5\" target=\"_blank\">AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDVRczNhTmltRjZjbW41SUdLYjVHYURBWnoxeWJHYmZ1NjRGT2FUU3p5UXo5SG8wSElfWUpEWEh4dGlFeHN6Slp1ekxILXNQMjhMeEdLLURTZ0hoOTczZ0Y3QlF3ZFN5U05YUnN0Q0pieE9TckdIT2pkTGZTYXgwakY2aHcxdmJ3d3ZSaFBtOEl3c1ltR1l0cmVZNzc4MklTckNYRy1XN3ZFQVcxRk4yMkJpajREalZvLWZlTjNXZw?oc=5",
@@ -150,19 +158,11 @@
           "views": "18.0K"
         },
         {
-          "title": "Much of Wall Street rises, but Nvidia's drop helps keep US stock market mixed - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQU9sYWtpblRTd3dNdkVCOTZoelgyWm5BcjhrZ3F0ZVJGUmFCTXFwMDhCVlpweEk3dUZaTU51RF9QYjM5Mk5VV042TmxpdXI4bnNPN0h0OG1Zc2xjVHNfelNZV0k2enVNdXZQUTFSYmIxb19ZNXMwSGk4aWhpY0s0dEZxOHlDdE5vaDFtNkZCVWhCUl9jMjJGZEZLSUpGZEkwY3pqSFBrYy02eUx2SzdsdVZKM01WdExoZjNF0gHAAUFVX3lxTE9Mc2dRZnVsTWY5T2l6RW51WG9wNDdRVFVPVVZhZDJWMm1OaWdRemhQMVFaSzlsWGdURTBCdkxtc3BNMzZCVl8zSUNSbmNsRkNBX3I5QWJHYndrcDBLVFVnZUpMeENURXpnUkluZHQ1a3Z2UlZBRldVT1N1Yl9ERmxiTVo3cENYdnRoTFdZTS1WOTlTUzZhSndoWU9DNkdValAyVGFsR2YzZnBfS2w2aVFzTFQxT25Cb1NoV2ItUlZsNg?oc=5\" target=\"_blank\">Much of Wall Street rises, but Nvidia's drop helps keep US stock market mixed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQU9sYWtpblRTd3dNdkVCOTZoelgyWm5BcjhrZ3F0ZVJGUmFCTXFwMDhCVlpweEk3dUZaTU51RF9QYjM5Mk5VV042TmxpdXI4bnNPN0h0OG1Zc2xjVHNfelNZV0k2enVNdXZQUTFSYmIxb19ZNXMwSGk4aWhpY0s0dEZxOHlDdE5vaDFtNkZCVWhCUl9jMjJGZEZLSUpGZEkwY3pqSFBrYy02eUx2SzdsdVZKM01WdExoZjNF0gHAAUFVX3lxTE9Mc2dRZnVsTWY5T2l6RW51WG9wNDdRVFVPVVZhZDJWMm1OaWdRemhQMVFaSzlsWGdURTBCdkxtc3BNMzZCVl8zSUNSbmNsRkNBX3I5QWJHYndrcDBLVFVnZUpMeENURXpnUkluZHQ1a3Z2UlZBRldVT1N1Yl9ERmxiTVo3cENYdnRoTFdZTS1WOTlTUzZhSndoWU9DNkdValAyVGFsR2YzZnBfS2w2aVFzTFQxT25Cb1NoV2ItUlZsNg?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-02",
-          "views": "13.0K"
-        },
-        {
-          "title": "Korea's diplomatic budget too small for its trade-dependent economy, Lee says - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnZucS1JZ0hJWFRaWFFoc2ViQWRoUTlIRXFOeTU1TklVdWlRSDVpREh6b0pPUXplTkduZVdHYkJ1VmhNbXpPa09iRkhKMnNzTjRnbzhYZExzeTBwVDRsMWs1YkZqNnpISHFmQ2NkeTNadFRoOGhWMDRCelkzTC1kcDlDbGwwMGpmY3Q1M3ViLWhtMHZnOXpWVkdEZmlsajlSaXBfRWU4aVZ1ckEzaURuNTV3SDB4MHF6N1Q3MnlIMnF2QUJHLVdN0gHMAUFVX3lxTE1BbGJvUkU4ZHZEcThXdmpPWGNLRlZHNGc0MEQwUXlIczd6MWtKLXEwWmpNeGx1ZkdoRFdybkdaUFU2MmZOeHFjajB3U09wNGFhd0U3UGUwR3dZMG1rSUMtemRBVGNrX2FIQVdxRW1fZ0RVdjNiX2VoZ2JhTXlQSU04YllsTlJfUm1RS2hLT0wtbmdEWFdKM2FXYnN2WDBVQVVrSUVRcjNacm5QcFpPZV8zZkNPSkM0eXRyamQ4WHdvQ0FzUEdpUHdQZFdiMw?oc=5\" target=\"_blank\">Korea's diplomatic budget too small for its trade-dependent economy, Lee says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnZucS1JZ0hJWFRaWFFoc2ViQWRoUTlIRXFOeTU1TklVdWlRSDVpREh6b0pPUXplTkduZVdHYkJ1VmhNbXpPa09iRkhKMnNzTjRnbzhYZExzeTBwVDRsMWs1YkZqNnpISHFmQ2NkeTNadFRoOGhWMDRCelkzTC1kcDlDbGwwMGpmY3Q1M3ViLWhtMHZnOXpWVkdEZmlsajlSaXBfRWU4aVZ1ckEzaURuNTV3SDB4MHF6N1Q3MnlIMnF2QUJHLVdN0gHMAUFVX3lxTE1BbGJvUkU4ZHZEcThXdmpPWGNLRlZHNGc0MEQwUXlIczd6MWtKLXEwWmpNeGx1ZkdoRFdybkdaUFU2MmZOeHFjajB3U09wNGFhd0U3UGUwR3dZMG1rSUMtemRBVGNrX2FIQVdxRW1fZ0RVdjNiX2VoZ2JhTXlQSU04YllsTlJfUm1RS2hLT0wtbmdEWFdKM2FXYnN2WDBVQVVrSUVRcjNacm5QcFpPZV8zZkNPSkM0eXRyamQ4WHdvQ0FzUEdpUHdQZFdiMw?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-02",
+          "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt - WIRED",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnZNRUl2andrRXRjQnVVZlJwUm5BTjUwdGgwU0NYVWlUeVRmNU0wc0wyWVI1UjlwMUZEQlJuQjF4QU1Wb0xrcElqRW16cUN3Tmh5UlFrQ29Cc08tVDdreV9ucEdUNGxWblNHV0I1ZkY5eE1TOEFUR0JUOEh5NWtJNHoxaEVuQzBNdjhuNXhUdHlYTG9aYWVJ?oc=5\" target=\"_blank\">That Dystopian AI Breakup Service Is Actually a Marketing Stunt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnZNRUl2andrRXRjQnVVZlJwUm5BTjUwdGgwU0NYVWlUeVRmNU0wc0wyWVI1UjlwMUZEQlJuQjF4QU1Wb0xrcElqRW16cUN3Tmh5UlFrQ29Cc08tVDdreV9ucEdUNGxWblNHV0I1ZkY5eE1TOEFUR0JUOEh5NWtJNHoxaEVuQzBNdjhuNXhUdHlYTG9aYWVJ?oc=5",
+          "source": "WIRED AI",
+          "publishedAt": "2026-12-03",
           "views": "13.0K"
         }
       ]
@@ -173,27 +173,27 @@
       "description": "어떤 산업이 AI를 먼저 가져가고 있는지 보는 관점",
       "items": [
         {
-          "title": "Gov't moves to boost EV industry with tax credits, battery leasing - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNSGpjUXJwSGYzMjQ1azRCdTV0WnRHTTNWaHpqUUwyeVN4aW9OaTlBbGVtOWViRjMzVkhmeXloOWVEZjVQZzd1bVdYcmVkd29LdEZTbmI5WkVsVFlqUWZCMUpmekpJallBSWJ5T01Xc1BPT0dfR3RPVEJtR1lkUElqRi15Z25PQ2Exc0poMzlKaXM3RmU2bDVaT3FVeTgxblNZMmlLcGNiM2ItYjIxM2tQX2N6NDNOX0JWblhRV3NB0gHDAUFVX3lxTE5KLXBvTDhsRkdZeFhLSmNvNThpWWpqWmRRVTVYdEhrRlo0LVoyOF9SQzRsNndTZnpWUUVHZWJqMTU3OFIyeGtEREo3Yk56SHVuRTdlU1BvdTVsaHFkdVIwY1hGalBTcC1IRVppUGVRaUs0RnB2ZXdKbWlDTTZtUnlwRm03eGcxYjhLblVrTjZTcllkS3pEX2hBaE85SlVHUlB1ZDh6SVBmOEdSVTVxSkFMcTJZVkVoMkhYOTFlOXhpOHltNA?oc=5\" target=\"_blank\">Gov't moves to boost EV industry with tax credits, battery leasing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSGpjUXJwSGYzMjQ1azRCdTV0WnRHTTNWaHpqUUwyeVN4aW9OaTlBbGVtOWViRjMzVkhmeXloOWVEZjVQZzd1bVdYcmVkd29LdEZTbmI5WkVsVFlqUWZCMUpmekpJallBSWJ5T01Xc1BPT0dfR3RPVEJtR1lkUElqRi15Z25PQ2Exc0poMzlKaXM3RmU2bDVaT3FVeTgxblNZMmlLcGNiM2ItYjIxM2tQX2N6NDNOX0JWblhRV3NB0gHDAUFVX3lxTE5KLXBvTDhsRkdZeFhLSmNvNThpWWpqWmRRVTVYdEhrRlo0LVoyOF9SQzRsNndTZnpWUUVHZWJqMTU3OFIyeGtEREo3Yk56SHVuRTdlU1BvdTVsaHFkdVIwY1hGalBTcC1IRVppUGVRaUs0RnB2ZXdKbWlDTTZtUnlwRm03eGcxYjhLblVrTjZTcllkS3pEX2hBaE85SlVHUlB1ZDh6SVBmOEdSVTVxSkFMcTJZVkVoMkhYOTFlOXhpOHltNA?oc=5",
+          "title": "Industry ministry's budget set at $10.1 bil. next year - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFNITGNrTVBsQi1qd0tKNzlwcGhBdm4wZDRIemVSY1J4cGluUjhqWDUxdmVJUVhncHdmbEJOY1AwLWZIYVo5RzNYTWM3cjNpUXR0MS1CeEx1M1BMX1R6QUxybG56WVBzNjNTSFk2RDB3QVdqenJiVnlxWlNjbmhTbllLOWNlTmNmbG9sdnFPeFV4Vkk1UmViM2NlODRLb3Nz0gGmAUFVX3lxTE5GVlBvUWNqQzBOMW9NRlotRGVCV1JzdTVRdlpCb1Z4bThaeF9oZDM2Zy1zenR6bm9Gd1hNcTRVelNPdUVOeS1LUEVGWWdLOXlvZDRQWEl3eHg5QU56ZXdBWWFUZHRzc2dPang5Z3R1SWVlTXREc3dtMUp6U2FXajRhNHdYWVN5bHJPaWdMZ0F5bjBYcmRRRGs1NUZxU3ptNTFkaHRkWXc?oc=5\" target=\"_blank\">Industry ministry's budget set at $10.1 bil. next year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFNITGNrTVBsQi1qd0tKNzlwcGhBdm4wZDRIemVSY1J4cGluUjhqWDUxdmVJUVhncHdmbEJOY1AwLWZIYVo5RzNYTWM3cjNpUXR0MS1CeEx1M1BMX1R6QUxybG56WVBzNjNTSFk2RDB3QVdqenJiVnlxWlNjbmhTbllLOWNlTmNmbG9sdnFPeFV4Vkk1UmViM2NlODRLb3Nz0gGmAUFVX3lxTE5GVlBvUWNqQzBOMW9NRlotRGVCV1JzdTVRdlpCb1Z4bThaeF9oZDM2Zy1zenR6bm9Gd1hNcTRVelNPdUVOeS1LUEVGWWdLOXlvZDRQWEl3eHg5QU56ZXdBWWFUZHRzc2dPang5Z3R1SWVlTXREc3dtMUp6U2FXajRhNHdYWVN5bHJPaWdMZ0F5bjBYcmRRRGs1NUZxU3ptNTFkaHRkWXc?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-02",
+          "publishedAt": "2026-12-03",
           "views": "13.0K"
         },
         {
-          "title": "Gov't scrambles to boost EV industry with autonomous tech, ecosystem revamp - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPdG9hdU5yMTFOZFctMFhxYklCMDR1aWZDNlNSY2ZFSmgtcWpRZmNtdUVOVkVqUW44dmZOd1ZZenMzR0RzSWRwNzVFM3RHamQtV1M1TXlKbF9FOTlWQUhrWEdBMXlaZDJKV21RMi1fQ0ZYUENRMXRqN0huZnIwejlEMDRzV09TNmJFTjgxbjdOSHJZeXFfNE9nZ2EyeU9pVjNoTUZYc1ZZb2ZkdHR6aWUwNlBqRUZabzNIc3JQZXFoeWV4TDd5dHdQU1hn0gHPAUFVX3lxTE1NR19QSTF5UzBrZ1Rrdng3bW5sdE5lTGJpZDlNWmFySWpoWDRaZDV4dmRyVGRMaWJSeG5iMnVvcjlMbXNweGtsQVl5R0JQOGhwbTVDcExwcTlZWG9VNy1Cd0hjVW9Bc0JoYXZtei1lT3czTjQ3ampLam8ycXhOOFVkMFZadUl5OWEyR2lWUU9oQWwyLXU2WGxyeTBMSWNFMmJkUkFCdTR1a1YtdHpTTDAwT3E1TjhpZUo4MmJKVnA5TDBrRkZBVEFPZG10Vkc3bw?oc=5\" target=\"_blank\">Gov't scrambles to boost EV industry with autonomous tech, ecosystem revamp</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdG9hdU5yMTFOZFctMFhxYklCMDR1aWZDNlNSY2ZFSmgtcWpRZmNtdUVOVkVqUW44dmZOd1ZZenMzR0RzSWRwNzVFM3RHamQtV1M1TXlKbF9FOTlWQUhrWEdBMXlaZDJKV21RMi1fQ0ZYUENRMXRqN0huZnIwejlEMDRzV09TNmJFTjgxbjdOSHJZeXFfNE9nZ2EyeU9pVjNoTUZYc1ZZb2ZkdHR6aWUwNlBqRUZabzNIc3JQZXFoeWV4TDd5dHdQU1hn0gHPAUFVX3lxTE1NR19QSTF5UzBrZ1Rrdng3bW5sdE5lTGJpZDlNWmFySWpoWDRaZDV4dmRyVGRMaWJSeG5iMnVvcjlMbXNweGtsQVl5R0JQOGhwbTVDcExwcTlZWG9VNy1Cd0hjVW9Bc0JoYXZtei1lT3czTjQ3ampLam8ycXhOOFVkMFZadUl5OWEyR2lWUU9oQWwyLXU2WGxyeTBMSWNFMmJkUkFCdTR1a1YtdHpTTDAwT3E1TjhpZUo4MmJKVnA5TDBrRkZBVEFPZG10Vkc3bw?oc=5",
+          "title": "Song Hye-kyo, Gong Yoo to star in Netflix drama on Korea's music industry - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbkxJNC13VkwxMzRPcnVldVlYRnY1ZUVpaFJ1elR6VXB3Q2pJUVNfejhxUDZzMnQ5YjJnUjZETGVmZ1BIdmRtTU9Ta3ZVRGU1UDhwaEtRbWFCdzVJZXpqTkpQZk56RXdjdGpHNWlxRDdPZGpESVJuMjF1eTR4TXQ4WXJoQmJHYVFxUmZ0QlJ3VHFWVlZJTngybDN4Wl9CZjloVERkYTBUS3B0QXdoUFFIaXlfMEpWRTlRSzJzWTgzNTYtRTRYdGo3WURCSl9LRVhqOFHSAdcBQVVfeXFMTmlUbEFtZXMwcW5peFctYXAxWC1zTVRNbV9mcmNSVEJSMEo3WFM1ZkJqZVAxaFJFZVZPNEdpblVhNnVtRUVoVGlBODJYX3ZLLTBjWG10UXlzLVllOHp1blBzSVBWYjVsbDNKOVRNRDhtbDJIaHlIbWFiWUwxQ1ptZmVMaUdhelhzaWl3aWRPaGc1QS1BRWhCZFBVdGpMdFYwa05NdF83Vkp6ZjBsQVBNNWMwUVZjSnd1UWg2djNZWW03dlFiTS1DQXAwb213Z3p0cElzRmxtdzA?oc=5\" target=\"_blank\">Song Hye-kyo, Gong Yoo to star in Netflix drama on Korea's music industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbkxJNC13VkwxMzRPcnVldVlYRnY1ZUVpaFJ1elR6VXB3Q2pJUVNfejhxUDZzMnQ5YjJnUjZETGVmZ1BIdmRtTU9Ta3ZVRGU1UDhwaEtRbWFCdzVJZXpqTkpQZk56RXdjdGpHNWlxRDdPZGpESVJuMjF1eTR4TXQ4WXJoQmJHYVFxUmZ0QlJ3VHFWVlZJTngybDN4Wl9CZjloVERkYTBUS3B0QXdoUFFIaXlfMEpWRTlRSzJzWTgzNTYtRTRYdGo3WURCSl9LRVhqOFHSAdcBQVVfeXFMTmlUbEFtZXMwcW5peFctYXAxWC1zTVRNbV9mcmNSVEJSMEo3WFM1ZkJqZVAxaFJFZVZPNEdpblVhNnVtRUVoVGlBODJYX3ZLLTBjWG10UXlzLVllOHp1blBzSVBWYjVsbDNKOVRNRDhtbDJIaHlIbWFiWUwxQ1ptZmVMaUdhelhzaWl3aWRPaGc1QS1BRWhCZFBVdGpMdFYwa05NdF83Vkp6ZjBsQVBNNWMwUVZjSnd1UWg2djNZWW03dlFiTS1DQXAwb213Z3p0cElzRmxtdzA?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-02",
+          "publishedAt": "2026-12-03",
           "views": "13.0K"
         },
         {
-          "title": "Gov't scrambles to boost EV industry with tax credits, battery leasing - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMm1tcnd4VjhIRmRKS1EzRktJLTlhY1V2dVNRMV80NWUxb1ZkMXgxVWlndC1jZmctWUVZY29qNDJmcjNZdXJKcFJwYndtbngtZEdReXJDY3ltV09BX0hmUXBSN1BXUFpicFladU5fQ1Z1RGZxUWVEX1ZNTENZc3VmMTRvZGJiM3I4UExEVEx1aG1HcE0ycUNoNTAzWHp3Qk5VQXhDaGF3ZEdRUnd0Q2JBMHpucWFqcENfN2dBMk1kVlZXQU3SAcgBQVVfeXFMUGlpVV90N3NuRklpMHoxcEFDY0FqMmVHMzZjRUtxN0FGR3hteVJFLVhuMlc3Nk1SZGVkOFY3QnlxZ0ZuSm1LRWV1RmdIYU1oQmZjOGx0OEJCZEcwTXVSWW12SDE1ME9lWmkzWExDYU9RSkxiV05IUUlxNEV5c2VzSkR6NmNmZ1VEbVZQRmViNk1rWkFMYmR1S2lTVDhRb0dCWHgtV2ItdDBHd2VwTFVTbE1HYTlXZHQ5QTFjMVNIM1YwUjI4aGY3UU8?oc=5\" target=\"_blank\">Gov't scrambles to boost EV industry with tax credits, battery leasing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMm1tcnd4VjhIRmRKS1EzRktJLTlhY1V2dVNRMV80NWUxb1ZkMXgxVWlndC1jZmctWUVZY29qNDJmcjNZdXJKcFJwYndtbngtZEdReXJDY3ltV09BX0hmUXBSN1BXUFpicFladU5fQ1Z1RGZxUWVEX1ZNTENZc3VmMTRvZGJiM3I4UExEVEx1aG1HcE0ycUNoNTAzWHp3Qk5VQXhDaGF3ZEdRUnd0Q2JBMHpucWFqcENfN2dBMk1kVlZXQU3SAcgBQVVfeXFMUGlpVV90N3NuRklpMHoxcEFDY0FqMmVHMzZjRUtxN0FGR3hteVJFLVhuMlc3Nk1SZGVkOFY3QnlxZ0ZuSm1LRWV1RmdIYU1oQmZjOGx0OEJCZEcwTXVSWW12SDE1ME9lWmkzWExDYU9RSkxiV05IUUlxNEV5c2VzSkR6NmNmZ1VEbVZQRmViNk1rWkFMYmR1S2lTVDhRb0dCWHgtV2ItdDBHd2VwTFVTbE1HYTlXZHQ5QTFjMVNIM1YwUjI4aGY3UU8?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-02",
+          "title": "UK BEV sales surge to record high since ZEV Mandate launch, industry data shows - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHM3WktpeTd0UmJldXBnZGZITzBPUU4xaWQ4RU0tbDZLZlZsUk1MdHlIMmczVTdIcjUxdHhvcUNMby05SlV1VTFHVzAzc3RwdnpWeE1YTjhNd2wwQXFfRGtydFhvOTJOSUg5cmxTT1JyYjlaV1hJM2JORmVTNkNISGMwUDdnaExoRkJ1STl6d1dOd1hHVEV3NV84ak9ZcmFYVFhrX1I3VmJRUEV6cW4zaHliZFNwMUNWcERBTg?oc=5\" target=\"_blank\">UK BEV sales surge to record high since ZEV Mandate launch, industry data shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHM3WktpeTd0UmJldXBnZGZITzBPUU4xaWQ4RU0tbDZLZlZsUk1MdHlIMmczVTdIcjUxdHhvcUNMby05SlV1VTFHVzAzc3RwdnpWeE1YTjhNd2wwQXFfRGtydFhvOTJOSUg5cmxTT1JyYjlaV1hJM2JORmVTNkNISGMwUDdnaExoRkJ1STl6d1dOd1hHVEV3NV84ak9ZcmFYVFhrX1I3VmJRUEV6cW4zaHliZFNwMUNWcERBTg?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-03",
           "views": "13.0K"
         }
       ]
