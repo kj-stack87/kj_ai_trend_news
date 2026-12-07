@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T07:24:40.992Z",
+  "lastUpdated": "2026-12-07T07:58:44.216Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,28 +49,28 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
-          "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5\" target=\"_blank\">We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-04",
+          "title": "Amazon unveils new open-weight AI model, faster chip at annual conference - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5\" target=\"_blank\">Amazon unveils new open-weight AI model, faster chip at annual conference</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-01",
           "views": "18.0K"
         },
         {
-          "title": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPUC01UEc3c0lPMWZtbkxxOTg1WGxnS05oeWppaG9YTEhIYXNCUWdoZkM1MENWVHRRb1laMzNraS1STTlGbzVWMWwyQmdnZkVHOWJHYVhfNWRmc29vM3NpMTltUFZXTm80R256S3dHUXVvSE56a3ktenl0b3hGaDUwejhHSmV3bFFGdDFsTlpYNTB2UFA2cHp1WHJzazhzSTlKcmp6WkdwZGFCbS13Y1lBNm50dFpqWlRYMUdYNmNhRV9VS0dUVWp2ZzZIaw?oc=5\" target=\"_blank\">MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUC01UEc3c0lPMWZtbkxxOTg1WGxnS05oeWppaG9YTEhIYXNCUWdoZkM1MENWVHRRb1laMzNraS1STTlGbzVWMWwyQmdnZkVHOWJHYVhfNWRmc29vM3NpMTltUFZXTm80R256S3dHUXVvSE56a3ktenl0b3hGaDUwejhHSmV3bFFGdDFsTlpYNTB2UFA2cHp1WHJzazhzSTlKcmp6WkdwZGFCbS13Y1lBNm50dFpqWlRYMUdYNmNhRV9VS0dUVWp2ZzZIaw?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-03",
-          "views": "18.0K"
+          "title": "Chip boom, shrinking incomes: Ruling party floats 'K-Bonus' cash handout - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDF2aGhrc09nMHlXR2RsUXIxUExrd0RqU3VPaF9KQWw3RlFxd0llUy1iQUdMZmxpSlpUbDFyNVg2OE1OcmJvN082Q0ZvVzh3T2Q4UVBfYmttSVhQbjZ0S1Z2aDFxamV5TkhKRVJUdnAxTlRNWlRpdk94QzlqRlM1YzdqdmhGRzNUbEJiZnZoS1lKcFNuMTZqcUJoMVlFdlJ4cHR2TlFUdlo2cTBma3pzMmZhMUNmbldleDAzLUZ3X2FpTGR10gHKAUFVX3lxTE0teDI4SjExd1JHM0JzQnRRV1h6YWZQWC1vWlpYRVNMLVpsWkJEQldxZjZEVTdEUlp5Y3p5NEVXZnp0MF9VdUFPMzRRdm9CME4zN1JzTF9EdWVFMkJVUDFubXc5Y21iU0gwM1RBTEFLbTB3QW9WeXpFZEw0MlZFVUlqaFI1RnJlTGl4LTZsTW5QZHBGQjZXQkVTUkhuSDdwRTdpV3hjVmJ4NS1JM2YzTzNYdDlGMm9yOXQ2Y00tSjhyRkZHYzJUN2t0MHc?oc=5\" target=\"_blank\">Chip boom, shrinking incomes: Ruling party floats 'K-Bonus' cash handout</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDF2aGhrc09nMHlXR2RsUXIxUExrd0RqU3VPaF9KQWw3RlFxd0llUy1iQUdMZmxpSlpUbDFyNVg2OE1OcmJvN082Q0ZvVzh3T2Q4UVBfYmttSVhQbjZ0S1Z2aDFxamV5TkhKRVJUdnAxTlRNWlRpdk94QzlqRlM1YzdqdmhGRzNUbEJiZnZoS1lKcFNuMTZqcUJoMVlFdlJ4cHR2TlFUdlo2cTBma3pzMmZhMUNmbldleDAzLUZ3X2FpTGR10gHKAUFVX3lxTE0teDI4SjExd1JHM0JzQnRRV1h6YWZQWC1vWlpYRVNMLVpsWkJEQldxZjZEVTdEUlp5Y3p5NEVXZnp0MF9VdUFPMzRRdm9CME4zN1JzTF9EdWVFMkJVUDFubXc5Y21iU0gwM1RBTEFLbTB3QW9WeXpFZEw0MlZFVUlqaFI1RnJlTGl4LTZsTW5QZHBGQjZXQkVTUkhuSDdwRTdpV3hjVmJ4NS1JM2YzTzNYdDlGMm9yOXQ2Y00tSjhyRkZHYzJUN2t0MHc?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-06",
+          "views": "13.0K"
         },
         {
-          "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5\" target=\"_blank\">Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-02",
-          "views": "18.0K"
+          "title": "Samsung, SK caught in US chip tariff crossfire - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOaC1PWXdZM1ZtX3B1S1c2SjNaV1JLZGYxdk51Y1N3cnRtSzN0MG1UTFRHUjFaTXlmVnFwcEo3Q3ZEVnRKMW9vb3J6Q0RIMk16andEVnJxcU83SWU1bkVEcEJJZHV1SUZPb21iWVl4cV9ITTJkbGVfSTFuZlk2aXJGMGZaWE1rNmstVjYzMzVqNVVFTEZqUXlDcE42VDk3c2I4VVNoONIBqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtdw?oc=5\" target=\"_blank\">Samsung, SK caught in US chip tariff crossfire</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaC1PWXdZM1ZtX3B1S1c2SjNaV1JLZGYxdk51Y1N3cnRtSzN0MG1UTFRHUjFaTXlmVnFwcEo3Q3ZEVnRKMW9vb3J6Q0RIMk16andEVnJxcU83SWU1bkVEcEJJZHV1SUZPb21iWVl4cV9ITTJkbGVfSTFuZlk2aXJGMGZaWE1rNmstVjYzMzVqNVVFTEZqUXlDcE42VDk3c2I4VVNoONIBqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtdw?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-06",
+          "views": "13.0K"
         }
       ]
     },
@@ -80,27 +80,27 @@
       "description": "AI가 실제 업무와 서비스에 어떻게 들어가는지 보는 관점",
       "items": [
         {
+          "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5\" target=\"_blank\">When AI agents rewrite their own workflows, a one-time safety review is no longer enough</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-06",
+          "views": "18.0K"
+        },
+        {
+          "title": "How to Build AI Agents That Enterprise Teams Can Trust - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5\" target=\"_blank\">How to Build AI Agents That Enterprise Teams Can Trust</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-06",
+          "views": "18.0K"
+        },
+        {
           "title": "INT21 deploys AI agent swarms for enterprise threat response - AI News",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5\" target=\"_blank\">INT21 deploys AI agent swarms for enterprise threat response</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI News</font>",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5",
           "source": "AI News",
           "publishedAt": "2026-12-03",
-          "views": "18.0K"
-        },
-        {
-          "title": "Why vertical AI platforms are gaining ground in enterprise adoption - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOLUJpcTQ2V1NTTVRXbmRPU0t2d1A1eWRrVzR1bnItb3NvZzM2ZHVhTW5YSzNlODdGQ0FhTVUzQXdXdVR5dFBJRXRiclFCZWdjNlJibzk2OUhLOGI4UnNuVEZQTzA5VHdpczlGakMzbmRlVVhwSFpOQkFwQWNEbFZoaU8tUlRlTnRwdk5pdWJtaTRjaDVWRUp3Vm03S3RPeEFqV1E?oc=5\" target=\"_blank\">Why vertical AI platforms are gaining ground in enterprise adoption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLUJpcTQ2V1NTTVRXbmRPU0t2d1A1eWRrVzR1bnItb3NvZzM2ZHVhTW5YSzNlODdGQ0FhTVUzQXdXdVR5dFBJRXRiclFCZWdjNlJibzk2OUhLOGI4UnNuVEZQTzA5VHdpczlGakMzbmRlVVhwSFpOQkFwQWNEbFZoaU8tUlRlTnRwdk5pdWJtaTRjaDVWRUp3Vm03S3RPeEFqV1E?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-01",
-          "views": "18.0K"
-        },
-        {
-          "title": "How to catch AI privacy violations in data pipelines and agent workflows before release - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQZlZyOUk0T0xGNEc0Y01HLXV1anM5UXRKdjRfT3hiYkpGRjBVa0drc2VDNFhmYXJLaE1QVFVTREF2dVNhN0tRbDNxNHdESm1ETHhSeHlNUG5RS1lna21iMVNkVjhINWtCajdjRVZpanNCakdka2hxdlRkMlZ4c2liclR5b1NCZXJvZGl6SmxrRk1PZVU4MTEwYXd1ZHlSaG80UTBZY2FMYlVFdDhGcjBrVExWakxEaXNKdjdodTZUMU56RzlQTEpYQjNn?oc=5\" target=\"_blank\">How to catch AI privacy violations in data pipelines and agent workflows before release</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZlZyOUk0T0xGNEc0Y01HLXV1anM5UXRKdjRfT3hiYkpGRjBVa0drc2VDNFhmYXJLaE1QVFVTREF2dVNhN0tRbDNxNHdESm1ETHhSeHlNUG5RS1lna21iMVNkVjhINWtCajdjRVZpanNCakdka2hxdlRkMlZ4c2liclR5b1NCZXJvZGl6SmxrRk1PZVU4MTEwYXd1ZHlSaG80UTBZY2FMYlVFdDhGcjBrVExWakxEaXNKdjdodTZUMU56RzlQTEpYQjNn?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-11-30",
           "views": "18.0K"
         }
       ]
@@ -119,19 +119,19 @@
           "views": "18.0K"
         },
         {
-          "title": "UNICEF chief warns on AI risks for children, calls for regulation - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNWU4wWkZIdFBGY1EtZUpvUXFkdmhmTUhoRTNVdk9GeVdyR3ZzYllqQ3Zjcll2c3VoN3U0aTVpTXBFNzY2MWhiS3EzekVKZkFKaHVTR09BOElCRWRvUFU0eVVJNzdzOWVac2RvdlRkN3NGSV9LRTdqZXRNVU9xemhPZGVTcmRmdGVWTTFkUnBMeEFxQng0aG8ybGVweHhnZkQwTDFPMGNVSjhDc3VTbkRZbUJR?oc=5\" target=\"_blank\">UNICEF chief warns on AI risks for children, calls for regulation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWU4wWkZIdFBGY1EtZUpvUXFkdmhmTUhoRTNVdk9GeVdyR3ZzYllqQ3Zjcll2c3VoN3U0aTVpTXBFNzY2MWhiS3EzekVKZkFKaHVTR09BOElCRWRvUFU0eVVJNzdzOWVac2RvdlRkN3NGSV9LRTdqZXRNVU9xemhPZGVTcmRmdGVWTTFkUnBMeEFxQng0aG8ybGVweHhnZkQwTDFPMGNVSjhDc3VTbkRZbUJR?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-01",
-          "views": "18.0K"
+          "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5\" target=\"_blank\">When AI agents rewrite their own workflows, a one-time safety review is no longer enough</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-06",
+          "views": "13.0K"
         },
         {
-          "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ZjQVEyYlA1SkUwZDU1Sk1nWHVXWThKbmpxc2JGVWs1M0g1Y052ME8tNWZXazBtV2h4SXV6TXN5d2k2X2dpWjdGNVpyRHlRLWVKdlk2NERndEN4V2hCdVVzc0hRWmk1cThYNlZGdkVSeFc0XzNSVVlUZGZqWWVUTEpDUzRMU2J1b29wUzdJSUk3OFJhdGZ6ZkFoc3BUTWkzWFp1N09wclVEVXV6WXN6TnFqUXdIQUNDWmxETjlB?oc=5\" target=\"_blank\">Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ZjQVEyYlA1SkUwZDU1Sk1nWHVXWThKbmpxc2JGVWs1M0g1Y052ME8tNWZXazBtV2h4SXV6TXN5d2k2X2dpWjdGNVpyRHlRLWVKdlk2NERndEN4V2hCdVVzc0hRWmk1cThYNlZGdkVSeFc0XzNSVVlUZGZqWWVUTEpDUzRMU2J1b29wUzdJSUk3OFJhdGZ6ZkFoc3BUTWkzWFp1N09wclVEVXV6WXN6TnFqUXdIQUNDWmxETjlB?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-05",
+          "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5\" target=\"_blank\">EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-06",
           "views": "13.0K"
         }
       ]
@@ -173,26 +173,26 @@
       "description": "어떤 산업이 AI를 먼저 가져가고 있는지 보는 관점",
       "items": [
         {
+          "title": "Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWI0SlpvbnY2ZG5DMmlzamtFeHlHLThQLThoMkhVRENVeVNKWGZtR0E2WF9RcGpqRU4waFExOTM0LVh2aWt5VklwUzduaUFMdG15WC0zRGtwQTBFSVlLT29vZG9sODZfQk11RlgxME5NYkhSWUY5RjdMX18zZHZsLV8wTXRKaHFGWEs0X1hIamZYRHZNREZMV2dUR0tjVENrMHJZZTloZ1VHeWNIVHlVUkxjeEpLejRKT1dtWThUY1HSAcYBQVVfeXFMTl9YZHdfRnE4U2xuR1MwTE1UV0VSc2ttTUxQMkFxMkF6UXp5SzE4Z3c0MVhRSlFzUXd4V3huVjFNVHZRbVlhSHhiSzNUM1FUMVM5WWVHM21PZHdfNlpOanZUSHd1MUdsMG5JUjBpWGN5cHdYc2w1U05qejhxMndvRDRQaDdIMWE2dG5pYXVkNXRhRXJDbnpEU09CTFZGOWhCck1wQlJPUUFzS0VOR3l6cjY0VTQ5SmhJVThuajZwUE9sb3YxNS1R?oc=5\" target=\"_blank\">Hurt by Iran war, Bangladesh's colossal clothing industry pushes for solar energy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWI0SlpvbnY2ZG5DMmlzamtFeHlHLThQLThoMkhVRENVeVNKWGZtR0E2WF9RcGpqRU4waFExOTM0LVh2aWt5VklwUzduaUFMdG15WC0zRGtwQTBFSVlLT29vZG9sODZfQk11RlgxME5NYkhSWUY5RjdMX18zZHZsLV8wTXRKaHFGWEs0X1hIamZYRHZNREZMV2dUR0tjVENrMHJZZTloZ1VHeWNIVHlVUkxjeEpLejRKT1dtWThUY1HSAcYBQVVfeXFMTl9YZHdfRnE4U2xuR1MwTE1UV0VSc2ttTUxQMkFxMkF6UXp5SzE4Z3c0MVhRSlFzUXd4V3huVjFNVHZRbVlhSHhiSzNUM1FUMVM5WWVHM21PZHdfNlpOanZUSHd1MUdsMG5JUjBpWGN5cHdYc2w1U05qejhxMndvRDRQaDdIMWE2dG5pYXVkNXRhRXJDbnpEU09CTFZGOWhCck1wQlJPUUFzS0VOR3l6cjY0VTQ5SmhJVThuajZwUE9sb3YxNS1R?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-07",
+          "views": "13.0K"
+        },
+        {
+          "title": "Hanwha takes Korean industry ETFs, digital asset platform to Abu Dhabi - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1FST08xaURXRk9PNTRpRWhNOVZ3LXlSTnRpcEh5Y1ZNbDlPYmFPLUQxXzJTd3Y0RlpSbGV0RkZBUDFldUpPeFZkOGMwb1ZQTmJpWjd2alZIZHEzbVNSaU94bTktSmRFNWdtSEJmWXNIUmdVSmRvUUV0QzBKZUhGT1Jod3o4cVpQQkxkNEFNZmNnYm4xV0Q4Wm94cGxrczVxdnZOeXBwTGVVX01FM3RodkFsS1RBTTRWeUQyTV9iWTRXSG01OXVUQjZPcnU?oc=5\" target=\"_blank\">Hanwha takes Korean industry ETFs, digital asset platform to Abu Dhabi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1FST08xaURXRk9PNTRpRWhNOVZ3LXlSTnRpcEh5Y1ZNbDlPYmFPLUQxXzJTd3Y0RlpSbGV0RkZBUDFldUpPeFZkOGMwb1ZQTmJpWjd2alZIZHEzbVNSaU94bTktSmRFNWdtSEJmWXNIUmdVSmRvUUV0QzBKZUhGT1Jod3o4cVpQQkxkNEFNZmNnYm4xV0Q4Wm94cGxrczVxdnZOeXBwTGVVX01FM3RodkFsS1RBTTRWeUQyTV9iWTRXSG01OXVUQjZPcnU?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-07",
+          "views": "13.0K"
+        },
+        {
           "title": "Korea's 'Big 4' banks split on leadership strategy as CEO picks wrap up - The Korea Times",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQZmFseFNpX3Z0Rkw2SktBN200bGhUVW9TbUk2WTAwSlFhTWltcnk5U2hDX3N1dE5rMzNKR2xBU1E1OHlMaE02ck42UTVjY1pFaTVzY0lJcWtvUkdJZ0JtdE1uNzBmMG1ibTZHNXlNbzJJbWRodmhCVnNqSHRyTTZocGVaRTdJV0JpSkRJbXV4MWlVOU9FR0t3b2E0eG9LLUphd1Z6Ulg3QkYtVHVIRGh0ekt2Z0d5V1o2cmVUb2lvZklTa1gtaHlkYWsyTdIB0AFBVV95cUxNWTZmeGNvWVI4S2lGemU1Yk1XMFhaT09lUm01Qm43cHZtWms5aDFaRUlrY1B3VzA3RnczcEFBSlpmb25kaEhsRFNrb1JEZ3VNSjRia3BTcDdXcHYwMXh5Nm9WTlpWNXpaMldpUVoteWkxOXUzTjJ2N2N3aHh1VF9LS0tzV3VmQkhoSndtOHREYl9XQlRUZHNfTk8wa2JDTURhZUhzV3Q5MUxCaTQzWjVJUmh1VFBQdXd6OU52Z291THlFcFF3N3RWdHZaNlpsX2V0?oc=5\" target=\"_blank\">Korea's 'Big 4' banks split on leadership strategy as CEO picks wrap up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZmFseFNpX3Z0Rkw2SktBN200bGhUVW9TbUk2WTAwSlFhTWltcnk5U2hDX3N1dE5rMzNKR2xBU1E1OHlMaE02ck42UTVjY1pFaTVzY0lJcWtvUkdJZ0JtdE1uNzBmMG1ibTZHNXlNbzJJbWRodmhCVnNqSHRyTTZocGVaRTdJV0JpSkRJbXV4MWlVOU9FR0t3b2E0eG9LLUphd1Z6Ulg3QkYtVHVIRGh0ekt2Z0d5V1o2cmVUb2lvZklTa1gtaHlkYWsyTdIB0AFBVV95cUxNWTZmeGNvWVI4S2lGemU1Yk1XMFhaT09lUm01Qm43cHZtWms5aDFaRUlrY1B3VzA3RnczcEFBSlpmb25kaEhsRFNrb1JEZ3VNSjRia3BTcDdXcHYwMXh5Nm9WTlpWNXpaMldpUVoteWkxOXUzTjJ2N2N3aHh1VF9LS0tzV3VmQkhoSndtOHREYl9XQlRUZHNfTk8wa2JDTURhZUhzV3Q5MUxCaTQzWjVJUmh1VFBQdXd6OU52Z291THlFcFF3N3RWdHZaNlpsX2V0?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-04",
-          "views": "13.0K"
-        },
-        {
-          "title": "SKAI, KAIST to host manufacturing physical AI conference in Seoul - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbW1BMWJWU1lKdS1kaENNV3c4el9NNTRnTk5tc1A0d1FPZTRlZkIzZTgzUU51dE1ROXVTaGFMcHhaZUNteVA2dWFzakZaVldlMDZGMFlodlZ2cV9hc09BcDZYdnZDanpGRGN1NC10eXRZRWNkRWV1ejk0Vkx2andseUtUa1BBUDFUQzdIck5mLThpT2wxcEJuUG5lTlQxbzFkVUx1QlAwb19nUEdBbkZGcms3bFRQZXRBTDVYbXY5SmfSAcYBQVVfeXFMUHRrNXNCNkw2MkFhSEVJUzFBc3lvWkVuVWlsekhqWjY0b25QR0hrYWczYjhFTFZTSjZuMFEzNGw5Z0JGS002XzNQYVhKRlhvdk9oN0tfMG9VYXJjRU53aWtFeFhpaU84WVY0eVEtXzFpMjJUNzItNHgxXzNPdDJaNXloZ0JQV2xINl9RLTlZdWtwRWJOWDNEdzBNUVFaSlFCcHdhRV9ETkRwbkhFTDZyVG5raENna0ViRXVIa1E2MzdMeWZiR0x3?oc=5\" target=\"_blank\">SKAI, KAIST to host manufacturing physical AI conference in Seoul</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbW1BMWJWU1lKdS1kaENNV3c4el9NNTRnTk5tc1A0d1FPZTRlZkIzZTgzUU51dE1ROXVTaGFMcHhaZUNteVA2dWFzakZaVldlMDZGMFlodlZ2cV9hc09BcDZYdnZDanpGRGN1NC10eXRZRWNkRWV1ejk0Vkx2andseUtUa1BBUDFUQzdIck5mLThpT2wxcEJuUG5lTlQxbzFkVUx1QlAwb19nUEdBbkZGcms3bFRQZXRBTDVYbXY5SmfSAcYBQVVfeXFMUHRrNXNCNkw2MkFhSEVJUzFBc3lvWkVuVWlsekhqWjY0b25QR0hrYWczYjhFTFZTSjZuMFEzNGw5Z0JGS002XzNQYVhKRlhvdk9oN0tfMG9VYXJjRU53aWtFeFhpaU84WVY0eVEtXzFpMjJUNzItNHgxXzNPdDJaNXloZ0JQV2xINl9RLTlZdWtwRWJOWDNEdzBNUVFaSlFCcHdhRV9ETkRwbkhFTDZyVG5raENna0ViRXVIa1E2MzdMeWZiR0x3?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-04",
-          "views": "13.0K"
-        },
-        {
-          "title": "Here’s how AI is hijacking the drug industry from the inside - MIT Technology Review",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkZ2VkhxWlhRbkxrUjV4MlR4dFltVG44ZUh4aS1FSEFpNlJDanlnUjhxSEdnQVZ3ajczVThvRVUwOFBWRThNWTlRdnotcnV4ODN0YXA3bnVQdXhFRXJWd3d4dVRITzU4SHlDc3VIRDlfWDU1RTFNeHlfSG9vdXZZVHdoN1h1UjVoUUpPY1QxemJMekxsUGFKQnowQWdGWDN6Y1l6UHRoSW1vRzM3SVNjV2lB0gG3AUFVX3lxTE1mdnh5cWROT0lEV0RISXE4bUlQUW1CN2RWU2RDRjRpeWtCc3V0UVN1Ty0tS2RGWWRBb0RvRFNPd09CYThxNUxYZzhpREkzYUJwM3Q1OEM0eUNUZVhsRkYySTAzcVYyc2RDS2pKc1pwYmJYaU0xTU1Xc0tRNDNXVjBjQ2luemNmdU1rTGZuSVM4eFRqNkNmdnRCdzh3RGNQNkRIRmJla1BFajJpSWprMzU1SEF6ZU54dw?oc=5\" target=\"_blank\">Here’s how AI is hijacking the drug industry from the inside</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MIT Technology Review</font>",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkZ2VkhxWlhRbkxrUjV4MlR4dFltVG44ZUh4aS1FSEFpNlJDanlnUjhxSEdnQVZ3ajczVThvRVUwOFBWRThNWTlRdnotcnV4ODN0YXA3bnVQdXhFRXJWd3d4dVRITzU4SHlDc3VIRDlfWDU1RTFNeHlfSG9vdXZZVHdoN1h1UjVoUUpPY1QxemJMekxsUGFKQnowQWdGWDN6Y1l6UHRoSW1vRzM3SVNjV2lB0gG3AUFVX3lxTE1mdnh5cWROT0lEV0RISXE4bUlQUW1CN2RWU2RDRjRpeWtCc3V0UVN1Ty0tS2RGWWRBb0RvRFNPd09CYThxNUxYZzhpREkzYUJwM3Q1OEM0eUNUZVhsRkYySTAzcVYyc2RDS2pKc1pwYmJYaU0xTU1Xc0tRNDNXVjBjQ2luemNmdU1rTGZuSVM4eFRqNkNmdnRCdzh3RGNQNkRIRmJla1BFajJpSWprMzU1SEF6ZU54dw?oc=5",
-          "source": "MIT Technology Review (AI)",
           "publishedAt": "2026-12-04",
           "views": "13.0K"
         }
