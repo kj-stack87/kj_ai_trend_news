@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T11:11:21.414Z",
+  "lastUpdated": "2026-12-10T14:22:35.125Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,6 +49,14 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
+          "title": "VB data: Claude led Gemini 58% to 5% on code - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0xqN3hXVnBNUFZubXo5RTdpMEx1TTJkUzNVNUpsMlhpNjJpR2treUVtcElvUUpMaFdERzVqRVowbDhOa3N3N1E4TVpyMXhlR0hreHBQNGlDWDk3SnhMZFZ1R1lFLXNhd3hFYWltUC1MXzFrSVpyUkhpOGtYSnRPUHVIMHRKVUpVd0JGWWdROEZOZ3pHVnJhWGdTSGNFMTVGbG9XNTN5N0ZfbDBaV3RIY2tqZnRKbGQtZEQ2ZFlVUHdMVkltbVBHZ21SWUpRd25qNkNlVVkwdW1vZ2c5ampOZDRlUlQ?oc=5\" target=\"_blank\">VB data: Claude led Gemini 58% to 5% on code</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0xqN3hXVnBNUFZubXo5RTdpMEx1TTJkUzNVNUpsMlhpNjJpR2treUVtcElvUUpMaFdERzVqRVowbDhOa3N3N1E4TVpyMXhlR0hreHBQNGlDWDk3SnhMZFZ1R1lFLXNhd3hFYWltUC1MXzFrSVpyUkhpOGtYSnRPUHVIMHRKVUpVd0JGWWdROEZOZ3pHVnJhWGdTSGNFMTVGbG9XNTN5N0ZfbDBaV3RIY2tqZnRKbGQtZEQ2ZFlVUHdMVkltbVBHZ21SWUpRd25qNkNlVVkwdW1vZ2c5ampOZDRlUlQ?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-09",
+          "views": "18.0K"
+        },
+        {
           "title": "SK Telecom brings homegrown AI chips into commercial services - The Korea Times",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlE?oc=5\" target=\"_blank\">SK Telecom brings homegrown AI chips into commercial services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlE?oc=5",
@@ -62,14 +70,6 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNV9BaXc0WXpJdkFxSzhqTG1YenhmSlJvZktRaGdvWk5QYTQ4cDRLUXpCdmZobEVYNEp2T0VqTEEwelZoYnhEWGs4RkZkcVVZeXBrNDgzYlNhajhUdHl5Q09JbW13bElyU3hibk1rSlR3ZkZxWWtRd3l2ZmxVZ1JoLTloQzJuY3NNTVNqVkNKUmMxQ1VFMEw1QWowbTFUSTdGeURhbA?oc=5",
           "source": "TechCrunch AI",
           "publishedAt": "2026-12-05",
-          "views": "18.0K"
-        },
-        {
-          "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5\" target=\"_blank\">We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-04",
           "views": "18.0K"
         }
       ]
@@ -111,27 +111,27 @@
       "description": "규제, 책임, 신뢰, 저작권 같은 문제를 보는 관점",
       "items": [
         {
-          "title": "AI safety scores offer little clue about whether models will follow company policy - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOTElZSGEyR0V4ZlhlbHlyMHQzVjg2SGNaRFZ6MXNwOTJCTU1rTEszZ0hrNHpCVDdySHBYWURyMkRQZXQtRFI4UWFxczU3SllSWDViVUZuMEZGZ0RFRW5HbjU3MVg1VlNTVHcyRVBXOTZKOUhkRi1aM2tFNlFLUGhyNEdVS0s3VGxqR0ZkYzViV19pdFVxQVZUeEN2RmRzY0pTTTlNenVlZzJGNWx0UlFoSGhPWEtCUQ?oc=5\" target=\"_blank\">AI safety scores offer little clue about whether models will follow company policy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTElZSGEyR0V4ZlhlbHlyMHQzVjg2SGNaRFZ6MXNwOTJCTU1rTEszZ0hrNHpCVDdySHBYWURyMkRQZXQtRFI4UWFxczU3SllSWDViVUZuMEZGZ0RFRW5HbjU3MVg1VlNTVHcyRVBXOTZKOUhkRi1aM2tFNlFLUGhyNEdVS0s3VGxqR0ZkYzViV19pdFVxQVZUeEN2RmRzY0pTTTlNenVlZzJGNWx0UlFoSGhPWEtCUQ?oc=5",
+          "title": "Helm.ai Launches Open Box, Offering Its Perception, AI Policy and Simulation Software to Robotics, Industrial and Automotive Teams - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXF0Ui1LZkIxS2trQ0djWV9vNVJlaWxib2JFMU1GdzNlVXc2U1FsOTdhdnVhbEJKVXJFUVFpeVBObDBEVWJXVF9WaXZ1VDNtSFF6NG9rWXd4RW5oWk51aElxV2pkN1BEU2ZGcHBTMVlLMmd2Tk1nbW5OQmNaNV9pbTRMZmtvaHo5Ym0tS3I0Wnltc1RjOHl3aUpSLWhEbS1kaUJtX1drUDY3Vk1LbFRqWGp0Q1N4YlRoTlVLSWhpVXVXU3VmQ1B1VW5MQU96WkJ6c3hJVkpySFRpc0wxYzFHdUJxX0ppLXYtSGRkOU9IT0g?oc=5\" target=\"_blank\">Helm.ai Launches Open Box, Offering Its Perception, AI Policy and Simulation Software to Robotics, Industrial and Automotive Teams</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXF0Ui1LZkIxS2trQ0djWV9vNVJlaWxib2JFMU1GdzNlVXc2U1FsOTdhdnVhbEJKVXJFUVFpeVBObDBEVWJXVF9WaXZ1VDNtSFF6NG9rWXd4RW5oWk51aElxV2pkN1BEU2ZGcHBTMVlLMmd2Tk1nbW5OQmNaNV9pbTRMZmtvaHo5Ym0tS3I0Wnltc1RjOHl3aUpSLWhEbS1kaUJtX1drUDY3Vk1LbFRqWGp0Q1N4YlRoTlVLSWhpVXVXU3VmQ1B1VW5MQU96WkJ6c3hJVkpySFRpc0wxYzFHdUJxX0ppLXYtSGRkOU9IT0g?oc=5",
           "source": "VentureBeat AI",
-          "publishedAt": "2026-12-08",
+          "publishedAt": "2026-12-10",
           "views": "18.0K"
         },
         {
-          "title": "UK plans to extend online safety law to standalone AI chatbots - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE5JV1RfVF9ZRXoxTGhHNjc0UTlkeHltanFOanVhWHdzOVNWMWpKVUkwc2Q0VnNabXAwekZkVmw5VGN5emVxZ1ZheEMxM2ZXeldES0M3Tm1VSWRzaGNWeEFobjhWZlM4cjNieVBMd3JWcmtoSWRBRmgyQWh5LTJtbElRNjJ3dEJDSjJqbWRsN04wN0JJbHBHWHRocDRnV2IzdG9WWC0zYjhURHBuWXc?oc=5\" target=\"_blank\">UK plans to extend online safety law to standalone AI chatbots</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE5JV1RfVF9ZRXoxTGhHNjc0UTlkeHltanFOanVhWHdzOVNWMWpKVUkwc2Q0VnNabXAwekZkVmw5VGN5emVxZ1ZheEMxM2ZXeldES0M3Tm1VSWRzaGNWeEFobjhWZlM4cjNieVBMd3JWcmtoSWRBRmgyQWh5LTJtbElRNjJ3dEJDSjJqbWRsN04wN0JJbHBHWHRocDRnV2IzdG9WWC0zYjhURHBuWXc?oc=5",
+          "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5\" target=\"_blank\">Getty Images loses appeal in UK copyright lawsuit over AI image generator</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-08",
+          "publishedAt": "2026-12-10",
           "views": "18.0K"
         },
         {
-          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkpqTGpBY21tNlFDaHYxeDc4djczUkNIZFZBZTE5dGtnLWRiSkVoNjVhZENmRVJvejhoTk55bGxMOW54U2NVNFBUakhtS1J6bnJGMzlHdnBhZnBSUVh4Q3lCdnRyRy05cXRIVWRDMGVYZVpTX2xtMU1SeUo4U2dhSzFnZkpfVnRfRDVyeWVhd1JJbDc3OC16NTJnRWxYUFV6ak93YVZtNHhJR3Y3RU92N1hBX1N6Q2ljMjB0X2pYX2wwNUp1NWxjMFdB?oc=5\" target=\"_blank\">Microsoft calls for AI laws, warning that agents are slipping out of human control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkpqTGpBY21tNlFDaHYxeDc4djczUkNIZFZBZTE5dGtnLWRiSkVoNjVhZENmRVJvejhoTk55bGxMOW54U2NVNFBUakhtS1J6bnJGMzlHdnBhZnBSUVh4Q3lCdnRyRy05cXRIVWRDMGVYZVpTX2xtMU1SeUo4U2dhSzFnZkpfVnRfRDVyeWVhd1JJbDc3OC16NTJnRWxYUFV6ak93YVZtNHhJR3Y3RU92N1hBX1N6Q2ljMjB0X2pYX2wwNUp1NWxjMFdB?oc=5",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08",
+          "title": "UN human rights chief urges AI regulation amid growing risk concerns - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWIxbzlmeDlkbDNOWm5sQm5PV3RfQkdlZVFJME5qSFM4RG1wOTNTcFpDTFJUSG81eVd1TjlMZ3ptckNCVVNBNjBnOHk5SU1MdFFEYnZtMmYya25mZHpNYjA3MWo4a3ZKNUY3ZUdINGVaRVVuWE9WSndSM1hzaUVqTHRZcWhUT25DTnJ2d1ZwSXpHZHMxUG5MRmpoYWxJWENRYlhIMVNpWG9JUHdyZUlpUVk0a3ZTNW5nWUx5dXRB?oc=5\" target=\"_blank\">UN human rights chief urges AI regulation amid growing risk concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWIxbzlmeDlkbDNOWm5sQm5PV3RfQkdlZVFJME5qSFM4RG1wOTNTcFpDTFJUSG81eVd1TjlMZ3ptckNCVVNBNjBnOHk5SU1MdFFEYnZtMmYya25mZHpNYjA3MWo4a3ZKNUY3ZUdINGVaRVVuWE9WSndSM1hzaUVqTHRZcWhUT25DTnJ2d1ZwSXpHZHMxUG5MRmpoYWxJWENRYlhIMVNpWG9JUHdyZUlpUVk0a3ZTNW5nWUx5dXRB?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-09",
           "views": "18.0K"
         }
       ]
@@ -142,27 +142,27 @@
       "description": "투자, 고용, 생산성, 산업 구조 변화를 보는 관점",
       "items": [
         {
-          "title": "EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5\" target=\"_blank\">EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5",
+          "title": "US giants eat further into Europe's investment market - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlFzVDBqeHExbll2Q2xGYmhfQTV1Q3hpaEdnek5NZ0FRckFsS1NIMU9vajlGeG9Wc0U2VWR3ZG1WTk9SajZwalpUd1pMNHhNZUJXSWs1WE1jNjJPemdHWm81d3R5MEM1T0dxWWJYOUpUM3I2bHktWWNIV2ZVLXgwZEp2Z2NOZ3h1YkRsa0Y3YlRrQWRsTlFRZjVORmtDRTVNZHJXUVl2UVdGajd0?oc=5\" target=\"_blank\">US giants eat further into Europe's investment market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlFzVDBqeHExbll2Q2xGYmhfQTV1Q3hpaEdnek5NZ0FRckFsS1NIMU9vajlGeG9Wc0U2VWR3ZG1WTk9SajZwalpUd1pMNHhNZUJXSWs1WE1jNjJPemdHWm81d3R5MEM1T0dxWWJYOUpUM3I2bHktWWNIV2ZVLXgwZEp2Z2NOZ3h1YkRsa0Y3YlRrQWRsTlFRZjVORmtDRTVNZHJXUVl2UVdGajd0?oc=5",
           "source": "Reuters AI",
           "publishedAt": "2026-12-09",
           "views": "18.0K"
         },
         {
-          "title": "India markets regulator partners with WhatsApp on investment scam alerts - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzBXQ1VheEZjT1JWY21pRUV0a3hlR09hMWZTZUpxckVKSkJjYm91WmFQS2haTWJ0RjF3aUw1RjJlcTRWa3lLZjl1d0FLcS1RdjZlajR1d0ZLVVQ3ZHdtelBfbFpFblotRDVyRnl5SFZQelowd3NWUGRxV1ZYOGdKVHNEQUlRN1lWM0RwbHZLbWdNSk1rV1ZrRWpnWHJ0TTFzLXBJR2dwQmw?oc=5\" target=\"_blank\">India markets regulator partners with WhatsApp on investment scam alerts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzBXQ1VheEZjT1JWY21pRUV0a3hlR09hMWZTZUpxckVKSkJjYm91WmFQS2haTWJ0RjF3aUw1RjJlcTRWa3lLZjl1d0FLcS1RdjZlajR1d0ZLVVQ3ZHdtelBfbFpFblotRDVyRnl5SFZQelowd3NWUGRxV1ZYOGdKVHNEQUlRN1lWM0RwbHZLbWdNSk1rV1ZrRWpnWHJ0TTFzLXBJR2dwQmw?oc=5",
-          "source": "Reuters AI",
+          "title": "S. Korean economy continues to expand on AI-related investment: KDI - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXo2SnRVYWo4RkRWQ05pY0tDTUpQWFRtdzExM09pLTFlVm93U3FkTmpfeXBiaW1aallvWXpTSkd3cmFrdGtGOFVyQWl3OXhmR01sZ3c5cWttZHJ2Q3hmVzZ6dG9GX2h6OU1RUW4xQmNtb19uRzYwQnJxdkhvT01QdTNuM002M3l4QlpuaDBjNmc3N3Z5MllVR2dNdXZaUUQ5U0RwR3o1WFpqZEZVZE5SedIBtgFBVV95cUxOUW9ldjY1N2FmeVdORkF5cFBCclZ6bl9xZExpZ19PYWt2SGxPNl9KSFA2T2FFcDdudDVsLTQwR0JDUzhzM0NWc0NyMUlHRS00TVNSdko1VGdPWkN1dWZxNHBQeTU0enl1YUV1SXNsck52eTBxRjM0NzZXdTQ1NnBFRTRFVVc5SWtFclNEaEZ1SkNTZm1IOHJ4OHh4X2JTNEM5SkJWN0o2aldqMVZLQU9nMG1QQVZMZw?oc=5\" target=\"_blank\">S. Korean economy continues to expand on AI-related investment: KDI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXo2SnRVYWo4RkRWQ05pY0tDTUpQWFRtdzExM09pLTFlVm93U3FkTmpfeXBiaW1aallvWXpTSkd3cmFrdGtGOFVyQWl3OXhmR01sZ3c5cWttZHJ2Q3hmVzZ6dG9GX2h6OU1RUW4xQmNtb19uRzYwQnJxdkhvT01QdTNuM002M3l4QlpuaDBjNmc3N3Z5MllVR2dNdXZaUUQ5U0RwR3o1WFpqZEZVZE5SedIBtgFBVV95cUxOUW9ldjY1N2FmeVdORkF5cFBCclZ6bl9xZExpZ19PYWt2SGxPNl9KSFA2T2FFcDdudDVsLTQwR0JDUzhzM0NWc0NyMUlHRS00TVNSdko1VGdPWkN1dWZxNHBQeTU0enl1YUV1SXNsck52eTBxRjM0NzZXdTQ1NnBFRTRFVVc5SWtFclNEaEZ1SkNTZm1IOHJ4OHh4X2JTNEM5SkJWN0o2aldqMVZLQU9nMG1QQVZMZw?oc=5",
+          "source": "The Korea Times",
           "publishedAt": "2026-12-08",
           "views": "18.0K"
         },
         {
-          "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5\" target=\"_blank\">Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
+          "title": "EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5\" target=\"_blank\">EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-07",
+          "publishedAt": "2026-12-08",
           "views": "18.0K"
         }
       ]
@@ -173,27 +173,27 @@
       "description": "어떤 산업이 AI를 먼저 가져가고 있는지 보는 관점",
       "items": [
         {
-          "title": "India regulator may dilute proposed insurance distribution reforms, industry sources say - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFqMnhnV2RBcnNTTURxU0VBcEhPd1BUbEh4QVh6cllIS1RvVmxENmkzUUU1cW11WHVSZDhNOFBrWEE1R3NqcG1WSVpkOWZhUDVDbjJFV3JhSmJwd2pHV2wyWlFSOENUVGdHTXF5cW1mTFFDbTBjZGc3RkRXS1BaY2RKZGdtMHd3QUlqRTltMGZaU0tKVkFrX1ZhOTdFak83YnV1TV9RakxMMFdpQkxOZTBiUzljdHJHdGlxamRlQjA1MFEzdi0w?oc=5\" target=\"_blank\">India regulator may dilute proposed insurance distribution reforms, industry sources say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFqMnhnV2RBcnNTTURxU0VBcEhPd1BUbEh4QVh6cllIS1RvVmxENmkzUUU1cW11WHVSZDhNOFBrWEE1R3NqcG1WSVpkOWZhUDVDbjJFV3JhSmJwd2pHV2wyWlFSOENUVGdHTXF5cW1mTFFDbTBjZGc3RkRXS1BaY2RKZGdtMHd3QUlqRTltMGZaU0tKVkFrX1ZhOTdFak83YnV1TV9RakxMMFdpQkxOZTBiUzljdHJHdGlxamRlQjA1MFEzdi0w?oc=5",
+          "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing - WIRED",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5\" target=\"_blank\">An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5",
+          "source": "WIRED AI",
+          "publishedAt": "2026-12-10",
+          "views": "13.0K"
+        },
+        {
+          "title": "Chinese executive charged in US Nvidia chip case says company operating normally - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5\" target=\"_blank\">Chinese executive charged in US Nvidia chip case says company operating normally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-09",
+          "publishedAt": "2026-12-10",
           "views": "13.0K"
         },
         {
-          "title": "SK Telecom brings homegrown AI chips into commercial services - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlE?oc=5\" target=\"_blank\">SK Telecom brings homegrown AI chips into commercial services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlE?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-08",
-          "views": "13.0K"
-        },
-        {
-          "title": "AI era exposes vulnerabilities in manufacturing sector - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDZTZWxma2FlZklramNBV205NnFqOUNjWXgtekh3QmRIMGRfRzV0UmMydjZOUkZ1cFQwREpUNEVrd1lWYTZSYVpDcEYxRW9fT3ZLaEJUUnEtOW5KX2RBcU1qT2JLUHhOczh4TDRBcDlRaFRSSG9CZ1dWeThuaWZna0ZIc2J0NnFHbVBQZEVfVE5YdDdYZzdQUUd3M1QtalJhUE1OdWpyV1kyRkJTSHVFaWFmaWvSAboBQVVfeXFMTlQ4d05YNV80V0VHMF9FRnBRUW5BbkFtX1lvV0laUjNxRHI4R2lTdzc3RnUzSU5VdENsNWtZMU1MWC1NLUZUNHNVdDBZUUJXWnJuWGJXUi01NmVoVkt0enc3RzllUUZEMmVmS1ZxYjFQWlQzbU96MmpkdlNRb3Rqa3NsU29CMkhpeFVxSGYwbjlEM0xTWF85eU12aVd1U3R2bFFMREFxQUhBRE12Smd0VU9fa1FBN1JRZEtB?oc=5\" target=\"_blank\">AI era exposes vulnerabilities in manufacturing sector</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDZTZWxma2FlZklramNBV205NnFqOUNjWXgtekh3QmRIMGRfRzV0UmMydjZOUkZ1cFQwREpUNEVrd1lWYTZSYVpDcEYxRW9fT3ZLaEJUUnEtOW5KX2RBcU1qT2JLUHhOczh4TDRBcDlRaFRSSG9CZ1dWeThuaWZna0ZIc2J0NnFHbVBQZEVfVE5YdDdYZzdQUUd3M1QtalJhUE1OdWpyV1kyRkJTSHVFaWFmaWvSAboBQVVfeXFMTlQ4d05YNV80V0VHMF9FRnBRUW5BbkFtX1lvV0laUjNxRHI4R2lTdzc3RnUzSU5VdENsNWtZMU1MWC1NLUZUNHNVdDBZUUJXWnJuWGJXUi01NmVoVkt0enc3RzllUUZEMmVmS1ZxYjFQWlQzbU96MmpkdlNRb3Rqa3NsU29CMkhpeFVxSGYwbjlEM0xTWF85eU12aVd1U3R2bFFMREFxQUhBRE12Smd0VU9fa1FBN1JRZEtB?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-08",
+          "title": "Rivian starts limited rollout of Point to Point assisted-driving tech - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5\" target=\"_blank\">Rivian starts limited rollout of Point to Point assisted-driving tech</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-10",
           "views": "13.0K"
         }
       ]
