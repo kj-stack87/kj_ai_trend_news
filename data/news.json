@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T14:22:35.125Z",
+  "lastUpdated": "2026-12-11T14:57:41.874Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,6 +49,14 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
+          "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model - WIRED",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUdxMTlmdzJJV2t0YnpyYzVXaTJYWE9aeEgzS1E0Z1FBVmIzQzhnNHJ1Uk9vT3J4ZmIzdThkWVBaNm1pdGllNDRRRE9MMTAzdHhUNXpSTFIzazN0c1J2WHlXYlYxaURxRHVuTGVkLXBFU01JYlVvczFuOFJmeDlYZjVaM0Vld2FZQzNKalJBOTVmV2tf?oc=5\" target=\"_blank\">The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUdxMTlmdzJJV2t0YnpyYzVXaTJYWE9aeEgzS1E0Z1FBVmIzQzhnNHJ1Uk9vT3J4ZmIzdThkWVBaNm1pdGllNDRRRE9MMTAzdHhUNXpSTFIzazN0c1J2WHlXYlYxaURxRHVuTGVkLXBFU01JYlVvczFuOFJmeDlYZjVaM0Vld2FZQzNKalJBOTVmV2tf?oc=5",
+          "source": "WIRED AI",
+          "publishedAt": "2026-12-10",
+          "views": "18.0K"
+        },
+        {
           "title": "VB data: Claude led Gemini 58% to 5% on code - VentureBeat",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0xqN3hXVnBNUFZubXo5RTdpMEx1TTJkUzNVNUpsMlhpNjJpR2treUVtcElvUUpMaFdERzVqRVowbDhOa3N3N1E4TVpyMXhlR0hreHBQNGlDWDk3SnhMZFZ1R1lFLXNhd3hFYWltUC1MXzFrSVpyUkhpOGtYSnRPUHVIMHRKVUpVd0JGWWdROEZOZ3pHVnJhWGdTSGNFMTVGbG9XNTN5N0ZfbDBaV3RIY2tqZnRKbGQtZEQ2ZFlVUHdMVkltbVBHZ21SWUpRd25qNkNlVVkwdW1vZ2c5ampOZDRlUlQ?oc=5\" target=\"_blank\">VB data: Claude led Gemini 58% to 5% on code</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0xqN3hXVnBNUFZubXo5RTdpMEx1TTJkUzNVNUpsMlhpNjJpR2treUVtcElvUUpMaFdERzVqRVowbDhOa3N3N1E4TVpyMXhlR0hreHBQNGlDWDk3SnhMZFZ1R1lFLXNhd3hFYWltUC1MXzFrSVpyUkhpOGtYSnRPUHVIMHRKVUpVd0JGWWdROEZOZ3pHVnJhWGdTSGNFMTVGbG9XNTN5N0ZfbDBaV3RIY2tqZnRKbGQtZEQ2ZFlVUHdMVkltbVBHZ21SWUpRd25qNkNlVVkwdW1vZ2c5ampOZDRlUlQ?oc=5",
@@ -58,18 +66,10 @@
         },
         {
           "title": "SK Telecom brings homegrown AI chips into commercial services - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlE?oc=5\" target=\"_blank\">SK Telecom brings homegrown AI chips into commercial services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlE?oc=5",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlHSAb8BQVVfeXFMTlpyWEVfcWF4YTZsSGs2VzRUaF9GOWxIYmNZRTV2MXQ0bmZlelNSc1A5ZTFISFNSRTFZR1VkNXMwbVJaU25VblBzbW0xVjRlU19mX0x4MFZPbXNBeWNyaXlQUkxBMWhNRHpPQlFkdnJiT2pIbkhuRHFoN3BUYUtpOG5oeVAxMUN4ekUteXExaHgxdGFkUTI0UWQ4SWVZZFByR3lhSG5LY1BRQlI5N09XdDBEUkFvWW5MU1Y2SHRON2c?oc=5\" target=\"_blank\">SK Telecom brings homegrown AI chips into commercial services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlHSAb8BQVVfeXFMTlpyWEVfcWF4YTZsSGs2VzRUaF9GOWxIYmNZRTV2MXQ0bmZlelNSc1A5ZTFISFNSRTFZR1VkNXMwbVJaU25VblBzbW0xVjRlU19mX0x4MFZPbXNBeWNyaXlQUkxBMWhNRHpPQlFkdnJiT2pIbkhuRHFoN3BUYUtpOG5oeVAxMUN4ekUteXExaHgxdGFkUTI0UWQ4SWVZZFByR3lhSG5LY1BRQlI5N09XdDBEUkFvWW5MU1Y2SHRON2c?oc=5",
           "source": "The Korea Times",
           "publishedAt": "2026-12-08",
-          "views": "18.0K"
-        },
-        {
-          "title": "Benchmarks don’t pay claims: Why healthcare needs more than AI models - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPNV9BaXc0WXpJdkFxSzhqTG1YenhmSlJvZktRaGdvWk5QYTQ4cDRLUXpCdmZobEVYNEp2T0VqTEEwelZoYnhEWGs4RkZkcVVZeXBrNDgzYlNhajhUdHl5Q09JbW13bElyU3hibk1rSlR3ZkZxWWtRd3l2ZmxVZ1JoLTloQzJuY3NNTVNqVkNKUmMxQ1VFMEw1QWowbTFUSTdGeURhbA?oc=5\" target=\"_blank\">Benchmarks don’t pay claims: Why healthcare needs more than AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNV9BaXc0WXpJdkFxSzhqTG1YenhmSlJvZktRaGdvWk5QYTQ4cDRLUXpCdmZobEVYNEp2T0VqTEEwelZoYnhEWGs4RkZkcVVZeXBrNDgzYlNhajhUdHl5Q09JbW13bElyU3hibk1rSlR3ZkZxWWtRd3l2ZmxVZ1JoLTloQzJuY3NNTVNqVkNKUmMxQ1VFMEw1QWowbTFUSTdGeURhbA?oc=5",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-05",
           "views": "18.0K"
         }
       ]
@@ -96,12 +96,12 @@
           "views": "18.0K"
         },
         {
-          "title": "INT21 deploys AI agent swarms for enterprise threat response - AI News",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5\" target=\"_blank\">INT21 deploys AI agent swarms for enterprise threat response</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI News</font>",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5",
-          "source": "AI News",
-          "publishedAt": "2026-12-03",
-          "views": "18.0K"
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5\" target=\"_blank\">AI agent Instinct rolls out its own app ahead of WhatsApp removal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-11",
+          "views": "13.0K"
         }
       ]
     },
@@ -142,27 +142,27 @@
       "description": "투자, 고용, 생산성, 산업 구조 변화를 보는 관점",
       "items": [
         {
+          "title": "Korea Investment Holdings to enter life insurance market with Cardif acquisition - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGxtdnBRUi0wdWFGSHh2TzlCNnh1SG9uTDRBaXpLOHpNNGo5TXFFT3M2RlJHUDJzb3d3NVBNZDVDd0lRQkJRNDl5YldVdFpZb0w0X0ZhTXRHUWl1V1dpS24wZWkxX3hjdTk4SWpFcFdOQlN0S3BnX0xfaEd5T0NJT1BZMWpSQm9welRxRWJvcDVQbnFzNzFreXRaWDczMEZRWmMyYVlqcXc5cjNWcldEYnl1ZGhJcHQ3Vm1STkoxbmVpSjRMUW14SUpnOXhpVTE4amdhX0dKOEFMVGPSAeABQVVfeXFMTk5qOFZ3clhxdm1XbmNaZjdqU2tGb19LMDRxZWNZYXNLRHFheFBMZHEzSmlUYnJkek9HaTNXYzA0dHJyRkFHNUdLWDdzRHdUd0o0YnVtalA0Ni1WaG9rZm1wXzlhR1p2VlB1bXhvdjRCWk5TTmhCMWx3dnFvUkpSVVVKOHRyUmtaalFNVzB2d3dMa19JbzZuOHdNbjBoZ2YyS1ZrT3U4MkZRSDFFRUpoeFZXdURaZWlIUVhGR29SSnA0UDZvZ2FqSlJndXU5M3haSHJCWWxVTzVLWlgwaUhrUjc?oc=5\" target=\"_blank\">Korea Investment Holdings to enter life insurance market with Cardif acquisition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGxtdnBRUi0wdWFGSHh2TzlCNnh1SG9uTDRBaXpLOHpNNGo5TXFFT3M2RlJHUDJzb3d3NVBNZDVDd0lRQkJRNDl5YldVdFpZb0w0X0ZhTXRHUWl1V1dpS24wZWkxX3hjdTk4SWpFcFdOQlN0S3BnX0xfaEd5T0NJT1BZMWpSQm9welRxRWJvcDVQbnFzNzFreXRaWDczMEZRWmMyYVlqcXc5cjNWcldEYnl1ZGhJcHQ3Vm1STkoxbmVpSjRMUW14SUpnOXhpVTE4amdhX0dKOEFMVGPSAeABQVVfeXFMTk5qOFZ3clhxdm1XbmNaZjdqU2tGb19LMDRxZWNZYXNLRHFheFBMZHEzSmlUYnJkek9HaTNXYzA0dHJyRkFHNUdLWDdzRHdUd0o0YnVtalA0Ni1WaG9rZm1wXzlhR1p2VlB1bXhvdjRCWk5TTmhCMWx3dnFvUkpSVVVKOHRyUmtaalFNVzB2d3dMa19JbzZuOHdNbjBoZ2YyS1ZrT3U4MkZRSDFFRUpoeFZXdURaZWlIUVhGR29SSnA0UDZvZ2FqSlJndXU5M3haSHJCWWxVTzVLWlgwaUhrUjc?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-11",
+          "views": "18.0K"
+        },
+        {
+          "title": "Free-marketeer Lisnard's plans to reshape France's economy - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE1JbGdFYU55dFEzYktPNEF6Qms4R2hnRk4xS1FDdmpwME02cEtsb0JzQXZMejF2U2tuSkpfd1FKTnFjOEtXNzFHUjZtVGs2OEUtLWtRTmVXaDVmU3VjT1E1VFZ1Yml5RWpoLXI5aDNScTlOVERhNmw4dDhtSXQyNE8ySU16WWJwTU4wRGFSc2ZzRnMwamRoU2ptaw?oc=5\" target=\"_blank\">Free-marketeer Lisnard's plans to reshape France's economy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE1JbGdFYU55dFEzYktPNEF6Qms4R2hnRk4xS1FDdmpwME02cEtsb0JzQXZMejF2U2tuSkpfd1FKTnFjOEtXNzFHUjZtVGs2OEUtLWtRTmVXaDVmU3VjT1E1VFZ1Yml5RWpoLXI5aDNScTlOVERhNmw4dDhtSXQyNE8ySU16WWJwTU4wRGFSc2ZzRnMwamRoU2ptaw?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-10",
+          "views": "18.0K"
+        },
+        {
           "title": "US giants eat further into Europe's investment market - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlFzVDBqeHExbll2Q2xGYmhfQTV1Q3hpaEdnek5NZ0FRckFsS1NIMU9vajlGeG9Wc0U2VWR3ZG1WTk9SajZwalpUd1pMNHhNZUJXSWs1WE1jNjJPemdHWm81d3R5MEM1T0dxWWJYOUpUM3I2bHktWWNIV2ZVLXgwZEp2Z2NOZ3h1YkRsa0Y3YlRrQWRsTlFRZjVORmtDRTVNZHJXUVl2UVdGajd0?oc=5\" target=\"_blank\">US giants eat further into Europe's investment market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlFzVDBqeHExbll2Q2xGYmhfQTV1Q3hpaEdnek5NZ0FRckFsS1NIMU9vajlGeG9Wc0U2VWR3ZG1WTk9SajZwalpUd1pMNHhNZUJXSWs1WE1jNjJPemdHWm81d3R5MEM1T0dxWWJYOUpUM3I2bHktWWNIV2ZVLXgwZEp2Z2NOZ3h1YkRsa0Y3YlRrQWRsTlFRZjVORmtDRTVNZHJXUVl2UVdGajd0?oc=5",
           "source": "Reuters AI",
           "publishedAt": "2026-12-09",
-          "views": "18.0K"
-        },
-        {
-          "title": "S. Korean economy continues to expand on AI-related investment: KDI - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXo2SnRVYWo4RkRWQ05pY0tDTUpQWFRtdzExM09pLTFlVm93U3FkTmpfeXBiaW1aallvWXpTSkd3cmFrdGtGOFVyQWl3OXhmR01sZ3c5cWttZHJ2Q3hmVzZ6dG9GX2h6OU1RUW4xQmNtb19uRzYwQnJxdkhvT01QdTNuM002M3l4QlpuaDBjNmc3N3Z5MllVR2dNdXZaUUQ5U0RwR3o1WFpqZEZVZE5SedIBtgFBVV95cUxOUW9ldjY1N2FmeVdORkF5cFBCclZ6bl9xZExpZ19PYWt2SGxPNl9KSFA2T2FFcDdudDVsLTQwR0JDUzhzM0NWc0NyMUlHRS00TVNSdko1VGdPWkN1dWZxNHBQeTU0enl1YUV1SXNsck52eTBxRjM0NzZXdTQ1NnBFRTRFVVc5SWtFclNEaEZ1SkNTZm1IOHJ4OHh4X2JTNEM5SkJWN0o2aldqMVZLQU9nMG1QQVZMZw?oc=5\" target=\"_blank\">S. Korean economy continues to expand on AI-related investment: KDI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXo2SnRVYWo4RkRWQ05pY0tDTUpQWFRtdzExM09pLTFlVm93U3FkTmpfeXBiaW1aallvWXpTSkd3cmFrdGtGOFVyQWl3OXhmR01sZ3c5cWttZHJ2Q3hmVzZ6dG9GX2h6OU1RUW4xQmNtb19uRzYwQnJxdkhvT01QdTNuM002M3l4QlpuaDBjNmc3N3Z5MllVR2dNdXZaUUQ5U0RwR3o1WFpqZEZVZE5SedIBtgFBVV95cUxOUW9ldjY1N2FmeVdORkF5cFBCclZ6bl9xZExpZ19PYWt2SGxPNl9KSFA2T2FFcDdudDVsLTQwR0JDUzhzM0NWc0NyMUlHRS00TVNSdko1VGdPWkN1dWZxNHBQeTU0enl1YUV1SXNsck52eTBxRjM0NzZXdTQ1NnBFRTRFVVc5SWtFclNEaEZ1SkNTZm1IOHJ4OHh4X2JTNEM5SkJWN0o2aldqMVZLQU9nMG1QQVZMZw?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-08",
-          "views": "18.0K"
-        },
-        {
-          "title": "EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5\" target=\"_blank\">EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-08",
           "views": "18.0K"
         }
       ]
@@ -173,26 +173,26 @@
       "description": "어떤 산업이 AI를 먼저 가져가고 있는지 보는 관점",
       "items": [
         {
+          "title": "Samsung chairman's son selected for military deployment to UAE - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlZCSXdNbGtzWld2VHdPRmtMM1pERFhEWkhNbGlLaGNwVnIyYkJVSTBMczFoMW51eDNZaEVPTjNYWTg5ZUtfd1FrQ3p0ZUZNM3A1MHB0NG5hSDVmSzFVUW8tTlpHZUx6TTcwZm1hdExwM193eVc1TkFEd2sxUzhQU1k0U0FFVl9ubGV0VWVmZU9LQlVybEh6blVlc3IyNThlVGlUUzFaRktySXBXSFFTempFXzZCb3RodUHSAb8BQVVfeXFMUE1ma2V0TEkxVzVVWjF2X1FVTWQ5TGNsQVU2NlFUNTJhTTBEUlM1NS1xSFktVXlWcFFCSTFMSDhyWW1xRFVWNG9jNlExYmUyS2JiQmkyUWtMT0tMd2VYZU5aTkF0YVVRcEVkdnM4QnI0LUNROGdrUE90WVFFd2JhUEdmZFRYMWJXX293VWhxd2dhRjIybERJQndfQmtCOVVtQkxJWVhQdEx3eHpfYmlTeDA0Q1RTazFIcUh3S2pFQzg?oc=5\" target=\"_blank\">Samsung chairman's son selected for military deployment to UAE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlZCSXdNbGtzWld2VHdPRmtMM1pERFhEWkhNbGlLaGNwVnIyYkJVSTBMczFoMW51eDNZaEVPTjNYWTg5ZUtfd1FrQ3p0ZUZNM3A1MHB0NG5hSDVmSzFVUW8tTlpHZUx6TTcwZm1hdExwM193eVc1TkFEd2sxUzhQU1k0U0FFVl9ubGV0VWVmZU9LQlVybEh6blVlc3IyNThlVGlUUzFaRktySXBXSFFTempFXzZCb3RodUHSAb8BQVVfeXFMUE1ma2V0TEkxVzVVWjF2X1FVTWQ5TGNsQVU2NlFUNTJhTTBEUlM1NS1xSFktVXlWcFFCSTFMSDhyWW1xRFVWNG9jNlExYmUyS2JiQmkyUWtMT0tMd2VYZU5aTkF0YVVRcEVkdnM4QnI0LUNROGdrUE90WVFFd2JhUEdmZFRYMWJXX293VWhxd2dhRjIybERJQndfQmtCOVVtQkxJWVhQdEx3eHpfYmlTeDA0Q1RTazFIcUh3S2pFQzg?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-11",
+          "views": "13.0K"
+        },
+        {
+          "title": "Volvo Cars in 'critical' situation, summons staff for meeting, GP reports, citing company email - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5\" target=\"_blank\">Volvo Cars in 'critical' situation, summons staff for meeting, GP reports, citing company email</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-11",
+          "views": "13.0K"
+        },
+        {
           "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing - WIRED",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5\" target=\"_blank\">An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5",
           "source": "WIRED AI",
-          "publishedAt": "2026-12-10",
-          "views": "13.0K"
-        },
-        {
-          "title": "Chinese executive charged in US Nvidia chip case says company operating normally - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5\" target=\"_blank\">Chinese executive charged in US Nvidia chip case says company operating normally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-10",
-          "views": "13.0K"
-        },
-        {
-          "title": "Rivian starts limited rollout of Point to Point assisted-driving tech - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5\" target=\"_blank\">Rivian starts limited rollout of Point to Point assisted-driving tech</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5",
-          "source": "Reuters AI",
           "publishedAt": "2026-12-10",
           "views": "13.0K"
         }
