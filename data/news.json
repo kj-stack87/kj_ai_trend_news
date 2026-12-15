@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T13:56:54.810Z",
+  "lastUpdated": "2026-12-15T19:29:23.732Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,6 +49,14 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
+          "title": "Samsung SDS, LG CNS, Megazone become official resellers of Anthropic's Claude - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVNSbXZOb21zdEJzMEoxaHFkSnh4ZFF3NDlsTllSNUpKNHBWaXdHZGxWSjlDdllhR05QWnR4S3JrTXVtRkJ6NmczdFNiaWFJa25uc2NkTE9XcVRxbU9xellMVDU3S2cwSTBVNGhRZk1BcFR4TGZTa3JxYTA4bW9WYmVZVWY5WXRDOHNUa25lRUdnNEVlX1pwUjViOE9NSXEyc3dibDNuTjFQanMyTGhiaFQ5QlM3elRYcS16MDlDaFFFRW9ScENJWk5YY9IB0AFBVV95cUxNcG9sNFdJMVA5SmdVYnYyaHRURmtTZlhKaHVvN1YyUXN0WGNINWR4eF9XV0tVb1RCMk0waHZpMlBrX1hIRE5WSnV3MnVGNmgzYzN0SW9Sc01zajl2aUZjMzZYQUZhUU0wU3NLN3JpYWxYeG90alQyTkpkQVk1dmtsOUJONW1sTHYxbnRlLThQNmtwTDFmMDUwdTRBUnlwekM0ZmRZNWt2dGhrMWdITXVvNTg2dl9mRk5ZRXpROTZpRUdORldUR0ZnUEtQUUVnQnY3?oc=5\" target=\"_blank\">Samsung SDS, LG CNS, Megazone become official resellers of Anthropic's Claude</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVNSbXZOb21zdEJzMEoxaHFkSnh4ZFF3NDlsTllSNUpKNHBWaXdHZGxWSjlDdllhR05QWnR4S3JrTXVtRkJ6NmczdFNiaWFJa25uc2NkTE9XcVRxbU9xellMVDU3S2cwSTBVNGhRZk1BcFR4TGZTa3JxYTA4bW9WYmVZVWY5WXRDOHNUa25lRUdnNEVlX1pwUjViOE9NSXEyc3dibDNuTjFQanMyTGhiaFQ5QlM3elRYcS16MDlDaFFFRW9ScENJWk5YY9IB0AFBVV95cUxNcG9sNFdJMVA5SmdVYnYyaHRURmtTZlhKaHVvN1YyUXN0WGNINWR4eF9XV0tVb1RCMk0waHZpMlBrX1hIRE5WSnV3MnVGNmgzYzN0SW9Sc01zajl2aUZjMzZYQUZhUU0wU3NLN3JpYWxYeG90alQyTkpkQVk1dmtsOUJONW1sTHYxbnRlLThQNmtwTDFmMDUwdTRBUnlwekM0ZmRZNWt2dGhrMWdITXVvNTg2dl9mRk5ZRXpROTZpRUdORldUR0ZnUEtQUUVnQnY3?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-15",
+          "views": "18.0K"
+        },
+        {
           "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model - WIRED",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUdxMTlmdzJJV2t0YnpyYzVXaTJYWE9aeEgzS1E0Z1FBVmIzQzhnNHJ1Uk9vT3J4ZmIzdThkWVBaNm1pdGllNDRRRE9MMTAzdHhUNXpSTFIzazN0c1J2WHlXYlYxaURxRHVuTGVkLXBFU01JYlVvczFuOFJmeDlYZjVaM0Vld2FZQzNKalJBOTVmV2tf?oc=5\" target=\"_blank\">The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUdxMTlmdzJJV2t0YnpyYzVXaTJYWE9aeEgzS1E0Z1FBVmIzQzhnNHJ1Uk9vT3J4ZmIzdThkWVBaNm1pdGllNDRRRE9MMTAzdHhUNXpSTFIzazN0c1J2WHlXYlYxaURxRHVuTGVkLXBFU01JYlVvczFuOFJmeDlYZjVaM0Vld2FZQzNKalJBOTVmV2tf?oc=5",
@@ -63,14 +71,6 @@
           "source": "VentureBeat AI",
           "publishedAt": "2026-12-09",
           "views": "18.0K"
-        },
-        {
-          "title": "SK Telecom brings homegrown AI chips into commercial services - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlHSAb8BQVVfeXFMTlpyWEVfcWF4YTZsSGs2VzRUaF9GOWxIYmNZRTV2MXQ0bmZlelNSc1A5ZTFISFNSRTFZR1VkNXMwbVJaU25VblBzbW0xVjRlU19mX0x4MFZPbXNBeWNyaXlQUkxBMWhNRHpPQlFkdnJiT2pIbkhuRHFoN3BUYUtpOG5oeVAxMUN4ekUteXExaHgxdGFkUTI0UWQ4SWVZZFByR3lhSG5LY1BRQlI5N09XdDBEUkFvWW5MU1Y2SHRON2c?oc=5\" target=\"_blank\">SK Telecom brings homegrown AI chips into commercial services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzRITkZEWkI2ak5SNG5wQ1puM18wQ3ljbHRjZEw5UTlsbUJqamVKVl9fX09lcVhaSmI2aFllYkF0TUxEaWpTN0duWXkteFJDUXdGSE9xOV9kZWZ5R18wQ0swZ0VxMEhWMTdQTHRlY19sdXA5NU9sRjctVTZZTjdnbUVheERRZ0R0MnF4SGZiLW1WWXFJNlVDQmY1S2o3MmVlX043dllmVDJLcmFhOUd6WjYweU5aS2ZMTlHSAb8BQVVfeXFMTlpyWEVfcWF4YTZsSGs2VzRUaF9GOWxIYmNZRTV2MXQ0bmZlelNSc1A5ZTFISFNSRTFZR1VkNXMwbVJaU25VblBzbW0xVjRlU19mX0x4MFZPbXNBeWNyaXlQUkxBMWhNRHpPQlFkdnJiT2pIbkhuRHFoN3BUYUtpOG5oeVAxMUN4ekUteXExaHgxdGFkUTI0UWQ4SWVZZFByR3lhSG5LY1BRQlI5N09XdDBEUkFvWW5MU1Y2SHRON2c?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-08",
-          "views": "18.0K"
         }
       ]
     },
@@ -80,27 +80,27 @@
       "description": "AI가 실제 업무와 서비스에 어떻게 들어가는지 보는 관점",
       "items": [
         {
-          "title": "[COVER STORY] Korea debuts state-backed AI agents for free public use - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPUW5yaWhESy0tNWJXY01vanVoWTgxOXlDbWlVMWMya1ZkUm1sQ0dURjRlbUZQTjRRSk5TSTVhU3djZU1QdnlRS3F2S2RwTS1JeUNVRTFkazdrVkVyR2ZuZksycHZDQWJ0eHJmeFlDbGZoNW82R1Q2SDJ5NUdUeHZqZTg1YzRLRUU0b0p1YVBMR1RnblRTMW5NTEtrdE5RYlA1UVZhMHFRUWszcUZaamItdy1yWEpoOVM1c196NHNXOTlvMGFpdGfSAcsBQVVfeXFMTkR5VE5yUkxneHlPZWpGa2xYWk5Xc1lxdFU5cnlqSFp3SEZ3YzQ1UnpCcVBCOHFidXBoVWx1dFZkaXBLcUdKSVdmbEZSdVVjekl1Tld1aGVmdzlWTzZ5YnNybG9JSzdFYXhCUlRSZmhmUkQwYzJnck5UbW4tektDNTdERTZXZzdoNHd3UE5lc3Y0dTZJMV9KcWV4YnJYdFoyb05GRklBQXEteGhldnRkSnBtSERjNFZCLWxPamd1eFNnTk5wWnp2ekFDWEU?oc=5\" target=\"_blank\">[COVER STORY] Korea debuts state-backed AI agents for free public use</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUW5yaWhESy0tNWJXY01vanVoWTgxOXlDbWlVMWMya1ZkUm1sQ0dURjRlbUZQTjRRSk5TSTVhU3djZU1QdnlRS3F2S2RwTS1JeUNVRTFkazdrVkVyR2ZuZksycHZDQWJ0eHJmeFlDbGZoNW82R1Q2SDJ5NUdUeHZqZTg1YzRLRUU0b0p1YVBMR1RnblRTMW5NTEtrdE5RYlA1UVZhMHFRUWszcUZaamItdy1yWEpoOVM1c196NHNXOTlvMGFpdGfSAcsBQVVfeXFMTkR5VE5yUkxneHlPZWpGa2xYWk5Xc1lxdFU5cnlqSFp3SEZ3YzQ1UnpCcVBCOHFidXBoVWx1dFZkaXBLcUdKSVdmbEZSdVVjekl1Tld1aGVmdzlWTzZ5YnNybG9JSzdFYXhCUlRSZmhmUkQwYzJnck5UbW4tektDNTdERTZXZzdoNHd3UE5lc3Y0dTZJMV9KcWV4YnJYdFoyb05GRklBQXEteGhldnRkSnBtSERjNFZCLWxPamd1eFNnTk5wWnp2ekFDWEU?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-14",
+          "title": "AI Agent Teams Event, Jan 20 in SF - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5\" target=\"_blank\">AI Agent Teams Event, Jan 20 in SF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-15",
           "views": "13.0K"
         },
         {
-          "title": "Facebook, Instagram, AI agent Muse experience service disruption - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWtCcVFjakNVc1FuQ0RjM1J0Tkl1anNpUUc1Y19LaU5abzZhaXhHX29pY212UDNqQ2xUbVRmWFg4RHJocmwwYnBqMGV0ZXVHNmxXUG5Sc1JNN2FIMzMySTBJbi1VNGpEODM4VUliX1IwU0RkWlFjeS14ZU5SaEdiVDh2MEJhZnYxT1BvYWthYWlndklaUGxvOGpiaWpxbWZCaXV1TUc0VGMtN3NVRVFreDlGT2kyMmRfeXR30gHAAUFVX3lxTFBxX1JIQkFSajNyQzA5eVlpa1NnOHF5SWZzYXpvLWpQZzJmZUlGWF9lM01aTFdXNnF1WWtTSE1MTy1JVmJqaFNGQmx2Y2Jha1IzRTgzc0NRWjhkWkR3cUd5N0ViOExhNEpDVHoxQjFWbkdid0o1cXk1WEFyUVBCZERnRGk3LU5ZWjZnX0UwV2ZVYm9XOVVDNmxzeUNFblc1WmhjTFhkNlJmYTRzVjBvUkJGNl90RVY2LTlIak1XSU9mSQ?oc=5\" target=\"_blank\">Facebook, Instagram, AI agent Muse experience service disruption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWtCcVFjakNVc1FuQ0RjM1J0Tkl1anNpUUc1Y19LaU5abzZhaXhHX29pY212UDNqQ2xUbVRmWFg4RHJocmwwYnBqMGV0ZXVHNmxXUG5Sc1JNN2FIMzMySTBJbi1VNGpEODM4VUliX1IwU0RkWlFjeS14ZU5SaEdiVDh2MEJhZnYxT1BvYWthYWlndklaUGxvOGpiaWpxbWZCaXV1TUc0VGMtN3NVRVFreDlGT2kyMmRfeXR30gHAAUFVX3lxTFBxX1JIQkFSajNyQzA5eVlpa1NnOHF5SWZzYXpvLWpQZzJmZUlGWF9lM01aTFdXNnF1WWtTSE1MTy1JVmJqaFNGQmx2Y2Jha1IzRTgzc0NRWjhkWkR3cUd5N0ViOExhNEpDVHoxQjFWbkdid0o1cXk1WEFyUVBCZERnRGk3LU5ZWjZnX0UwV2ZVYm9XOVVDNmxzeUNFblc1WmhjTFhkNlJmYTRzVjBvUkJGNl90RVY2LTlIak1XSU9mSQ?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-14",
+          "title": "NVIDIA launches Nemotron 3.5 decision model for agents - AI News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5\" target=\"_blank\">NVIDIA launches Nemotron 3.5 decision model for agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI News</font>",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5",
+          "source": "AI News",
+          "publishedAt": "2026-12-15",
           "views": "13.0K"
         },
         {
-          "title": "Wiz sign own free agent infielder Kim Sang-su - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFhJeXZ6c0s2cnI5QmsxamI4WjdoNEVqV1c1LUVKTUhxVlJWNzhhNjA1MXI4T0NaT1RadDhxS2taVE1ycDQtWlRFYldTRGRBal9qMzA3VDQtUmlHWmVEY1FpQTRVTE5uUHpiQzVlTW9qbzRLYms2MU9xbEVwc0hNMHhYdm1iQk82SmJodzBhdUhrT0Ez0gGaAUFVX3lxTE1IdW1WSTVhLTliN29RbjV0TnAxdVVnX01nZldNdXZJVzdCTW1EeXBoWldSYndkUkRvUE1NUnA4aDJkZENjeWFMZ0wyR1VBMTNPMUg5YklObVE3VjlUdy1aaGF6eHZkOXpHakVyUmJnQzdZcmx0WHZaVUFVTHNfRFRmNWN1ZnowcURQWHliVnJTckh2MmxYdFdwM1E?oc=5\" target=\"_blank\">Wiz sign own free agent infielder Kim Sang-su</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFhJeXZ6c0s2cnI5QmsxamI4WjdoNEVqV1c1LUVKTUhxVlJWNzhhNjA1MXI4T0NaT1RadDhxS2taVE1ycDQtWlRFYldTRGRBal9qMzA3VDQtUmlHWmVEY1FpQTRVTE5uUHpiQzVlTW9qbzRLYms2MU9xbEVwc0hNMHhYdm1iQk82SmJodzBhdUhrT0Ez0gGaAUFVX3lxTE1IdW1WSTVhLTliN29RbjV0TnAxdVVnX01nZldNdXZJVzdCTW1EeXBoWldSYndkUkRvUE1NUnA4aDJkZENjeWFMZ0wyR1VBMTNPMUg5YklObVE3VjlUdy1aaGF6eHZkOXpHakVyUmJnQzdZcmx0WHZaVUFVTHNfRFRmNWN1ZnowcURQWHliVnJTckh2MmxYdFdwM1E?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-14",
+          "title": "Huawei brings AI agents to cybersecurity operations in the Middle East - AI News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0pnS3c1cXBqdWVFLWFvNDhVVUpBbG53eDVwcHhfV2wwUWF4TnZzdmZfOEtYalFjclVJY1dabzM4VEZaX1dkVEo3RTVFUHh5RkYtZmdMNWRnMU1YdmRMM2lpenI3WXkxRWhPa0oxR2RKVG92aFZGSW51YnlvM1ZibkthV3o1VG1WcjE4Z0w2RmJuUW4zbzB3?oc=5\" target=\"_blank\">Huawei brings AI agents to cybersecurity operations in the Middle East</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI News</font>",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0pnS3c1cXBqdWVFLWFvNDhVVUpBbG53eDVwcHhfV2wwUWF4TnZzdmZfOEtYalFjclVJY1dabzM4VEZaX1dkVEo3RTVFUHh5RkYtZmdMNWRnMU1YdmRMM2lpenI3WXkxRWhPa0oxR2RKVG92aFZGSW51YnlvM1ZibkthV3o1VG1WcjE4Z0w2RmJuUW4zbzB3?oc=5",
+          "source": "AI News",
+          "publishedAt": "2026-12-15",
           "views": "13.0K"
         }
       ]
@@ -111,27 +111,27 @@
       "description": "규제, 책임, 신뢰, 저작권 같은 문제를 보는 관점",
       "items": [
         {
+          "title": "Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5\" target=\"_blank\">Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-15",
+          "views": "18.0K"
+        },
+        {
           "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5\" target=\"_blank\">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5\" target=\"_blank\">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
           "source": "TechCrunch AI",
           "publishedAt": "2026-12-12",
           "views": "18.0K"
         },
         {
-          "title": "Helm.ai Launches Open Box, Offering Its Perception, AI Policy and Simulation Software to Robotics, Industrial and Automotive Teams - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXF0Ui1LZkIxS2trQ0djWV9vNVJlaWxib2JFMU1GdzNlVXc2U1FsOTdhdnVhbEJKVXJFUVFpeVBObDBEVWJXVF9WaXZ1VDNtSFF6NG9rWXd4RW5oWk51aElxV2pkN1BEU2ZGcHBTMVlLMmd2Tk1nbW5OQmNaNV9pbTRMZmtvaHo5Ym0tS3I0Wnltc1RjOHl3aUpSLWhEbS1kaUJtX1drUDY3Vk1LbFRqWGp0Q1N4YlRoTlVLSWhpVXVXU3VmQ1B1VW5MQU96WkJ6c3hJVkpySFRpc0wxYzFHdUJxX0ppLXYtSGRkOU9IT0g?oc=5\" target=\"_blank\">Helm.ai Launches Open Box, Offering Its Perception, AI Policy and Simulation Software to Robotics, Industrial and Automotive Teams</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXF0Ui1LZkIxS2trQ0djWV9vNVJlaWxib2JFMU1GdzNlVXc2U1FsOTdhdnVhbEJKVXJFUVFpeVBObDBEVWJXVF9WaXZ1VDNtSFF6NG9rWXd4RW5oWk51aElxV2pkN1BEU2ZGcHBTMVlLMmd2Tk1nbW5OQmNaNV9pbTRMZmtvaHo5Ym0tS3I0Wnltc1RjOHl3aUpSLWhEbS1kaUJtX1drUDY3Vk1LbFRqWGp0Q1N4YlRoTlVLSWhpVXVXU3VmQ1B1VW5MQU96WkJ6c3hJVkpySFRpc0wxYzFHdUJxX0ppLXYtSGRkOU9IT0g?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-10",
-          "views": "18.0K"
-        },
-        {
-          "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5\" target=\"_blank\">Getty Images loses appeal in UK copyright lawsuit over AI image generator</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-10",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5\" target=\"_blank\">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-12",
           "views": "18.0K"
         }
       ]
@@ -158,12 +158,12 @@
           "views": "18.0K"
         },
         {
-          "title": "S. Korean economy continues to expand on AI-related investment: KDI - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXo2SnRVYWo4RkRWQ05pY0tDTUpQWFRtdzExM09pLTFlVm93U3FkTmpfeXBiaW1aallvWXpTSkd3cmFrdGtGOFVyQWl3OXhmR01sZ3c5cWttZHJ2Q3hmVzZ6dG9GX2h6OU1RUW4xQmNtb19uRzYwQnJxdkhvT01QdTNuM002M3l4QlpuaDBjNmc3N3Z5MllVR2dNdXZaUUQ5U0RwR3o1WFpqZEZVZE5SedIBtgFBVV95cUxOUW9ldjY1N2FmeVdORkF5cFBCclZ6bl9xZExpZ19PYWt2SGxPNl9KSFA2T2FFcDdudDVsLTQwR0JDUzhzM0NWc0NyMUlHRS00TVNSdko1VGdPWkN1dWZxNHBQeTU0enl1YUV1SXNsck52eTBxRjM0NzZXdTQ1NnBFRTRFVVc5SWtFclNEaEZ1SkNTZm1IOHJ4OHh4X2JTNEM5SkJWN0o2aldqMVZLQU9nMG1QQVZMZw?oc=5\" target=\"_blank\">S. Korean economy continues to expand on AI-related investment: KDI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXo2SnRVYWo4RkRWQ05pY0tDTUpQWFRtdzExM09pLTFlVm93U3FkTmpfeXBiaW1aallvWXpTSkd3cmFrdGtGOFVyQWl3OXhmR01sZ3c5cWttZHJ2Q3hmVzZ6dG9GX2h6OU1RUW4xQmNtb19uRzYwQnJxdkhvT01QdTNuM002M3l4QlpuaDBjNmc3N3Z5MllVR2dNdXZaUUQ5U0RwR3o1WFpqZEZVZE5SedIBtgFBVV95cUxOUW9ldjY1N2FmeVdORkF5cFBCclZ6bl9xZExpZ19PYWt2SGxPNl9KSFA2T2FFcDdudDVsLTQwR0JDUzhzM0NWc0NyMUlHRS00TVNSdko1VGdPWkN1dWZxNHBQeTU0enl1YUV1SXNsck52eTBxRjM0NzZXdTQ1NnBFRTRFVVc5SWtFclNEaEZ1SkNTZm1IOHJ4OHh4X2JTNEM5SkJWN0o2aldqMVZLQU9nMG1QQVZMZw?oc=5",
+          "title": "French competition watchdog fines Meta $295.35 mil. for abusing position in online ad market - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM3dzNmZiZEpkRTVHb2NyUFoycjdoZkthMVNaN1NqbFJicWgtUjRiOTlPM1dqOWh3SkQ0ZTZqN3pOZEhIX3RYX3VVMkhGR3A3cEFMVUdSLTQyQTRTUGlzUTctdDVxU3VYel9uN1drNENaaVQxN2NyX2hiZVZTSVgydU0wSnFxNk8tV3p5UFlTT2tyb1o2SGdSNm9sMTVfNmxPWkNrYmkyT08zN1I0azFDbzhqOHpkQ20zQmVNaHNwdnZRSkRjc044MnM3M3RlTkQzOHBJNnBsRDB0MjNKNzRUOFhpZ9IB6AFBVV95cUxOQTBvX0VMQUVYcmliaEVNSGZ4VHAtVS16LTlRSlVpRmlUVFB2SnNhYmduVnRGTTdQS1ROeWZQN1loTXhrX2I5dWpnOHY1X0laNk9uWTRoc0xkSHN6WVJIemxDcEZ3R2Rid3pWeFBodmFlS2JfdkpNMlNHSFc5UWhEYUVYRTM1Q202YjFVaWxFTjZDSHNEWGVoVGhkSVV4dFBET2RXQ09YODV0SkROU2kxZ0Z4RFNuWnVWRTVpZGkwUVN3bmNUOWxONHVXOGZrYklGOFRDcDhtLUVPZ2RmdlRiZmtfVXNtU082?oc=5\" target=\"_blank\">French competition watchdog fines Meta $295.35 mil. for abusing position in online ad market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM3dzNmZiZEpkRTVHb2NyUFoycjdoZkthMVNaN1NqbFJicWgtUjRiOTlPM1dqOWh3SkQ0ZTZqN3pOZEhIX3RYX3VVMkhGR3A3cEFMVUdSLTQyQTRTUGlzUTctdDVxU3VYel9uN1drNENaaVQxN2NyX2hiZVZTSVgydU0wSnFxNk8tV3p5UFlTT2tyb1o2SGdSNm9sMTVfNmxPWkNrYmkyT08zN1I0azFDbzhqOHpkQ20zQmVNaHNwdnZRSkRjc044MnM3M3RlTkQzOHBJNnBsRDB0MjNKNzRUOFhpZ9IB6AFBVV95cUxOQTBvX0VMQUVYcmliaEVNSGZ4VHAtVS16LTlRSlVpRmlUVFB2SnNhYmduVnRGTTdQS1ROeWZQN1loTXhrX2I5dWpnOHY1X0laNk9uWTRoc0xkSHN6WVJIemxDcEZ3R2Rid3pWeFBodmFlS2JfdkpNMlNHSFc5UWhEYUVYRTM1Q202YjFVaWxFTjZDSHNEWGVoVGhkSVV4dFBET2RXQ09YODV0SkROU2kxZ0Z4RFNuWnVWRTVpZGkwUVN3bmNUOWxONHVXOGZrYklGOFRDcDhtLUVPZ2RmdlRiZmtfVXNtU082?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-08",
-          "views": "18.0K"
+          "publishedAt": "2026-12-15",
+          "views": "13.0K"
         }
       ]
     },
@@ -173,27 +173,27 @@
       "description": "어떤 산업이 AI를 먼저 가져가고 있는지 보는 관점",
       "items": [
         {
-          "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5\" target=\"_blank\">Fed's Kashkari says he is not seeing signs AI industry is a bubble</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-13",
-          "views": "13.0K"
-        },
-        {
-          "title": "N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbnhxak1oVzFuTHV0OUdnZUtITXgyM01rZ0pZNHVFRjNYX1VJQUdHV2Z2WmQxd0N4eVRTWnBwaUpheHY4SjJBcm56R25aTzBWU0hPaWZrRzlNRmhza091LTVhQV92MTd1SUlGSTFWN2tHSlBzZVI0aDBvVU5JQmh5aFhmbmFNOVk1TEJKVEYwejFoQ092V21mUWg1bnFraDlKMHREQVBfdGNUSHJ3NXZLdU9xRHRoNjlINHppTG1YUTV3Tl9HemsxMmRPNmVidHRt0gHWAUFVX3lxTE50RzFPZUtrcFRLdExMWWpDbkQxTUZkWmNpMng2VWdEamJlNTdjQTM2UHNZelFkTFlUTko1b3hUOXd4MkpPNFdLRVZ4M0lqY2FaOVhQUEwwNHBUN0VILXZZck1HclZtcW1nTjZDY3VPcGRMd3JfcFVueTlmOVQ0UjF0QkpuSkhkdWE3RUpVeFFqQ09oUGdZbjlpSFFDb3pWSHZKNE12M2hvaVZPejcwU01DTmJ2eFJub053U05wQ2Vkdk9MTjFOSTk4TURaZmdfWkY3OUs1OGc?oc=5\" target=\"_blank\">N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbnhxak1oVzFuTHV0OUdnZUtITXgyM01rZ0pZNHVFRjNYX1VJQUdHV2Z2WmQxd0N4eVRTWnBwaUpheHY4SjJBcm56R25aTzBWU0hPaWZrRzlNRmhza091LTVhQV92MTd1SUlGSTFWN2tHSlBzZVI0aDBvVU5JQmh5aFhmbmFNOVk1TEJKVEYwejFoQ092V21mUWg1bnFraDlKMHREQVBfdGNUSHJ3NXZLdU9xRHRoNjlINHppTG1YUTV3Tl9HemsxMmRPNmVidHRt0gHWAUFVX3lxTE50RzFPZUtrcFRLdExMWWpDbkQxTUZkWmNpMng2VWdEamJlNTdjQTM2UHNZelFkTFlUTko1b3hUOXd4MkpPNFdLRVZ4M0lqY2FaOVhQUEwwNHBUN0VILXZZck1HclZtcW1nTjZDY3VPcGRMd3JfcFVueTlmOVQ0UjF0QkpuSkhkdWE3RUpVeFFqQ09oUGdZbjlpSFFDb3pWSHZKNE12M2hvaVZPejcwU01DTmJ2eFJub053U05wQ2Vkdk9MTjFOSTk4TURaZmdfWkY3OUs1OGc?oc=5",
+          "title": "GKL, Kangwon Land join forces to map casino industry's future - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUgwLUhEakxTUlBmc1dNTXIwQmRXSzNVTThpT2dOYzVJb1hELWh6Y095dWhzOHNYT3ZBU0N2eEFYbDA2VXcwVF9zMUxfRjQ0b0xUWktPVnhoM0NyckNyZ1VZRUFUQnZQTEljMEJfOXRnWlFaODZSNmN5cTNXWU43eG1vcTJYSmxCVEhzMHhfYl9NLV9IUWhuMmRMZEd4QUhhY0NPbHhLUUt2QnFWUU5KWjFvUS1seDjSAbwBQVVfeXFMUGtxeDdTdld0LXdwYzMyT0lXWWQtYVJLOVk4cF9SSlNKZDZrcHM0eVZMb21IX1JkMVN3cVlxa0dka0JwQjVyVHU1SV9NUmRRanhXX1pZX0kxUUt5Rk9WOGh2d3daaXFZcm1qSVVuSVY3UW9kNW1MZWw5MXlOallNSXJaMDhtVlRKRnQwREhmUHMtXzFuV2NaY21EM1FUOWppSjUzNDdBOGpncDFLU05leHVjcFZnNGFKakY0Rlg?oc=5\" target=\"_blank\">GKL, Kangwon Land join forces to map casino industry's future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUgwLUhEakxTUlBmc1dNTXIwQmRXSzNVTThpT2dOYzVJb1hELWh6Y095dWhzOHNYT3ZBU0N2eEFYbDA2VXcwVF9zMUxfRjQ0b0xUWktPVnhoM0NyckNyZ1VZRUFUQnZQTEljMEJfOXRnWlFaODZSNmN5cTNXWU43eG1vcTJYSmxCVEhzMHhfYl9NLV9IUWhuMmRMZEd4QUhhY0NPbHhLUUt2QnFWUU5KWjFvUS1seDjSAbwBQVVfeXFMUGtxeDdTdld0LXdwYzMyT0lXWWQtYVJLOVk4cF9SSlNKZDZrcHM0eVZMb21IX1JkMVN3cVlxa0dka0JwQjVyVHU1SV9NUmRRanhXX1pZX0kxUUt5Rk9WOGh2d3daaXFZcm1qSVVuSVY3UW9kNW1MZWw5MXlOallNSXJaMDhtVlRKRnQwREhmUHMtXzFuV2NaY21EM1FUOWppSjUzNDdBOGpncDFLU05leHVjcFZnNGFKakY0Rlg?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-12",
+          "publishedAt": "2026-12-15",
           "views": "13.0K"
         },
         {
-          "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5\" target=\"_blank\">North Korea warns Japan's missile deployments will become targets for its strategic weapons</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-12",
+          "title": "The workforce intelligence gap holding back your AI strategy - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NfTGpjaEx6RlprWFYybHdRU28wQkRramYtT3VFYkhpWWpPNVA5VFNpOVgyS3dfeHliTndfWWFadjJNSV9tOG16bzRuTzRzWldsQ1Z1SUliVk9KMWRjNVJHSzBTQ3pScDl5N0ZqekhIT2lvRGxJQ0k2MDI2TnlxbFVjaE00aHBOaHhrN0FtNzhZd0k3Nkt2YWthQQ?oc=5\" target=\"_blank\">The workforce intelligence gap holding back your AI strategy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NfTGpjaEx6RlprWFYybHdRU28wQkRramYtT3VFYkhpWWpPNVA5VFNpOVgyS3dfeHliTndfWWFadjJNSV9tOG16bzRuTzRzWldsQ1Z1SUliVk9KMWRjNVJHSzBTQ3pScDl5N0ZqekhIT2lvRGxJQ0k2MDI2TnlxbFVjaE00aHBOaHhrN0FtNzhZd0k3Nkt2YWthQQ?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-15",
+          "views": "13.0K"
+        },
+        {
+          "title": "Converge Raises $25 Million Series B on Path to Become Industry’s Leading Profitable Cyber Insurtech - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPbWZYWHRwRmhyOVlHRFV1WGdWaXJQUmZCaFYtbmRPWDVoQk41Ni1vMnBYenliUlZud0pZNEZhdWFxRjNsOGY0aTRTb3NLT3diNDVjeXowaFM4a3dFa0FBR3RtU25EUFJUeFFocEVGZW0yR2dHMXJGQ2hwWEd6ZWs0ckVpcHV1SktqUFZOQ0d6V3E0eGdsSHhJYm9IaEZMQm0yWVlLRk14ZkFhZDN5RUw3Ym00dFBtM1JiekhUdzdFMUtjbkRDeGwzbmpXNA?oc=5\" target=\"_blank\">Converge Raises $25 Million Series B on Path to Become Industry’s Leading Profitable Cyber Insurtech</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbWZYWHRwRmhyOVlHRFV1WGdWaXJQUmZCaFYtbmRPWDVoQk41Ni1vMnBYenliUlZud0pZNEZhdWFxRjNsOGY0aTRTb3NLT3diNDVjeXowaFM4a3dFa0FBR3RtU25EUFJUeFFocEVGZW0yR2dHMXJGQ2hwWEd6ZWs0ckVpcHV1SktqUFZOQ0d6V3E0eGdsSHhJYm9IaEZMQm0yWVlLRk14ZkFhZDN5RUw3Ym00dFBtM1JiekhUdzdFMUtjbkRDeGwzbmpXNA?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-15",
           "views": "13.0K"
         }
       ]
