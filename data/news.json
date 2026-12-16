@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T19:29:23.732Z",
+  "lastUpdated": "2026-12-16T11:42:51.903Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,6 +49,14 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
+          "title": "STMicro to buy Almae laser chip technology capacity - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnpQbU9CNmxHc1VqUGRjYUc4VUhyY21zdUpVTHdndWZTRm9NSWQtV0xrQjhyMnFPZ3lLMVhQdTlvSHdZVk9MblYwbFdCUzdZdXRCZF9PYTlQZUtkamx3aEcxWmwwRlpER0tLTWstVXZ4eFdQbzIwV1pveXN5N2p5bE55VHp3UUhOQWdsdl8xR3RKOXJaeURkd25mSQ?oc=5\" target=\"_blank\">STMicro to buy Almae laser chip technology capacity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnpQbU9CNmxHc1VqUGRjYUc4VUhyY21zdUpVTHdndWZTRm9NSWQtV0xrQjhyMnFPZ3lLMVhQdTlvSHdZVk9MblYwbFdCUzdZdXRCZF9PYTlQZUtkamx3aEcxWmwwRlpER0tLTWstVXZ4eFdQbzIwV1pveXN5N2p5bE55VHp3UUhOQWdsdl8xR3RKOXJaeURkd25mSQ?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-16",
+          "views": "18.0K"
+        },
+        {
           "title": "Samsung SDS, LG CNS, Megazone become official resellers of Anthropic's Claude - The Korea Times",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVNSbXZOb21zdEJzMEoxaHFkSnh4ZFF3NDlsTllSNUpKNHBWaXdHZGxWSjlDdllhR05QWnR4S3JrTXVtRkJ6NmczdFNiaWFJa25uc2NkTE9XcVRxbU9xellMVDU3S2cwSTBVNGhRZk1BcFR4TGZTa3JxYTA4bW9WYmVZVWY5WXRDOHNUa25lRUdnNEVlX1pwUjViOE9NSXEyc3dibDNuTjFQanMyTGhiaFQ5QlM3elRYcS16MDlDaFFFRW9ScENJWk5YY9IB0AFBVV95cUxNcG9sNFdJMVA5SmdVYnYyaHRURmtTZlhKaHVvN1YyUXN0WGNINWR4eF9XV0tVb1RCMk0waHZpMlBrX1hIRE5WSnV3MnVGNmgzYzN0SW9Sc01zajl2aUZjMzZYQUZhUU0wU3NLN3JpYWxYeG90alQyTkpkQVk1dmtsOUJONW1sTHYxbnRlLThQNmtwTDFmMDUwdTRBUnlwekM0ZmRZNWt2dGhrMWdITXVvNTg2dl9mRk5ZRXpROTZpRUdORldUR0ZnUEtQUUVnQnY3?oc=5\" target=\"_blank\">Samsung SDS, LG CNS, Megazone become official resellers of Anthropic's Claude</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVNSbXZOb21zdEJzMEoxaHFkSnh4ZFF3NDlsTllSNUpKNHBWaXdHZGxWSjlDdllhR05QWnR4S3JrTXVtRkJ6NmczdFNiaWFJa25uc2NkTE9XcVRxbU9xellMVDU3S2cwSTBVNGhRZk1BcFR4TGZTa3JxYTA4bW9WYmVZVWY5WXRDOHNUa25lRUdnNEVlX1pwUjViOE9NSXEyc3dibDNuTjFQanMyTGhiaFQ5QlM3elRYcS16MDlDaFFFRW9ScENJWk5YY9IB0AFBVV95cUxNcG9sNFdJMVA5SmdVYnYyaHRURmtTZlhKaHVvN1YyUXN0WGNINWR4eF9XV0tVb1RCMk0waHZpMlBrX1hIRE5WSnV3MnVGNmgzYzN0SW9Sc01zajl2aUZjMzZYQUZhUU0wU3NLN3JpYWxYeG90alQyTkpkQVk1dmtsOUJONW1sTHYxbnRlLThQNmtwTDFmMDUwdTRBUnlwekM0ZmRZNWt2dGhrMWdITXVvNTg2dl9mRk5ZRXpROTZpRUdORldUR0ZnUEtQUUVnQnY3?oc=5",
@@ -57,19 +65,11 @@
           "views": "18.0K"
         },
         {
-          "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model - WIRED",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUdxMTlmdzJJV2t0YnpyYzVXaTJYWE9aeEgzS1E0Z1FBVmIzQzhnNHJ1Uk9vT3J4ZmIzdThkWVBaNm1pdGllNDRRRE9MMTAzdHhUNXpSTFIzazN0c1J2WHlXYlYxaURxRHVuTGVkLXBFU01JYlVvczFuOFJmeDlYZjVaM0Vld2FZQzNKalJBOTVmV2tf?oc=5\" target=\"_blank\">The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUdxMTlmdzJJV2t0YnpyYzVXaTJYWE9aeEgzS1E0Z1FBVmIzQzhnNHJ1Uk9vT3J4ZmIzdThkWVBaNm1pdGllNDRRRE9MMTAzdHhUNXpSTFIzazN0c1J2WHlXYlYxaURxRHVuTGVkLXBFU01JYlVvczFuOFJmeDlYZjVaM0Vld2FZQzNKalJBOTVmV2tf?oc=5",
-          "source": "WIRED AI",
-          "publishedAt": "2026-12-10",
-          "views": "18.0K"
-        },
-        {
-          "title": "VB data: Claude led Gemini 58% to 5% on code - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0xqN3hXVnBNUFZubXo5RTdpMEx1TTJkUzNVNUpsMlhpNjJpR2treUVtcElvUUpMaFdERzVqRVowbDhOa3N3N1E4TVpyMXhlR0hreHBQNGlDWDk3SnhMZFZ1R1lFLXNhd3hFYWltUC1MXzFrSVpyUkhpOGtYSnRPUHVIMHRKVUpVd0JGWWdROEZOZ3pHVnJhWGdTSGNFMTVGbG9XNTN5N0ZfbDBaV3RIY2tqZnRKbGQtZEQ2ZFlVUHdMVkltbVBHZ21SWUpRd25qNkNlVVkwdW1vZ2c5ampOZDRlUlQ?oc=5\" target=\"_blank\">VB data: Claude led Gemini 58% to 5% on code</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0xqN3hXVnBNUFZubXo5RTdpMEx1TTJkUzNVNUpsMlhpNjJpR2treUVtcElvUUpMaFdERzVqRVowbDhOa3N3N1E4TVpyMXhlR0hreHBQNGlDWDk3SnhMZFZ1R1lFLXNhd3hFYWltUC1MXzFrSVpyUkhpOGtYSnRPUHVIMHRKVUpVd0JGWWdROEZOZ3pHVnJhWGdTSGNFMTVGbG9XNTN5N0ZfbDBaV3RIY2tqZnRKbGQtZEQ2ZFlVUHdMVkltbVBHZ21SWUpRd25qNkNlVVkwdW1vZ2c5ampOZDRlUlQ?oc=5",
+          "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5\" target=\"_blank\">Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5",
           "source": "VentureBeat AI",
-          "publishedAt": "2026-12-09",
+          "publishedAt": "2026-12-15",
           "views": "18.0K"
         }
       ]
@@ -80,27 +80,27 @@
       "description": "AI가 실제 업무와 서비스에 어떻게 들어가는지 보는 관점",
       "items": [
         {
-          "title": "AI Agent Teams Event, Jan 20 in SF - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5\" target=\"_blank\">AI Agent Teams Event, Jan 20 in SF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-15",
+          "title": "Naver joins agentic AI race with Bird assistant - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ19zRVFzNS1oNEFXYllsSzg1UGxoLW82bTBrbmRqSmtJV0VvYV9oRnhvWEtKcFZUQUtMM2xNTnRoLXdJX0N6Rkc3bjhZSTVaQ254OGZjWU1KZ3JNX01tRG9lRV9UWVk2Um9FM2VEbkVHYVFTRkwySkdKUHpNQzRoVW43SWVSSFFvM2hFQUhLZ2tMUEMwczZwSzQyemROMDRlN0lOclU1S3ZVYUXSAbABQVVfeXFMT0hjVm5qMi1wdkJlVHRsNEZ1QVBPQVZhekxMSWthUmxXangzYXk5Z2FOZEJWU3NtTVBNTk40UlhoY0FkME5vNmpDY2FGS3Zmd3R0dktZR2MzQW56VDY2TkFNcU9XM01ZYTJTUXl5eFJfaG02dV9ObnVsUFdPSHo0enc3WkptYXNfUEhJNVRfdUtVNWJNZTdFY3lBVlN4SXpjaTBwSTlYNnJRNjVWSkVwaGg?oc=5\" target=\"_blank\">Naver joins agentic AI race with Bird assistant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ19zRVFzNS1oNEFXYllsSzg1UGxoLW82bTBrbmRqSmtJV0VvYV9oRnhvWEtKcFZUQUtMM2xNTnRoLXdJX0N6Rkc3bjhZSTVaQ254OGZjWU1KZ3JNX01tRG9lRV9UWVk2Um9FM2VEbkVHYVFTRkwySkdKUHpNQzRoVW43SWVSSFFvM2hFQUhLZ2tMUEMwczZwSzQyemROMDRlN0lOclU1S3ZVYUXSAbABQVVfeXFMT0hjVm5qMi1wdkJlVHRsNEZ1QVBPQVZhekxMSWthUmxXangzYXk5Z2FOZEJWU3NtTVBNTk40UlhoY0FkME5vNmpDY2FGS3Zmd3R0dktZR2MzQW56VDY2TkFNcU9XM01ZYTJTUXl5eFJfaG02dV9ObnVsUFdPSHo0enc3WkptYXNfUEhJNVRfdUtVNWJNZTdFY3lBVlN4SXpjaTBwSTlYNnJRNjVWSkVwaGg?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-16",
+          "views": "18.0K"
+        },
+        {
+          "title": "Exclusive: Kakao Pay links payment service to Meta AI agent Muse - ETNEWS",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE43eEd2dUloR3BuRmVRM3hVcENHOW1Wd1pjdXBlMEZWY19SbnZBdFdVeHhtZWFKZlRtUjZqMUpkZkR0WndTOS1sYjN2Mk0?oc=5\" target=\"_blank\">Exclusive: Kakao Pay links payment service to Meta AI agent Muse</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43eEd2dUloR3BuRmVRM3hVcENHOW1Wd1pjdXBlMEZWY19SbnZBdFdVeHhtZWFKZlRtUjZqMUpkZkR0WndTOS1sYjN2Mk0?oc=5",
+          "source": "전자신문",
+          "publishedAt": "2026-12-16",
           "views": "13.0K"
         },
         {
-          "title": "NVIDIA launches Nemotron 3.5 decision model for agents - AI News",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5\" target=\"_blank\">NVIDIA launches Nemotron 3.5 decision model for agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI News</font>",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5",
-          "source": "AI News",
-          "publishedAt": "2026-12-15",
-          "views": "13.0K"
-        },
-        {
-          "title": "Huawei brings AI agents to cybersecurity operations in the Middle East - AI News",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0pnS3c1cXBqdWVFLWFvNDhVVUpBbG53eDVwcHhfV2wwUWF4TnZzdmZfOEtYalFjclVJY1dabzM4VEZaX1dkVEo3RTVFUHh5RkYtZmdMNWRnMU1YdmRMM2lpenI3WXkxRWhPa0oxR2RKVG92aFZGSW51YnlvM1ZibkthV3o1VG1WcjE4Z0w2RmJuUW4zbzB3?oc=5\" target=\"_blank\">Huawei brings AI agents to cybersecurity operations in the Middle East</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI News</font>",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0pnS3c1cXBqdWVFLWFvNDhVVUpBbG53eDVwcHhfV2wwUWF4TnZzdmZfOEtYalFjclVJY1dabzM4VEZaX1dkVEo3RTVFUHh5RkYtZmdMNWRnMU1YdmRMM2lpenI3WXkxRWhPa0oxR2RKVG92aFZGSW51YnlvM1ZibkthV3o1VG1WcjE4Z0w2RmJuUW4zbzB3?oc=5",
-          "source": "AI News",
-          "publishedAt": "2026-12-15",
+          "title": "Pickle Launches Korean Unit, Eyes Becoming Nation's Go-To AI Assistant - ETNEWS",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IOXdqeG4xR0hGd0FVc25wQ1RwcWVYUWNLTWVKLVNja093aEJGZEJFeFhZdlhXQzE3MV9IOS1ramlVbUF1dHA4ZlpkQ0E?oc=5\" target=\"_blank\">Pickle Launches Korean Unit, Eyes Becoming Nation's Go-To AI Assistant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IOXdqeG4xR0hGd0FVc25wQ1RwcWVYUWNLTWVKLVNja093aEJGZEJFeFhZdlhXQzE3MV9IOS1ramlVbUF1dHA4ZlpkQ0E?oc=5",
+          "source": "전자신문",
+          "publishedAt": "2026-12-16",
           "views": "13.0K"
         }
       ]
@@ -110,6 +110,14 @@
       "hashtag": "#윤리",
       "description": "규제, 책임, 신뢰, 저작권 같은 문제를 보는 관점",
       "items": [
+        {
+          "title": "India opens to free trade with developed world in historic policy pivot - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5\" target=\"_blank\">India opens to free trade with developed world in historic policy pivot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-16",
+          "views": "18.0K"
+        },
         {
           "title": "Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5\" target=\"_blank\">Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
@@ -122,14 +130,6 @@
           "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5\" target=\"_blank\">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-12",
-          "views": "18.0K"
-        },
-        {
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5\" target=\"_blank\">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjJJaXhRQld0NVFoejE0eFBUaUJLYXpPMmNsRWg0cExQQlViekUxTktyYS1yQXlsMVVVU0UwWmUtMjRXN0w3QlVSVFRuX0dIVUxMbHg4cXhLVG1mOUttRnJwZFJrTTFieFhCNEhod29hQU05dWVYNFd0YXRuUE02azY1aUpYVXpUalM2QXdFVmJYZVdvdTdUQVk2WGhEOGVmNGg5S1gyV1loXzJkRVlUTDcySzBOaWZJTDJSTXlPc0dURHdxLVJhc1hTb1ZETWgwREtjYWlkT2RDSHREazJEYzYtWVhaajMy?oc=5",
           "source": "TechCrunch AI",
           "publishedAt": "2026-12-12",
           "views": "18.0K"
@@ -150,19 +150,19 @@
           "views": "18.0K"
         },
         {
-          "title": "Korean economy grows faster than expected in Q3 on strong exports, investment: BOK - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNWU83TXBWS1pmTlVFUFJ1ZmFPelREV2dyR3hzcTVaNUgweUR3VUtiQlpzVXlPWm9KZ3FULU9XNjJnZlVCWDQ2NzdoZkJyOUxESGRqRzlQY0ktYkRIVmFCVWZaSEk1YUZxMEM1anBiTnFiQTQ1YnVLNU5ORWVXb0p6THlKR3lWRnZTYk1SMEw1MVZzWUduNTVmY2tMR0NyYXgza2VWTDY5czNncklOaFp0MExPRU82VWVVX3RuYUMxZnFQSWJa0gHKAUFVX3lxTFBFNmN1Sml6amFBZTlBV1BzQk04SlZqTGFaTlRUcTEzMlQwRlVYMlFUYTVKeFJiNE5sVDA1SDJkcGs2TVdHdHBiUl9HeTFJUWdDRm9xM1ViQzlLb2RrbVFMeGlqYmJBdlpfNktJR2VfYWlrOHJxd1hOcUJqOFhraFVmbFJzN3Y4Zkp0Zl9CT2tfdkNCSXB4WDdBRERnR1E5UzhkQ2o3UFplSkc2RDNOM2pmXzVMSk9aZk51VHcySzVVSEJiQld6cUx1aHc?oc=5\" target=\"_blank\">Korean economy grows faster than expected in Q3 on strong exports, investment: BOK</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWU83TXBWS1pmTlVFUFJ1ZmFPelREV2dyR3hzcTVaNUgweUR3VUtiQlpzVXlPWm9KZ3FULU9XNjJnZlVCWDQ2NzdoZkJyOUxESGRqRzlQY0ktYkRIVmFCVWZaSEk1YUZxMEM1anBiTnFiQTQ1YnVLNU5ORWVXb0p6THlKR3lWRnZTYk1SMEw1MVZzWUduNTVmY2tMR0NyYXgza2VWTDY5czNncklOaFp0MExPRU82VWVVX3RuYUMxZnFQSWJa0gHKAUFVX3lxTFBFNmN1Sml6amFBZTlBV1BzQk04SlZqTGFaTlRUcTEzMlQwRlVYMlFUYTVKeFJiNE5sVDA1SDJkcGs2TVdHdHBiUl9HeTFJUWdDRm9xM1ViQzlLb2RrbVFMeGlqYmJBdlpfNktJR2VfYWlrOHJxd1hOcUJqOFhraFVmbFJzN3Y4Zkp0Zl9CT2tfdkNCSXB4WDdBRERnR1E5UzhkQ2o3UFplSkc2RDNOM2pmXzVMSk9aZk51VHcySzVVSEJiQld6cUx1aHc?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-08",
-          "views": "18.0K"
+          "title": "LG Innotek to Invest KRW3 Trillion in Chip Substrates, Eyeing High-End AI Market - ETNEWS",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4amhiVEJEcF83a3N6NGY3OV9ZYy1KenRCbEM3clltSElyLTBPNkFvUWh2RkctSVZITWdXdDBEZlRnSU5KanRLbllxZkM?oc=5\" target=\"_blank\">LG Innotek to Invest KRW3 Trillion in Chip Substrates, Eyeing High-End AI Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4amhiVEJEcF83a3N6NGY3OV9ZYy1KenRCbEM3clltSElyLTBPNkFvUWh2RkctSVZITWdXdDBEZlRnSU5KanRLbllxZkM?oc=5",
+          "source": "전자신문",
+          "publishedAt": "2026-12-16",
+          "views": "13.0K"
         },
         {
-          "title": "French competition watchdog fines Meta $295.35 mil. for abusing position in online ad market - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM3dzNmZiZEpkRTVHb2NyUFoycjdoZkthMVNaN1NqbFJicWgtUjRiOTlPM1dqOWh3SkQ0ZTZqN3pOZEhIX3RYX3VVMkhGR3A3cEFMVUdSLTQyQTRTUGlzUTctdDVxU3VYel9uN1drNENaaVQxN2NyX2hiZVZTSVgydU0wSnFxNk8tV3p5UFlTT2tyb1o2SGdSNm9sMTVfNmxPWkNrYmkyT08zN1I0azFDbzhqOHpkQ20zQmVNaHNwdnZRSkRjc044MnM3M3RlTkQzOHBJNnBsRDB0MjNKNzRUOFhpZ9IB6AFBVV95cUxOQTBvX0VMQUVYcmliaEVNSGZ4VHAtVS16LTlRSlVpRmlUVFB2SnNhYmduVnRGTTdQS1ROeWZQN1loTXhrX2I5dWpnOHY1X0laNk9uWTRoc0xkSHN6WVJIemxDcEZ3R2Rid3pWeFBodmFlS2JfdkpNMlNHSFc5UWhEYUVYRTM1Q202YjFVaWxFTjZDSHNEWGVoVGhkSVV4dFBET2RXQ09YODV0SkROU2kxZ0Z4RFNuWnVWRTVpZGkwUVN3bmNUOWxONHVXOGZrYklGOFRDcDhtLUVPZ2RmdlRiZmtfVXNtU082?oc=5\" target=\"_blank\">French competition watchdog fines Meta $295.35 mil. for abusing position in online ad market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM3dzNmZiZEpkRTVHb2NyUFoycjdoZkthMVNaN1NqbFJicWgtUjRiOTlPM1dqOWh3SkQ0ZTZqN3pOZEhIX3RYX3VVMkhGR3A3cEFMVUdSLTQyQTRTUGlzUTctdDVxU3VYel9uN1drNENaaVQxN2NyX2hiZVZTSVgydU0wSnFxNk8tV3p5UFlTT2tyb1o2SGdSNm9sMTVfNmxPWkNrYmkyT08zN1I0azFDbzhqOHpkQ20zQmVNaHNwdnZRSkRjc044MnM3M3RlTkQzOHBJNnBsRDB0MjNKNzRUOFhpZ9IB6AFBVV95cUxOQTBvX0VMQUVYcmliaEVNSGZ4VHAtVS16LTlRSlVpRmlUVFB2SnNhYmduVnRGTTdQS1ROeWZQN1loTXhrX2I5dWpnOHY1X0laNk9uWTRoc0xkSHN6WVJIemxDcEZ3R2Rid3pWeFBodmFlS2JfdkpNMlNHSFc5UWhEYUVYRTM1Q202YjFVaWxFTjZDSHNEWGVoVGhkSVV4dFBET2RXQ09YODV0SkROU2kxZ0Z4RFNuWnVWRTVpZGkwUVN3bmNUOWxONHVXOGZrYklGOFRDcDhtLUVPZ2RmdlRiZmtfVXNtU082?oc=5",
+          "title": "Global Commerce Summit to explore AI-driven trade, market strategies - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnFyQlpXY1VIRzMzVzctN3haYk9zWDlySG1saDRTUzgwQlh5ZU9FX1hsRmtTSVgtMnNlUmpMT1p2NWV3N3p0YWROdjc3SHEtWEFiNmZXNjFldnczVm13eVFMMkxGVTJlT19mTk1uYVJOOHcyZXRnME14RVVDR0wtLVo5UF9KUGlZdm9uTUhNQlczeWlPeW5vd25vN19ITWV2WUZ1TzllUng0WWZNS3JrdUw5ZEswUjV6LWY3SGx2c0pGZ9IBxwFBVV95cUxNaWtPSnA1cG04c0ZYakU4QjJBZGZya1VERHg2V25rSjlWaDFTRm1qX3p5ejNQYWpYcEl1Q2I0NUxjSzY2Mk53UDZ0UG9OX1g2cGZjcURVT0NuZ3F0U2xPZ1Bmd3NweEcxTUJuSTJvcVJ6bC14eGpvYWlzRGZVYktGUkw4RGFOalowRGVZYUdtemhjbHBlVDRyR3JvV3A0VHpybExKRjhDQ2tVLWFuaHJnalAxY1doVndRcVdaRU12VVhTdjVTYi0w?oc=5\" target=\"_blank\">Global Commerce Summit to explore AI-driven trade, market strategies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnFyQlpXY1VIRzMzVzctN3haYk9zWDlySG1saDRTUzgwQlh5ZU9FX1hsRmtTSVgtMnNlUmpMT1p2NWV3N3p0YWROdjc3SHEtWEFiNmZXNjFldnczVm13eVFMMkxGVTJlT19mTk1uYVJOOHcyZXRnME14RVVDR0wtLVo5UF9KUGlZdm9uTUhNQlczeWlPeW5vd25vN19ITWV2WUZ1TzllUng0WWZNS3JrdUw5ZEswUjV6LWY3SGx2c0pGZ9IBxwFBVV95cUxNaWtPSnA1cG04c0ZYakU4QjJBZGZya1VERHg2V25rSjlWaDFTRm1qX3p5ejNQYWpYcEl1Q2I0NUxjSzY2Mk53UDZ0UG9OX1g2cGZjcURVT0NuZ3F0U2xPZ1Bmd3NweEcxTUJuSTJvcVJ6bC14eGpvYWlzRGZVYktGUkw4RGFOalowRGVZYUdtemhjbHBlVDRyR3JvV3A0VHpybExKRjhDQ2tVLWFuaHJnalAxY1doVndRcVdaRU12VVhTdjVTYi0w?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-15",
+          "publishedAt": "2026-12-16",
           "views": "13.0K"
         }
       ]
@@ -173,27 +173,27 @@
       "description": "어떤 산업이 AI를 먼저 가져가고 있는지 보는 관점",
       "items": [
         {
-          "title": "GKL, Kangwon Land join forces to map casino industry's future - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUgwLUhEakxTUlBmc1dNTXIwQmRXSzNVTThpT2dOYzVJb1hELWh6Y095dWhzOHNYT3ZBU0N2eEFYbDA2VXcwVF9zMUxfRjQ0b0xUWktPVnhoM0NyckNyZ1VZRUFUQnZQTEljMEJfOXRnWlFaODZSNmN5cTNXWU43eG1vcTJYSmxCVEhzMHhfYl9NLV9IUWhuMmRMZEd4QUhhY0NPbHhLUUt2QnFWUU5KWjFvUS1seDjSAbwBQVVfeXFMUGtxeDdTdld0LXdwYzMyT0lXWWQtYVJLOVk4cF9SSlNKZDZrcHM0eVZMb21IX1JkMVN3cVlxa0dka0JwQjVyVHU1SV9NUmRRanhXX1pZX0kxUUt5Rk9WOGh2d3daaXFZcm1qSVVuSVY3UW9kNW1MZWw5MXlOallNSXJaMDhtVlRKRnQwREhmUHMtXzFuV2NaY21EM1FUOWppSjUzNDdBOGpncDFLU05leHVjcFZnNGFKakY0Rlg?oc=5\" target=\"_blank\">GKL, Kangwon Land join forces to map casino industry's future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUgwLUhEakxTUlBmc1dNTXIwQmRXSzNVTThpT2dOYzVJb1hELWh6Y095dWhzOHNYT3ZBU0N2eEFYbDA2VXcwVF9zMUxfRjQ0b0xUWktPVnhoM0NyckNyZ1VZRUFUQnZQTEljMEJfOXRnWlFaODZSNmN5cTNXWU43eG1vcTJYSmxCVEhzMHhfYl9NLV9IUWhuMmRMZEd4QUhhY0NPbHhLUUt2QnFWUU5KWjFvUS1seDjSAbwBQVVfeXFMUGtxeDdTdld0LXdwYzMyT0lXWWQtYVJLOVk4cF9SSlNKZDZrcHM0eVZMb21IX1JkMVN3cVlxa0dka0JwQjVyVHU1SV9NUmRRanhXX1pZX0kxUUt5Rk9WOGh2d3daaXFZcm1qSVVuSVY3UW9kNW1MZWw5MXlOallNSXJaMDhtVlRKRnQwREhmUHMtXzFuV2NaY21EM1FUOWppSjUzNDdBOGpncDFLU05leHVjcFZnNGFKakY0Rlg?oc=5",
-          "source": "The Korea Times",
+          "title": "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5\" target=\"_blank\">Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5",
+          "source": "Reuters AI",
           "publishedAt": "2026-12-15",
+          "views": "18.0K"
+        },
+        {
+          "title": "Japan Dec manufacturing activity hits four-month high, PMI shows - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmh0Tm5sOW1LVks4TmdnT1AtZTlpcXFjbV9IZTVsOTk3VFVrWGV6MjlwY0VXM3NvMHJ6T3JKVXZsRnh6enc1Um9UWlVUV295WDZVTzJCdVdUZjQwcWNKZ3UwaWxvYUJ5MEwxX0dFODVneHN1cXdObnNMMmxCSDJqUndFNEJoV0tNaDFUdGJnUkJwSUJUSTNpNWpjZTdmaG5hUmx6ZmExY1hKRWtV?oc=5\" target=\"_blank\">Japan Dec manufacturing activity hits four-month high, PMI shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmh0Tm5sOW1LVks4TmdnT1AtZTlpcXFjbV9IZTVsOTk3VFVrWGV6MjlwY0VXM3NvMHJ6T3JKVXZsRnh6enc1Um9UWlVUV295WDZVTzJCdVdUZjQwcWNKZ3UwaWxvYUJ5MEwxX0dFODVneHN1cXdObnNMMmxCSDJqUndFNEJoV0tNaDFUdGJnUkJwSUJUSTNpNWpjZTdmaG5hUmx6ZmExY1hKRWtV?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-16",
           "views": "13.0K"
         },
         {
-          "title": "The workforce intelligence gap holding back your AI strategy - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NfTGpjaEx6RlprWFYybHdRU28wQkRramYtT3VFYkhpWWpPNVA5VFNpOVgyS3dfeHliTndfWWFadjJNSV9tOG16bzRuTzRzWldsQ1Z1SUliVk9KMWRjNVJHSzBTQ3pScDl5N0ZqekhIT2lvRGxJQ0k2MDI2TnlxbFVjaE00aHBOaHhrN0FtNzhZd0k3Nkt2YWthQQ?oc=5\" target=\"_blank\">The workforce intelligence gap holding back your AI strategy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NfTGpjaEx6RlprWFYybHdRU28wQkRramYtT3VFYkhpWWpPNVA5VFNpOVgyS3dfeHliTndfWWFadjJNSV9tOG16bzRuTzRzWldsQ1Z1SUliVk9KMWRjNVJHSzBTQ3pScDl5N0ZqekhIT2lvRGxJQ0k2MDI2TnlxbFVjaE00aHBOaHhrN0FtNzhZd0k3Nkt2YWthQQ?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-15",
-          "views": "13.0K"
-        },
-        {
-          "title": "Converge Raises $25 Million Series B on Path to Become Industry’s Leading Profitable Cyber Insurtech - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPbWZYWHRwRmhyOVlHRFV1WGdWaXJQUmZCaFYtbmRPWDVoQk41Ni1vMnBYenliUlZud0pZNEZhdWFxRjNsOGY0aTRTb3NLT3diNDVjeXowaFM4a3dFa0FBR3RtU25EUFJUeFFocEVGZW0yR2dHMXJGQ2hwWEd6ZWs0ckVpcHV1SktqUFZOQ0d6V3E0eGdsSHhJYm9IaEZMQm0yWVlLRk14ZkFhZDN5RUw3Ym00dFBtM1JiekhUdzdFMUtjbkRDeGwzbmpXNA?oc=5\" target=\"_blank\">Converge Raises $25 Million Series B on Path to Become Industry’s Leading Profitable Cyber Insurtech</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbWZYWHRwRmhyOVlHRFV1WGdWaXJQUmZCaFYtbmRPWDVoQk41Ni1vMnBYenliUlZud0pZNEZhdWFxRjNsOGY0aTRTb3NLT3diNDVjeXowaFM4a3dFa0FBR3RtU25EUFJUeFFocEVGZW0yR2dHMXJGQ2hwWEd6ZWs0ckVpcHV1SktqUFZOQ0d6V3E0eGdsSHhJYm9IaEZMQm0yWVlLRk14ZkFhZDN5RUw3Ym00dFBtM1JiekhUdzdFMUtjbkRDeGwzbmpXNA?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-15",
+          "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdTNweU1BZTdLUmlubl9UMXRnTFM3ZFFZekpldEZDcldnSnRISHRIMC0tUGt1akx4eFNwNVViazExMzNZYXZ4eWRYNEdjdDJrbzZxUnpaS0hkWmZYSzd5SHlUZUVzYjNGdk1xd0EyT2RSRERTYUpPb2lIZXJLUVVfMzNzUHhqSVdlRmlSUzhXa1ZpN3pPdWtvZjkyd0dVVnFfWEhQREczWWhMVjUy?oc=5\" target=\"_blank\">Vanta lays off 16% of staff, CEO says company got more sluggish as it grew</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdTNweU1BZTdLUmlubl9UMXRnTFM3ZFFZekpldEZDcldnSnRISHRIMC0tUGt1akx4eFNwNVViazExMzNZYXZ4eWRYNEdjdDJrbzZxUnpaS0hkWmZYSzd5SHlUZUVzYjNGdk1xd0EyT2RSRERTYUpPb2lIZXJLUVVfMzNzUHhqSVdlRmlSUzhXa1ZpN3pPdWtvZjkyd0dVVnFfWEhQREczWWhMVjUy?oc=5",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-16",
           "views": "13.0K"
         }
       ]
