@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T11:42:51.903Z",
+  "lastUpdated": "2026-12-17T05:44:47.595Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,6 +49,14 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
+          "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5\" target=\"_blank\">Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-16",
+          "views": "18.0K"
+        },
+        {
           "title": "STMicro to buy Almae laser chip technology capacity - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnpQbU9CNmxHc1VqUGRjYUc4VUhyY21zdUpVTHdndWZTRm9NSWQtV0xrQjhyMnFPZ3lLMVhQdTlvSHdZVk9MblYwbFdCUzdZdXRCZF9PYTlQZUtkamx3aEcxWmwwRlpER0tLTWstVXZ4eFdQbzIwV1pveXN5N2p5bE55VHp3UUhOQWdsdl8xR3RKOXJaeURkd25mSQ?oc=5\" target=\"_blank\">STMicro to buy Almae laser chip technology capacity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnpQbU9CNmxHc1VqUGRjYUc4VUhyY21zdUpVTHdndWZTRm9NSWQtV0xrQjhyMnFPZ3lLMVhQdTlvSHdZVk9MblYwbFdCUzdZdXRCZF9PYTlQZUtkamx3aEcxWmwwRlpER0tLTWstVXZ4eFdQbzIwV1pveXN5N2p5bE55VHp3UUhOQWdsdl8xR3RKOXJaeURkd25mSQ?oc=5",
@@ -61,14 +69,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVNSbXZOb21zdEJzMEoxaHFkSnh4ZFF3NDlsTllSNUpKNHBWaXdHZGxWSjlDdllhR05QWnR4S3JrTXVtRkJ6NmczdFNiaWFJa25uc2NkTE9XcVRxbU9xellMVDU3S2cwSTBVNGhRZk1BcFR4TGZTa3JxYTA4bW9WYmVZVWY5WXRDOHNUa25lRUdnNEVlX1pwUjViOE9NSXEyc3dibDNuTjFQanMyTGhiaFQ5QlM3elRYcS16MDlDaFFFRW9ScENJWk5YY9IB0AFBVV95cUxNcG9sNFdJMVA5SmdVYnYyaHRURmtTZlhKaHVvN1YyUXN0WGNINWR4eF9XV0tVb1RCMk0waHZpMlBrX1hIRE5WSnV3MnVGNmgzYzN0SW9Sc01zajl2aUZjMzZYQUZhUU0wU3NLN3JpYWxYeG90alQyTkpkQVk1dmtsOUJONW1sTHYxbnRlLThQNmtwTDFmMDUwdTRBUnlwekM0ZmRZNWt2dGhrMWdITXVvNTg2dl9mRk5ZRXpROTZpRUdORldUR0ZnUEtQUUVnQnY3?oc=5\" target=\"_blank\">Samsung SDS, LG CNS, Megazone become official resellers of Anthropic's Claude</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVNSbXZOb21zdEJzMEoxaHFkSnh4ZFF3NDlsTllSNUpKNHBWaXdHZGxWSjlDdllhR05QWnR4S3JrTXVtRkJ6NmczdFNiaWFJa25uc2NkTE9XcVRxbU9xellMVDU3S2cwSTBVNGhRZk1BcFR4TGZTa3JxYTA4bW9WYmVZVWY5WXRDOHNUa25lRUdnNEVlX1pwUjViOE9NSXEyc3dibDNuTjFQanMyTGhiaFQ5QlM3elRYcS16MDlDaFFFRW9ScENJWk5YY9IB0AFBVV95cUxNcG9sNFdJMVA5SmdVYnYyaHRURmtTZlhKaHVvN1YyUXN0WGNINWR4eF9XV0tVb1RCMk0waHZpMlBrX1hIRE5WSnV3MnVGNmgzYzN0SW9Sc01zajl2aUZjMzZYQUZhUU0wU3NLN3JpYWxYeG90alQyTkpkQVk1dmtsOUJONW1sTHYxbnRlLThQNmtwTDFmMDUwdTRBUnlwekM0ZmRZNWt2dGhrMWdITXVvNTg2dl9mRk5ZRXpROTZpRUdORldUR0ZnUEtQUUVnQnY3?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-15",
-          "views": "18.0K"
-        },
-        {
-          "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5\" target=\"_blank\">Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5",
-          "source": "VentureBeat AI",
           "publishedAt": "2026-12-15",
           "views": "18.0K"
         }
@@ -88,18 +88,18 @@
           "views": "18.0K"
         },
         {
-          "title": "Exclusive: Kakao Pay links payment service to Meta AI agent Muse - ETNEWS",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE43eEd2dUloR3BuRmVRM3hVcENHOW1Wd1pjdXBlMEZWY19SbnZBdFdVeHhtZWFKZlRtUjZqMUpkZkR0WndTOS1sYjN2Mk0?oc=5\" target=\"_blank\">Exclusive: Kakao Pay links payment service to Meta AI agent Muse</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43eEd2dUloR3BuRmVRM3hVcENHOW1Wd1pjdXBlMEZWY19SbnZBdFdVeHhtZWFKZlRtUjZqMUpkZkR0WndTOS1sYjN2Mk0?oc=5",
-          "source": "전자신문",
+          "title": "Daily active users of AI agent Pickle surpasses 1.5 mil. in Korea: data - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxObk5sekFXMlFEOV96U1NhdmI0N193b1lYdlFqWklxUmUwakpoaW9XUG5jVnJBVkxUTE5ZaUcyZ3cyMkYyajFjaUFNcHRZME1XNWJpWFB2aFVyV2puMUUzazc0MGxJLVNNdHZVSWVDN2g3S3FHY1VWUlFTamd0bHdHR3pzOTRSVm1qemREY1JCZXl4TDhUWDNCR254dFZXLTRpMl94Vk5WUkw3bVdBTWhJRi11T1pjZ19xVUlHS1ZYTVZsSjhseHA00gHMAUFVX3lxTE5ESllfMmp3Vmh4X0FWa1hJRERhRlR1czhncHJTT3A1THdiejJXVUZuZS1raTBRa2pqZHlRbHlfNmwyZWtoZkFydGFDYmw0TlZJVWNveU4xcEtuNEdERjNIa1RHTzZaajk5SlRrbkwxakNrQkNEX3h1Tjk2aG0welliemhGYWVySWEtMk9MMVV0N1I3bG56dDdXRFBEakk4Y1JnSVBTTUVYSDhZQ2pfRURFNU9KNGZ1aHU5aW8zS25EdUtoMnFmcHVGRzdUVg?oc=5\" target=\"_blank\">Daily active users of AI agent Pickle surpasses 1.5 mil. in Korea: data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObk5sekFXMlFEOV96U1NhdmI0N193b1lYdlFqWklxUmUwakpoaW9XUG5jVnJBVkxUTE5ZaUcyZ3cyMkYyajFjaUFNcHRZME1XNWJpWFB2aFVyV2puMUUzazc0MGxJLVNNdHZVSWVDN2g3S3FHY1VWUlFTamd0bHdHR3pzOTRSVm1qemREY1JCZXl4TDhUWDNCR254dFZXLTRpMl94Vk5WUkw3bVdBTWhJRi11T1pjZ19xVUlHS1ZYTVZsSjhseHA00gHMAUFVX3lxTE5ESllfMmp3Vmh4X0FWa1hJRERhRlR1czhncHJTT3A1THdiejJXVUZuZS1raTBRa2pqZHlRbHlfNmwyZWtoZkFydGFDYmw0TlZJVWNveU4xcEtuNEdERjNIa1RHTzZaajk5SlRrbkwxakNrQkNEX3h1Tjk2aG0welliemhGYWVySWEtMk9MMVV0N1I3bG56dDdXRFBEakk4Y1JnSVBTTUVYSDhZQ2pfRURFNU9KNGZ1aHU5aW8zS25EdUtoMnFmcHVGRzdUVg?oc=5",
+          "source": "The Korea Times",
           "publishedAt": "2026-12-16",
           "views": "13.0K"
         },
         {
-          "title": "Pickle Launches Korean Unit, Eyes Becoming Nation's Go-To AI Assistant - ETNEWS",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IOXdqeG4xR0hGd0FVc25wQ1RwcWVYUWNLTWVKLVNja093aEJGZEJFeFhZdlhXQzE3MV9IOS1ramlVbUF1dHA4ZlpkQ0E?oc=5\" target=\"_blank\">Pickle Launches Korean Unit, Eyes Becoming Nation's Go-To AI Assistant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IOXdqeG4xR0hGd0FVc25wQ1RwcWVYUWNLTWVKLVNja093aEJGZEJFeFhZdlhXQzE3MV9IOS1ramlVbUF1dHA4ZlpkQ0E?oc=5",
-          "source": "전자신문",
+          "title": "Korean portal giant Naver launches AI agent Bird - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPSk4xcDdPNFNMMF92alROQXJfZHVUZDRrWWZLcVJsM01xc1R0TkJuMXpGLTlpamZqZGFpMDh4SDZPWlp3RXZXUlRjTVkxWmxTU25zd0RHUlVFeUJNTG9ndDNPZWs5X0VWWUIya3E0aHZuSUpRbVd2ZFBIVy1iWllCLUhycU9yQmF3VGpTdGxNdlFDM2NXb3Q2QkEwY2UtWjBoYndZVkU3eVBtWkZZ0gGyAUFVX3lxTE9Kd3VSbkxBSVlTSVA5bUVxTkxOMUpzSU9WUDhlS2YwanpweE9aTmlIQUV6azBub0w3Tm1RX3N4TXV5V0w2YUQxTzhwQ0pXUHlHUWIydXYtVTAxQlk4bzd4QlYtNEx6X0lOdzd4OVNucWZZalc5RmFZa1lFbEY1bEtSQXFHdnN4UlZ4NkZOZk9mZzhzZmdJOGt2UGdON0xMRXY5S09VaFltcGw0Tjl3SnQ3SHc?oc=5\" target=\"_blank\">Korean portal giant Naver launches AI agent Bird</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSk4xcDdPNFNMMF92alROQXJfZHVUZDRrWWZLcVJsM01xc1R0TkJuMXpGLTlpamZqZGFpMDh4SDZPWlp3RXZXUlRjTVkxWmxTU25zd0RHUlVFeUJNTG9ndDNPZWs5X0VWWUIya3E0aHZuSUpRbVd2ZFBIVy1iWllCLUhycU9yQmF3VGpTdGxNdlFDM2NXb3Q2QkEwY2UtWjBoYndZVkU3eVBtWkZZ0gGyAUFVX3lxTE9Kd3VSbkxBSVlTSVA5bUVxTkxOMUpzSU9WUDhlS2YwanpweE9aTmlIQUV6azBub0w3Tm1RX3N4TXV5V0w2YUQxTzhwQ0pXUHlHUWIydXYtVTAxQlk4bzd4QlYtNEx6X0lOdzd4OVNucWZZalc5RmFZa1lFbEY1bEtSQXFHdnN4UlZ4NkZOZk9mZzhzZmdJOGt2UGdON0xMRXY5S09VaFltcGw0Tjl3SnQ3SHc?oc=5",
+          "source": "The Korea Times",
           "publishedAt": "2026-12-16",
           "views": "13.0K"
         }
@@ -119,19 +119,19 @@
           "views": "18.0K"
         },
         {
+          "title": "US lawmakers set to vote on landmark aviation safety legislation - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5\" target=\"_blank\">US lawmakers set to vote on landmark aviation safety legislation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-16",
+          "views": "18.0K"
+        },
+        {
           "title": "Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5\" target=\"_blank\">Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5",
           "source": "Reuters AI",
           "publishedAt": "2026-12-15",
-          "views": "18.0K"
-        },
-        {
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5\" target=\"_blank\">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-12",
           "views": "18.0K"
         }
       ]
@@ -150,19 +150,19 @@
           "views": "18.0K"
         },
         {
-          "title": "LG Innotek to Invest KRW3 Trillion in Chip Substrates, Eyeing High-End AI Market - ETNEWS",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4amhiVEJEcF83a3N6NGY3OV9ZYy1KenRCbEM3clltSElyLTBPNkFvUWh2RkctSVZITWdXdDBEZlRnSU5KanRLbllxZkM?oc=5\" target=\"_blank\">LG Innotek to Invest KRW3 Trillion in Chip Substrates, Eyeing High-End AI Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4amhiVEJEcF83a3N6NGY3OV9ZYy1KenRCbEM3clltSElyLTBPNkFvUWh2RkctSVZITWdXdDBEZlRnSU5KanRLbllxZkM?oc=5",
-          "source": "전자신문",
-          "publishedAt": "2026-12-16",
+          "title": "Lee to seek progress on nuclear submarines, OPCON as Trump eyes investment pledges: US experts - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcWJ6QkpSLWpzNkhqc080S0JQMFpZN1UyckRnZTdiVF9iV0IwNTNfek95dkxEd3FnMnZYTWllM3pYS2VqTmdoR3g5MmJPVkhubFlzcm1Lb3BhVkFzekhzWGczTnZ0YXl6cWJEU0JsR2RfVlIwYU1FUUdPckxSVFhOZW4zdlItc0djQU8tWU4ycEdSalVqMXF6cWFjbVpoSzNCWTFxWkNQX0xuTE1OSFhFemJpbGxvQ3lXVHlLTVIwQVVBcDBkNVJ6OFVzX1hyX2ozSnlmSTdGZUd3TWVkWkxtWGdYU1BSMm_SAewBQVVfeXFMT285Z2J5VTdhdkx6YzFPUFRkdFRvV2Y1bmczbFhBT2JrWXVNa1BiRXdfZzY0anp4dU5kaERuNzNfaE45X0dQRVUtU083Skp5RC1KU053SzhORy1XWDA0c3NHMERoLXQxandXZkk3MUFrSEh0eHAzNnhielRobml3ZXNmbEFxcGkwMWVXOUJTWEtYbnpWX0VwTmJxemtEM04xRGFCUzl4XzF1LVkwdDNGTHJ6WWp0cWdCdUxULU5NMlkyRlhlMXk4M0Z5aUFWQ2syQTNQMHYtcDVpQWNBM2pNZ2R3Ry1yY1hESXVUbEI?oc=5\" target=\"_blank\">Lee to seek progress on nuclear submarines, OPCON as Trump eyes investment pledges: US experts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcWJ6QkpSLWpzNkhqc080S0JQMFpZN1UyckRnZTdiVF9iV0IwNTNfek95dkxEd3FnMnZYTWllM3pYS2VqTmdoR3g5MmJPVkhubFlzcm1Lb3BhVkFzekhzWGczTnZ0YXl6cWJEU0JsR2RfVlIwYU1FUUdPckxSVFhOZW4zdlItc0djQU8tWU4ycEdSalVqMXF6cWFjbVpoSzNCWTFxWkNQX0xuTE1OSFhFemJpbGxvQ3lXVHlLTVIwQVVBcDBkNVJ6OFVzX1hyX2ozSnlmSTdGZUd3TWVkWkxtWGdYU1BSMm_SAewBQVVfeXFMT285Z2J5VTdhdkx6YzFPUFRkdFRvV2Y1bmczbFhBT2JrWXVNa1BiRXdfZzY0anp4dU5kaERuNzNfaE45X0dQRVUtU083Skp5RC1KU053SzhORy1XWDA0c3NHMERoLXQxandXZkk3MUFrSEh0eHAzNnhielRobml3ZXNmbEFxcGkwMWVXOUJTWEtYbnpWX0VwTmJxemtEM04xRGFCUzl4XzF1LVkwdDNGTHJ6WWp0cWdCdUxULU5NMlkyRlhlMXk4M0Z5aUFWQ2syQTNQMHYtcDVpQWNBM2pNZ2R3Ry1yY1hESXVUbEI?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-17",
           "views": "13.0K"
         },
         {
-          "title": "Global Commerce Summit to explore AI-driven trade, market strategies - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnFyQlpXY1VIRzMzVzctN3haYk9zWDlySG1saDRTUzgwQlh5ZU9FX1hsRmtTSVgtMnNlUmpMT1p2NWV3N3p0YWROdjc3SHEtWEFiNmZXNjFldnczVm13eVFMMkxGVTJlT19mTk1uYVJOOHcyZXRnME14RVVDR0wtLVo5UF9KUGlZdm9uTUhNQlczeWlPeW5vd25vN19ITWV2WUZ1TzllUng0WWZNS3JrdUw5ZEswUjV6LWY3SGx2c0pGZ9IBxwFBVV95cUxNaWtPSnA1cG04c0ZYakU4QjJBZGZya1VERHg2V25rSjlWaDFTRm1qX3p5ejNQYWpYcEl1Q2I0NUxjSzY2Mk53UDZ0UG9OX1g2cGZjcURVT0NuZ3F0U2xPZ1Bmd3NweEcxTUJuSTJvcVJ6bC14eGpvYWlzRGZVYktGUkw4RGFOalowRGVZYUdtemhjbHBlVDRyR3JvV3A0VHpybExKRjhDQ2tVLWFuaHJnalAxY1doVndRcVdaRU12VVhTdjVTYi0w?oc=5\" target=\"_blank\">Global Commerce Summit to explore AI-driven trade, market strategies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnFyQlpXY1VIRzMzVzctN3haYk9zWDlySG1saDRTUzgwQlh5ZU9FX1hsRmtTSVgtMnNlUmpMT1p2NWV3N3p0YWROdjc3SHEtWEFiNmZXNjFldnczVm13eVFMMkxGVTJlT19mTk1uYVJOOHcyZXRnME14RVVDR0wtLVo5UF9KUGlZdm9uTUhNQlczeWlPeW5vd25vN19ITWV2WUZ1TzllUng0WWZNS3JrdUw5ZEswUjV6LWY3SGx2c0pGZ9IBxwFBVV95cUxNaWtPSnA1cG04c0ZYakU4QjJBZGZya1VERHg2V25rSjlWaDFTRm1qX3p5ejNQYWpYcEl1Q2I0NUxjSzY2Mk53UDZ0UG9OX1g2cGZjcURVT0NuZ3F0U2xPZ1Bmd3NweEcxTUJuSTJvcVJ6bC14eGpvYWlzRGZVYktGUkw4RGFOalowRGVZYUdtemhjbHBlVDRyR3JvV3A0VHpybExKRjhDQ2tVLWFuaHJnalAxY1doVndRcVdaRU12VVhTdjVTYi0w?oc=5",
+          "title": "Weverse signs 1st three Indian artists in market expansion - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXdNSzF0aUZ1bWZwNHh4NTVib2hlRmRYUkVsSWtjeWlyMVVPU0VKUzZNbjd1WURpU2Z1dHJCUm1KQThRdE8waFFzb2VDMlNtWjJrRG1EUERQdnE5OFlNQXVlMHQyeHZLMHhoRjdMV1JaaUFBLWVsd2N2dXVOZ21xVDlKNE9kM0FhbWcwNjdPYmJNYlZaQUxlQmwwUmdWblh2amlBWW54bnZ4T2pwbkg0TmJMZEtVRk3SAbwBQVVfeXFMTXFHWTQtbm84SFJjNElfV1g2ajRRMVMyWlg0RWFhZ0NjUDZYQktET3ViLUo1ZF9IRU9qYXdlUUk2QVR0U3ZZYzRsTlp1OTFIYk01SGlWV0pDLXBuTV9RdFgwNWI0NEpsYThNdjRscm55ako2Z0pLUExSb0tDb0dQZFdBMl9UazlLa3R3c2N3VlFVSzE5bnBwVkZhdXNaZmNqaTJCUXlTcXhvLXdqZWNZYUlZeURnLVJvbEhKWVc?oc=5\" target=\"_blank\">Weverse signs 1st three Indian artists in market expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXdNSzF0aUZ1bWZwNHh4NTVib2hlRmRYUkVsSWtjeWlyMVVPU0VKUzZNbjd1WURpU2Z1dHJCUm1KQThRdE8waFFzb2VDMlNtWjJrRG1EUERQdnE5OFlNQXVlMHQyeHZLMHhoRjdMV1JaaUFBLWVsd2N2dXVOZ21xVDlKNE9kM0FhbWcwNjdPYmJNYlZaQUxlQmwwUmdWblh2amlBWW54bnZ4T2pwbkg0TmJMZEtVRk3SAbwBQVVfeXFMTXFHWTQtbm84SFJjNElfV1g2ajRRMVMyWlg0RWFhZ0NjUDZYQktET3ViLUo1ZF9IRU9qYXdlUUk2QVR0U3ZZYzRsTlp1OTFIYk01SGlWV0pDLXBuTV9RdFgwNWI0NEpsYThNdjRscm55ako2Z0pLUExSb0tDb0dQZFdBMl9UazlLa3R3c2N3VlFVSzE5bnBwVkZhdXNaZmNqaTJCUXlTcXhvLXdqZWNZYUlZeURnLVJvbEhKWVc?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-16",
+          "publishedAt": "2026-12-17",
           "views": "13.0K"
         }
       ]
@@ -181,19 +181,19 @@
           "views": "18.0K"
         },
         {
-          "title": "Japan Dec manufacturing activity hits four-month high, PMI shows - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmh0Tm5sOW1LVks4TmdnT1AtZTlpcXFjbV9IZTVsOTk3VFVrWGV6MjlwY0VXM3NvMHJ6T3JKVXZsRnh6enc1Um9UWlVUV295WDZVTzJCdVdUZjQwcWNKZ3UwaWxvYUJ5MEwxX0dFODVneHN1cXdObnNMMmxCSDJqUndFNEJoV0tNaDFUdGJnUkJwSUJUSTNpNWpjZTdmaG5hUmx6ZmExY1hKRWtV?oc=5\" target=\"_blank\">Japan Dec manufacturing activity hits four-month high, PMI shows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmh0Tm5sOW1LVks4TmdnT1AtZTlpcXFjbV9IZTVsOTk3VFVrWGV6MjlwY0VXM3NvMHJ6T3JKVXZsRnh6enc1Um9UWlVUV295WDZVTzJCdVdUZjQwcWNKZ3UwaWxvYUJ5MEwxX0dFODVneHN1cXdObnNMMmxCSDJqUndFNEJoV0tNaDFUdGJnUkJwSUJUSTNpNWpjZTdmaG5hUmx6ZmExY1hKRWtV?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-16",
+          "title": "Industry minister urges US to maintain 15% tariff rate - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXBtWDZKX0FMekYxeDRoeld5Ulk4bnpKbzk0Z0hjcEo0S2FWZk13TVNEU0pNYnY2Wk90ZXpfUkFTdG5nRW5qUUNnUWdZMG9tZUpWQ1d3bHpkWHZRZDJUVkFicGVPeDNpZzFDbEpJcGJmSGZmQlE5SnR1THhKaXBZMjRKR1Nsc1JIYXd5UzdlU2pGUlN1QXVvZ2FxM241RlhVSDYwM3dYMmNHUdIBrwFBVV95cUxPYnJ1ZEVFRmt5b1dhcnhHZUhhNVVEbkxxQzJnMkhOdFRiMld0STBRWTgwMUs4emsxVDdJbGZoQUlrd1hHeFlNRTdkSG5RbFFhSmMtano2cTNXUVVucDhBTF9RRG5Vdk0zOVNpRjNKeDVoNFNfblloZlBPalluZkdHVTFMem9jeTduUWc0R1RFRFpkRDFMY0lkWlI3aXNZdFpnTzFmLVZSanpjZWFIVXJ3?oc=5\" target=\"_blank\">Industry minister urges US to maintain 15% tariff rate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXBtWDZKX0FMekYxeDRoeld5Ulk4bnpKbzk0Z0hjcEo0S2FWZk13TVNEU0pNYnY2Wk90ZXpfUkFTdG5nRW5qUUNnUWdZMG9tZUpWQ1d3bHpkWHZRZDJUVkFicGVPeDNpZzFDbEpJcGJmSGZmQlE5SnR1THhKaXBZMjRKR1Nsc1JIYXd5UzdlU2pGUlN1QXVvZ2FxM241RlhVSDYwM3dYMmNHUdIBrwFBVV95cUxPYnJ1ZEVFRmt5b1dhcnhHZUhhNVVEbkxxQzJnMkhOdFRiMld0STBRWTgwMUs4emsxVDdJbGZoQUlrd1hHeFlNRTdkSG5RbFFhSmMtano2cTNXUVVucDhBTF9RRG5Vdk0zOVNpRjNKeDVoNFNfblloZlBPalluZkdHVTFMem9jeTduUWc0R1RFRFpkRDFMY0lkWlI3aXNZdFpnTzFmLVZSanpjZWFIVXJ3?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-17",
           "views": "13.0K"
         },
         {
-          "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdTNweU1BZTdLUmlubl9UMXRnTFM3ZFFZekpldEZDcldnSnRISHRIMC0tUGt1akx4eFNwNVViazExMzNZYXZ4eWRYNEdjdDJrbzZxUnpaS0hkWmZYSzd5SHlUZUVzYjNGdk1xd0EyT2RSRERTYUpPb2lIZXJLUVVfMzNzUHhqSVdlRmlSUzhXa1ZpN3pPdWtvZjkyd0dVVnFfWEhQREczWWhMVjUy?oc=5\" target=\"_blank\">Vanta lays off 16% of staff, CEO says company got more sluggish as it grew</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdTNweU1BZTdLUmlubl9UMXRnTFM3ZFFZekpldEZDcldnSnRISHRIMC0tUGt1akx4eFNwNVViazExMzNZYXZ4eWRYNEdjdDJrbzZxUnpaS0hkWmZYSzd5SHlUZUVzYjNGdk1xd0EyT2RSRERTYUpPb2lIZXJLUVVfMzNzUHhqSVdlRmlSUzhXa1ZpN3pPdWtvZjkyd0dVVnFfWEhQREczWWhMVjUy?oc=5",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-16",
+          "title": "Lee says Korea, Peru expanding cooperation into energy, science, defense industry - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVXN2bWtGNEw0Y1NoaHNObVM0VXFFVUp5cXEtZmVuaXAwVVJaVWlCTTg2SVpJY3djQmMwSkJVaUkwSl9nY1RLUFN2YXRiWGlRVUdrZWJEZUdtcFFyVFdhbURGeVp4SmVIdzIzZlpqU0ZFdEJSUnRfZ3dIS0VFQUpEYm51bl8tWGloOHNSaEFZeEFzNzl4eVZiRW4zRTBrdlByTHNzUUxMT19SX3dfdDBhU1hCRHZ2V3MybEpqNTZSZUVxMUFpdi1WWXItX3AwdFZaSDU3SdIB2gFBVV95cUxPVC1KeDJFXzV0blRkZzFyVHBrcWUwdWxBc2phb3lfT2NBUzJyZWJLMm1yd1M1V2NFczhCcEFTMHkzYkdQUEx6bDBiUVVib3lhTG8zVDRLM3Fyd1ctbjZ6N3dUeGR3RTY4ek5SQ1RSNVFUYlJmT2tBVy1CSm43blZ6eDFWS0t4eE1UeC0wX1c3aFBWVDVIbkIyeU01ZmRDMWVvRml4X0RUVTR2ekx0QWI0RkdPTjlqTFdkYnhNVDlfbVZKUVltVVJKeVdBbjM0ZEFSQW1KUzJQal9hdw?oc=5\" target=\"_blank\">Lee says Korea, Peru expanding cooperation into energy, science, defense industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVXN2bWtGNEw0Y1NoaHNObVM0VXFFVUp5cXEtZmVuaXAwVVJaVWlCTTg2SVpJY3djQmMwSkJVaUkwSl9nY1RLUFN2YXRiWGlRVUdrZWJEZUdtcFFyVFdhbURGeVp4SmVIdzIzZlpqU0ZFdEJSUnRfZ3dIS0VFQUpEYm51bl8tWGloOHNSaEFZeEFzNzl4eVZiRW4zRTBrdlByTHNzUUxMT19SX3dfdDBhU1hCRHZ2V3MybEpqNTZSZUVxMUFpdi1WWXItX3AwdFZaSDU3SdIB2gFBVV95cUxPVC1KeDJFXzV0blRkZzFyVHBrcWUwdWxBc2phb3lfT2NBUzJyZWJLMm1yd1M1V2NFczhCcEFTMHkzYkdQUEx6bDBiUVVib3lhTG8zVDRLM3Fyd1ctbjZ6N3dUeGR3RTY4ek5SQ1RSNVFUYlJmT2tBVy1CSm43blZ6eDFWS0t4eE1UeC0wX1c3aFBWVDVIbkIyeU01ZmRDMWVvRml4X0RUVTR2ekx0QWI0RkdPTjlqTFdkYnhNVDlfbVZKUVltVVJKeVdBbjM0ZEFSQW1KUzJQal9hdw?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-17",
           "views": "13.0K"
         }
       ]
