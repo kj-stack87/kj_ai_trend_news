@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T05:44:47.595Z",
+  "lastUpdated": "2026-12-18T05:12:47.705Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,6 +49,14 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
+          "title": "Benchmarks don’t pay claims: Why healthcare needs more than AI models - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPNV9BaXc0WXpJdkFxSzhqTG1YenhmSlJvZktRaGdvWk5QYTQ4cDRLUXpCdmZobEVYNEp2T0VqTEEwelZoYnhEWGs4RkZkcVVZeXBrNDgzYlNhajhUdHl5Q09JbW13bElyU3hibk1rSlR3ZkZxWWtRd3l2ZmxVZ1JoLTloQzJuY3NNTVNqVkNKUmMxQ1VFMEw1QWowbTFUSTdGeURhbA?oc=5\" target=\"_blank\">Benchmarks don’t pay claims: Why healthcare needs more than AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNV9BaXc0WXpJdkFxSzhqTG1YenhmSlJvZktRaGdvWk5QYTQ4cDRLUXpCdmZobEVYNEp2T0VqTEEwelZoYnhEWGs4RkZkcVVZeXBrNDgzYlNhajhUdHl5Q09JbW13bElyU3hibk1rSlR3ZkZxWWtRd3l2ZmxVZ1JoLTloQzJuY3NNTVNqVkNKUmMxQ1VFMEw1QWowbTFUSTdGeURhbA?oc=5",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-17",
+          "views": "18.0K"
+        },
+        {
           "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5\" target=\"_blank\">Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
@@ -63,14 +71,6 @@
           "source": "Reuters AI",
           "publishedAt": "2026-12-16",
           "views": "18.0K"
-        },
-        {
-          "title": "Samsung SDS, LG CNS, Megazone become official resellers of Anthropic's Claude - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVNSbXZOb21zdEJzMEoxaHFkSnh4ZFF3NDlsTllSNUpKNHBWaXdHZGxWSjlDdllhR05QWnR4S3JrTXVtRkJ6NmczdFNiaWFJa25uc2NkTE9XcVRxbU9xellMVDU3S2cwSTBVNGhRZk1BcFR4TGZTa3JxYTA4bW9WYmVZVWY5WXRDOHNUa25lRUdnNEVlX1pwUjViOE9NSXEyc3dibDNuTjFQanMyTGhiaFQ5QlM3elRYcS16MDlDaFFFRW9ScENJWk5YY9IB0AFBVV95cUxNcG9sNFdJMVA5SmdVYnYyaHRURmtTZlhKaHVvN1YyUXN0WGNINWR4eF9XV0tVb1RCMk0waHZpMlBrX1hIRE5WSnV3MnVGNmgzYzN0SW9Sc01zajl2aUZjMzZYQUZhUU0wU3NLN3JpYWxYeG90alQyTkpkQVk1dmtsOUJONW1sTHYxbnRlLThQNmtwTDFmMDUwdTRBUnlwekM0ZmRZNWt2dGhrMWdITXVvNTg2dl9mRk5ZRXpROTZpRUdORldUR0ZnUEtQUUVnQnY3?oc=5\" target=\"_blank\">Samsung SDS, LG CNS, Megazone become official resellers of Anthropic's Claude</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVNSbXZOb21zdEJzMEoxaHFkSnh4ZFF3NDlsTllSNUpKNHBWaXdHZGxWSjlDdllhR05QWnR4S3JrTXVtRkJ6NmczdFNiaWFJa25uc2NkTE9XcVRxbU9xellMVDU3S2cwSTBVNGhRZk1BcFR4TGZTa3JxYTA4bW9WYmVZVWY5WXRDOHNUa25lRUdnNEVlX1pwUjViOE9NSXEyc3dibDNuTjFQanMyTGhiaFQ5QlM3elRYcS16MDlDaFFFRW9ScENJWk5YY9IB0AFBVV95cUxNcG9sNFdJMVA5SmdVYnYyaHRURmtTZlhKaHVvN1YyUXN0WGNINWR4eF9XV0tVb1RCMk0waHZpMlBrX1hIRE5WSnV3MnVGNmgzYzN0SW9Sc01zajl2aUZjMzZYQUZhUU0wU3NLN3JpYWxYeG90alQyTkpkQVk1dmtsOUJONW1sTHYxbnRlLThQNmtwTDFmMDUwdTRBUnlwekM0ZmRZNWt2dGhrMWdITXVvNTg2dl9mRk5ZRXpROTZpRUdORldUR0ZnUEtQUUVnQnY3?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-15",
-          "views": "18.0K"
         }
       ]
     },
@@ -80,28 +80,28 @@
       "description": "AI가 실제 업무와 서비스에 어떻게 들어가는지 보는 관점",
       "items": [
         {
+          "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5\" target=\"_blank\">Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-17",
+          "views": "18.0K"
+        },
+        {
+          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHVVZzZrWjBNQWdRT0JITkJ4ZlliQXZPQU1VeXFXejk1R05sMWsxemhyazktVVlKVGc3WFp3cmk2X2dmWXo2OHppbEJXWVpnUmgzN1NVX3RjTEFhUVoxdGVKWURKT0Z6LVU4U1RieEpoOENDQUJaWUtuaFIwYldPUWZYVlFTc29nMHlXOTVhLWFPNHNRMmpoMG1BRUR3Y05PemNJaGF3cFZyVUJBUUxMYWpOWUpsajZNOWdDV2VtTQ?oc=5\" target=\"_blank\">Pocket says it has sold 600k devices as it preps to launch an agent for work automation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHVVZzZrWjBNQWdRT0JITkJ4ZlliQXZPQU1VeXFXejk1R05sMWsxemhyazktVVlKVGc3WFp3cmk2X2dmWXo2OHppbEJXWVpnUmgzN1NVX3RjTEFhUVoxdGVKWURKT0Z6LVU4U1RieEpoOENDQUJaWUtuaFIwYldPUWZYVlFTc29nMHlXOTVhLWFPNHNRMmpoMG1BRUR3Y05PemNJaGF3cFZyVUJBUUxMYWpOWUpsajZNOWdDV2VtTQ?oc=5",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-17",
+          "views": "18.0K"
+        },
+        {
           "title": "Naver joins agentic AI race with Bird assistant - The Korea Times",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ19zRVFzNS1oNEFXYllsSzg1UGxoLW82bTBrbmRqSmtJV0VvYV9oRnhvWEtKcFZUQUtMM2xNTnRoLXdJX0N6Rkc3bjhZSTVaQ254OGZjWU1KZ3JNX01tRG9lRV9UWVk2Um9FM2VEbkVHYVFTRkwySkdKUHpNQzRoVW43SWVSSFFvM2hFQUhLZ2tMUEMwczZwSzQyemROMDRlN0lOclU1S3ZVYUXSAbABQVVfeXFMT0hjVm5qMi1wdkJlVHRsNEZ1QVBPQVZhekxMSWthUmxXangzYXk5Z2FOZEJWU3NtTVBNTk40UlhoY0FkME5vNmpDY2FGS3Zmd3R0dktZR2MzQW56VDY2TkFNcU9XM01ZYTJTUXl5eFJfaG02dV9ObnVsUFdPSHo0enc3WkptYXNfUEhJNVRfdUtVNWJNZTdFY3lBVlN4SXpjaTBwSTlYNnJRNjVWSkVwaGg?oc=5\" target=\"_blank\">Naver joins agentic AI race with Bird assistant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ19zRVFzNS1oNEFXYllsSzg1UGxoLW82bTBrbmRqSmtJV0VvYV9oRnhvWEtKcFZUQUtMM2xNTnRoLXdJX0N6Rkc3bjhZSTVaQ254OGZjWU1KZ3JNX01tRG9lRV9UWVk2Um9FM2VEbkVHYVFTRkwySkdKUHpNQzRoVW43SWVSSFFvM2hFQUhLZ2tMUEMwczZwSzQyemROMDRlN0lOclU1S3ZVYUXSAbABQVVfeXFMT0hjVm5qMi1wdkJlVHRsNEZ1QVBPQVZhekxMSWthUmxXangzYXk5Z2FOZEJWU3NtTVBNTk40UlhoY0FkME5vNmpDY2FGS3Zmd3R0dktZR2MzQW56VDY2TkFNcU9XM01ZYTJTUXl5eFJfaG02dV9ObnVsUFdPSHo0enc3WkptYXNfUEhJNVRfdUtVNWJNZTdFY3lBVlN4SXpjaTBwSTlYNnJRNjVWSkVwaGg?oc=5",
           "source": "The Korea Times",
           "publishedAt": "2026-12-16",
           "views": "18.0K"
-        },
-        {
-          "title": "Daily active users of AI agent Pickle surpasses 1.5 mil. in Korea: data - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxObk5sekFXMlFEOV96U1NhdmI0N193b1lYdlFqWklxUmUwakpoaW9XUG5jVnJBVkxUTE5ZaUcyZ3cyMkYyajFjaUFNcHRZME1XNWJpWFB2aFVyV2puMUUzazc0MGxJLVNNdHZVSWVDN2g3S3FHY1VWUlFTamd0bHdHR3pzOTRSVm1qemREY1JCZXl4TDhUWDNCR254dFZXLTRpMl94Vk5WUkw3bVdBTWhJRi11T1pjZ19xVUlHS1ZYTVZsSjhseHA00gHMAUFVX3lxTE5ESllfMmp3Vmh4X0FWa1hJRERhRlR1czhncHJTT3A1THdiejJXVUZuZS1raTBRa2pqZHlRbHlfNmwyZWtoZkFydGFDYmw0TlZJVWNveU4xcEtuNEdERjNIa1RHTzZaajk5SlRrbkwxakNrQkNEX3h1Tjk2aG0welliemhGYWVySWEtMk9MMVV0N1I3bG56dDdXRFBEakk4Y1JnSVBTTUVYSDhZQ2pfRURFNU9KNGZ1aHU5aW8zS25EdUtoMnFmcHVGRzdUVg?oc=5\" target=\"_blank\">Daily active users of AI agent Pickle surpasses 1.5 mil. in Korea: data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObk5sekFXMlFEOV96U1NhdmI0N193b1lYdlFqWklxUmUwakpoaW9XUG5jVnJBVkxUTE5ZaUcyZ3cyMkYyajFjaUFNcHRZME1XNWJpWFB2aFVyV2puMUUzazc0MGxJLVNNdHZVSWVDN2g3S3FHY1VWUlFTamd0bHdHR3pzOTRSVm1qemREY1JCZXl4TDhUWDNCR254dFZXLTRpMl94Vk5WUkw3bVdBTWhJRi11T1pjZ19xVUlHS1ZYTVZsSjhseHA00gHMAUFVX3lxTE5ESllfMmp3Vmh4X0FWa1hJRERhRlR1czhncHJTT3A1THdiejJXVUZuZS1raTBRa2pqZHlRbHlfNmwyZWtoZkFydGFDYmw0TlZJVWNveU4xcEtuNEdERjNIa1RHTzZaajk5SlRrbkwxakNrQkNEX3h1Tjk2aG0welliemhGYWVySWEtMk9MMVV0N1I3bG56dDdXRFBEakk4Y1JnSVBTTUVYSDhZQ2pfRURFNU9KNGZ1aHU5aW8zS25EdUtoMnFmcHVGRzdUVg?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-16",
-          "views": "13.0K"
-        },
-        {
-          "title": "Korean portal giant Naver launches AI agent Bird - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPSk4xcDdPNFNMMF92alROQXJfZHVUZDRrWWZLcVJsM01xc1R0TkJuMXpGLTlpamZqZGFpMDh4SDZPWlp3RXZXUlRjTVkxWmxTU25zd0RHUlVFeUJNTG9ndDNPZWs5X0VWWUIya3E0aHZuSUpRbVd2ZFBIVy1iWllCLUhycU9yQmF3VGpTdGxNdlFDM2NXb3Q2QkEwY2UtWjBoYndZVkU3eVBtWkZZ0gGyAUFVX3lxTE9Kd3VSbkxBSVlTSVA5bUVxTkxOMUpzSU9WUDhlS2YwanpweE9aTmlIQUV6azBub0w3Tm1RX3N4TXV5V0w2YUQxTzhwQ0pXUHlHUWIydXYtVTAxQlk4bzd4QlYtNEx6X0lOdzd4OVNucWZZalc5RmFZa1lFbEY1bEtSQXFHdnN4UlZ4NkZOZk9mZzhzZmdJOGt2UGdON0xMRXY5S09VaFltcGw0Tjl3SnQ3SHc?oc=5\" target=\"_blank\">Korean portal giant Naver launches AI agent Bird</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSk4xcDdPNFNMMF92alROQXJfZHVUZDRrWWZLcVJsM01xc1R0TkJuMXpGLTlpamZqZGFpMDh4SDZPWlp3RXZXUlRjTVkxWmxTU25zd0RHUlVFeUJNTG9ndDNPZWs5X0VWWUIya3E0aHZuSUpRbVd2ZFBIVy1iWllCLUhycU9yQmF3VGpTdGxNdlFDM2NXb3Q2QkEwY2UtWjBoYndZVkU3eVBtWkZZ0gGyAUFVX3lxTE9Kd3VSbkxBSVlTSVA5bUVxTkxOMUpzSU9WUDhlS2YwanpweE9aTmlIQUV6azBub0w3Tm1RX3N4TXV5V0w2YUQxTzhwQ0pXUHlHUWIydXYtVTAxQlk4bzd4QlYtNEx6X0lOdzd4OVNucWZZalc5RmFZa1lFbEY1bEtSQXFHdnN4UlZ4NkZOZk9mZzhzZmdJOGt2UGdON0xMRXY5S09VaFltcGw0Tjl3SnQ3SHc?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-16",
-          "views": "13.0K"
         }
       ]
     },
@@ -111,6 +111,14 @@
       "description": "규제, 책임, 신뢰, 저작권 같은 문제를 보는 관점",
       "items": [
         {
+          "title": "US lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5\" target=\"_blank\">US lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-17",
+          "views": "18.0K"
+        },
+        {
           "title": "India opens to free trade with developed world in historic policy pivot - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5\" target=\"_blank\">India opens to free trade with developed world in historic policy pivot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5",
@@ -119,17 +127,9 @@
           "views": "18.0K"
         },
         {
-          "title": "US lawmakers set to vote on landmark aviation safety legislation - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5\" target=\"_blank\">US lawmakers set to vote on landmark aviation safety legislation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-16",
-          "views": "18.0K"
-        },
-        {
-          "title": "Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5\" target=\"_blank\">Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5",
+          "title": "Fed's Williams says 'flow of data' will drive future policy decisions - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEt1azBuVFA5S2Ryd3NmTnBmV0xhemx1VFpiVlAwT3pWc0JVaWN6VldsVmZ6SmtEWG1GS2dUYl82TllFMGowaWxSaG81UXJ2U2M3bEdTTm1maFlERE9Td1loNFA4SkMzTE1DRzdha0p1YXZ5Z29yZ2ZFZFlOdTdIOFBJNThuU2FNa21ta3JYWEpKTEFEQVZVelF6cmlxcWpOaS10Q1UzLXdZUlF4?oc=5\" target=\"_blank\">Fed's Williams says 'flow of data' will drive future policy decisions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEt1azBuVFA5S2Ryd3NmTnBmV0xhemx1VFpiVlAwT3pWc0JVaWN6VldsVmZ6SmtEWG1GS2dUYl82TllFMGowaWxSaG81UXJ2U2M3bEdTTm1maFlERE9Td1loNFA4SkMzTE1DRzdha0p1YXZ5Z29yZ2ZFZFlOdTdIOFBJNThuU2FNa21ta3JYWEpKTEFEQVZVelF6cmlxcWpOaS10Q1UzLXdZUlF4?oc=5",
           "source": "Reuters AI",
           "publishedAt": "2026-12-15",
           "views": "18.0K"
@@ -142,25 +142,25 @@
       "description": "투자, 고용, 생산성, 산업 구조 변화를 보는 관점",
       "items": [
         {
-          "title": "Korea Investment Holdings to enter life insurance market with Cardif acquisition - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGxtdnBRUi0wdWFGSHh2TzlCNnh1SG9uTDRBaXpLOHpNNGo5TXFFT3M2RlJHUDJzb3d3NVBNZDVDd0lRQkJRNDl5YldVdFpZb0w0X0ZhTXRHUWl1V1dpS24wZWkxX3hjdTk4SWpFcFdOQlN0S3BnX0xfaEd5T0NJT1BZMWpSQm9welRxRWJvcDVQbnFzNzFreXRaWDczMEZRWmMyYVlqcXc5cjNWcldEYnl1ZGhJcHQ3Vm1STkoxbmVpSjRMUW14SUpnOXhpVTE4amdhX0dKOEFMVGPSAeABQVVfeXFMTk5qOFZ3clhxdm1XbmNaZjdqU2tGb19LMDRxZWNZYXNLRHFheFBMZHEzSmlUYnJkek9HaTNXYzA0dHJyRkFHNUdLWDdzRHdUd0o0YnVtalA0Ni1WaG9rZm1wXzlhR1p2VlB1bXhvdjRCWk5TTmhCMWx3dnFvUkpSVVVKOHRyUmtaalFNVzB2d3dMa19JbzZuOHdNbjBoZ2YyS1ZrT3U4MkZRSDFFRUpoeFZXdURaZWlIUVhGR29SSnA0UDZvZ2FqSlJndXU5M3haSHJCWWxVTzVLWlgwaUhrUjc?oc=5\" target=\"_blank\">Korea Investment Holdings to enter life insurance market with Cardif acquisition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGxtdnBRUi0wdWFGSHh2TzlCNnh1SG9uTDRBaXpLOHpNNGo5TXFFT3M2RlJHUDJzb3d3NVBNZDVDd0lRQkJRNDl5YldVdFpZb0w0X0ZhTXRHUWl1V1dpS24wZWkxX3hjdTk4SWpFcFdOQlN0S3BnX0xfaEd5T0NJT1BZMWpSQm9welRxRWJvcDVQbnFzNzFreXRaWDczMEZRWmMyYVlqcXc5cjNWcldEYnl1ZGhJcHQ3Vm1STkoxbmVpSjRMUW14SUpnOXhpVTE4amdhX0dKOEFMVGPSAeABQVVfeXFMTk5qOFZ3clhxdm1XbmNaZjdqU2tGb19LMDRxZWNZYXNLRHFheFBMZHEzSmlUYnJkek9HaTNXYzA0dHJyRkFHNUdLWDdzRHdUd0o0YnVtalA0Ni1WaG9rZm1wXzlhR1p2VlB1bXhvdjRCWk5TTmhCMWx3dnFvUkpSVVVKOHRyUmtaalFNVzB2d3dMa19JbzZuOHdNbjBoZ2YyS1ZrT3U4MkZRSDFFRUpoeFZXdURaZWlIUVhGR29SSnA0UDZvZ2FqSlJndXU5M3haSHJCWWxVTzVLWlgwaUhrUjc?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-11",
-          "views": "18.0K"
-        },
-        {
-          "title": "Lee to seek progress on nuclear submarines, OPCON as Trump eyes investment pledges: US experts - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcWJ6QkpSLWpzNkhqc080S0JQMFpZN1UyckRnZTdiVF9iV0IwNTNfek95dkxEd3FnMnZYTWllM3pYS2VqTmdoR3g5MmJPVkhubFlzcm1Lb3BhVkFzekhzWGczTnZ0YXl6cWJEU0JsR2RfVlIwYU1FUUdPckxSVFhOZW4zdlItc0djQU8tWU4ycEdSalVqMXF6cWFjbVpoSzNCWTFxWkNQX0xuTE1OSFhFemJpbGxvQ3lXVHlLTVIwQVVBcDBkNVJ6OFVzX1hyX2ozSnlmSTdGZUd3TWVkWkxtWGdYU1BSMm_SAewBQVVfeXFMT285Z2J5VTdhdkx6YzFPUFRkdFRvV2Y1bmczbFhBT2JrWXVNa1BiRXdfZzY0anp4dU5kaERuNzNfaE45X0dQRVUtU083Skp5RC1KU053SzhORy1XWDA0c3NHMERoLXQxandXZkk3MUFrSEh0eHAzNnhielRobml3ZXNmbEFxcGkwMWVXOUJTWEtYbnpWX0VwTmJxemtEM04xRGFCUzl4XzF1LVkwdDNGTHJ6WWp0cWdCdUxULU5NMlkyRlhlMXk4M0Z5aUFWQ2syQTNQMHYtcDVpQWNBM2pNZ2R3Ry1yY1hESXVUbEI?oc=5\" target=\"_blank\">Lee to seek progress on nuclear submarines, OPCON as Trump eyes investment pledges: US experts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcWJ6QkpSLWpzNkhqc080S0JQMFpZN1UyckRnZTdiVF9iV0IwNTNfek95dkxEd3FnMnZYTWllM3pYS2VqTmdoR3g5MmJPVkhubFlzcm1Lb3BhVkFzekhzWGczTnZ0YXl6cWJEU0JsR2RfVlIwYU1FUUdPckxSVFhOZW4zdlItc0djQU8tWU4ycEdSalVqMXF6cWFjbVpoSzNCWTFxWkNQX0xuTE1OSFhFemJpbGxvQ3lXVHlLTVIwQVVBcDBkNVJ6OFVzX1hyX2ozSnlmSTdGZUd3TWVkWkxtWGdYU1BSMm_SAewBQVVfeXFMT285Z2J5VTdhdkx6YzFPUFRkdFRvV2Y1bmczbFhBT2JrWXVNa1BiRXdfZzY0anp4dU5kaERuNzNfaE45X0dQRVUtU083Skp5RC1KU053SzhORy1XWDA0c3NHMERoLXQxandXZkk3MUFrSEh0eHAzNnhielRobml3ZXNmbEFxcGkwMWVXOUJTWEtYbnpWX0VwTmJxemtEM04xRGFCUzl4XzF1LVkwdDNGTHJ6WWp0cWdCdUxULU5NMlkyRlhlMXk4M0Z5aUFWQ2syQTNQMHYtcDVpQWNBM2pNZ2R3Ry1yY1hESXVUbEI?oc=5",
+          "title": "Weverse signs 1st three Indian artists in market expansion - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXdNSzF0aUZ1bWZwNHh4NTVib2hlRmRYUkVsSWtjeWlyMVVPU0VKUzZNbjd1WURpU2Z1dHJCUm1KQThRdE8waFFzb2VDMlNtWjJrRG1EUERQdnE5OFlNQXVlMHQyeHZLMHhoRjdMV1JaaUFBLWVsd2N2dXVOZ21xVDlKNE9kM0FhbWcwNjdPYmJNYlZaQUxlQmwwUmdWblh2amlBWW54bnZ4T2pwbkg0TmJMZEtVRk3SAbwBQVVfeXFMTXFHWTQtbm84SFJjNElfV1g2ajRRMVMyWlg0RWFhZ0NjUDZYQktET3ViLUo1ZF9IRU9qYXdlUUk2QVR0U3ZZYzRsTlp1OTFIYk01SGlWV0pDLXBuTV9RdFgwNWI0NEpsYThNdjRscm55ako2Z0pLUExSb0tDb0dQZFdBMl9UazlLa3R3c2N3VlFVSzE5bnBwVkZhdXNaZmNqaTJCUXlTcXhvLXdqZWNZYUlZeURnLVJvbEhKWVc?oc=5\" target=\"_blank\">Weverse signs 1st three Indian artists in market expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXdNSzF0aUZ1bWZwNHh4NTVib2hlRmRYUkVsSWtjeWlyMVVPU0VKUzZNbjd1WURpU2Z1dHJCUm1KQThRdE8waFFzb2VDMlNtWjJrRG1EUERQdnE5OFlNQXVlMHQyeHZLMHhoRjdMV1JaaUFBLWVsd2N2dXVOZ21xVDlKNE9kM0FhbWcwNjdPYmJNYlZaQUxlQmwwUmdWblh2amlBWW54bnZ4T2pwbkg0TmJMZEtVRk3SAbwBQVVfeXFMTXFHWTQtbm84SFJjNElfV1g2ajRRMVMyWlg0RWFhZ0NjUDZYQktET3ViLUo1ZF9IRU9qYXdlUUk2QVR0U3ZZYzRsTlp1OTFIYk01SGlWV0pDLXBuTV9RdFgwNWI0NEpsYThNdjRscm55ako2Z0pLUExSb0tDb0dQZFdBMl9UazlLa3R3c2N3VlFVSzE5bnBwVkZhdXNaZmNqaTJCUXlTcXhvLXdqZWNZYUlZeURnLVJvbEhKWVc?oc=5",
           "source": "The Korea Times",
           "publishedAt": "2026-12-17",
           "views": "13.0K"
         },
         {
-          "title": "Weverse signs 1st three Indian artists in market expansion - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXdNSzF0aUZ1bWZwNHh4NTVib2hlRmRYUkVsSWtjeWlyMVVPU0VKUzZNbjd1WURpU2Z1dHJCUm1KQThRdE8waFFzb2VDMlNtWjJrRG1EUERQdnE5OFlNQXVlMHQyeHZLMHhoRjdMV1JaaUFBLWVsd2N2dXVOZ21xVDlKNE9kM0FhbWcwNjdPYmJNYlZaQUxlQmwwUmdWblh2amlBWW54bnZ4T2pwbkg0TmJMZEtVRk3SAbwBQVVfeXFMTXFHWTQtbm84SFJjNElfV1g2ajRRMVMyWlg0RWFhZ0NjUDZYQktET3ViLUo1ZF9IRU9qYXdlUUk2QVR0U3ZZYzRsTlp1OTFIYk01SGlWV0pDLXBuTV9RdFgwNWI0NEpsYThNdjRscm55ako2Z0pLUExSb0tDb0dQZFdBMl9UazlLa3R3c2N3VlFVSzE5bnBwVkZhdXNaZmNqaTJCUXlTcXhvLXdqZWNZYUlZeURnLVJvbEhKWVc?oc=5\" target=\"_blank\">Weverse signs 1st three Indian artists in market expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXdNSzF0aUZ1bWZwNHh4NTVib2hlRmRYUkVsSWtjeWlyMVVPU0VKUzZNbjd1WURpU2Z1dHJCUm1KQThRdE8waFFzb2VDMlNtWjJrRG1EUERQdnE5OFlNQXVlMHQyeHZLMHhoRjdMV1JaaUFBLWVsd2N2dXVOZ21xVDlKNE9kM0FhbWcwNjdPYmJNYlZaQUxlQmwwUmdWblh2amlBWW54bnZ4T2pwbkg0TmJMZEtVRk3SAbwBQVVfeXFMTXFHWTQtbm84SFJjNElfV1g2ajRRMVMyWlg0RWFhZ0NjUDZYQktET3ViLUo1ZF9IRU9qYXdlUUk2QVR0U3ZZYzRsTlp1OTFIYk01SGlWV0pDLXBuTV9RdFgwNWI0NEpsYThNdjRscm55ako2Z0pLUExSb0tDb0dQZFdBMl9UazlLa3R3c2N3VlFVSzE5bnBwVkZhdXNaZmNqaTJCUXlTcXhvLXdqZWNZYUlZeURnLVJvbEhKWVc?oc=5",
+          "title": "Korean content agency opens Philippines center to boost market entry - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUdoLS1hMnk3MFZoeUN3d3ExY25uV3d5bWlXNmo1TmZTRWhYeW9CUGtRNllmYVdVUUxLOG43NmtET25IYlkwbFNGMXhfTlVqY0lYdFc3X3p0dEhSbFBlUVJ1RXZleVVYOUJhUEIyQjFnOXIzeDlwTjF1Mkd1VHZKSjN4dDB3U2pGaWd5VWRpMnA2MjhIRG04cnBiOTIzd3lrdzMwSXdXZXhtRFlBOFNEb2RsbmViWXVG0gG-AUFVX3lxTE9sQl9MU1RBQUxDNUtWbEtsQk00cVZjdzZRejI5N0xjOVVsUGc4X3NIYXo3Mnh6R2ZXLTFMM1RRM2UzWHdMMDlGWGstR2l1UjZheUxRdEZNUHhGMjZueTZoUFpFNXFtd2dMVWJjNVpIOTdwMWdNcEFSMzNiNkczeXdsRnJDenhPMG1SR1Y5Y2dnNkU5di0tazRWSUpFdEY5LWxINzNFQ0dHN01fU2ZnUzBiZElaeDJLZGhHYm1aOEE?oc=5\" target=\"_blank\">Korean content agency opens Philippines center to boost market entry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUdoLS1hMnk3MFZoeUN3d3ExY25uV3d5bWlXNmo1TmZTRWhYeW9CUGtRNllmYVdVUUxLOG43NmtET25IYlkwbFNGMXhfTlVqY0lYdFc3X3p0dEhSbFBlUVJ1RXZleVVYOUJhUEIyQjFnOXIzeDlwTjF1Mkd1VHZKSjN4dDB3U2pGaWd5VWRpMnA2MjhIRG04cnBiOTIzd3lrdzMwSXdXZXhtRFlBOFNEb2RsbmViWXVG0gG-AUFVX3lxTE9sQl9MU1RBQUxDNUtWbEtsQk00cVZjdzZRejI5N0xjOVVsUGc4X3NIYXo3Mnh6R2ZXLTFMM1RRM2UzWHdMMDlGWGstR2l1UjZheUxRdEZNUHhGMjZueTZoUFpFNXFtd2dMVWJjNVpIOTdwMWdNcEFSMzNiNkczeXdsRnJDenhPMG1SR1Y5Y2dnNkU5di0tazRWSUpFdEY5LWxINzNFQ0dHN01fU2ZnUzBiZElaeDJLZGhHYm1aOEE?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-17",
+          "views": "13.0K"
+        },
+        {
+          "title": "SK Innovation draws $680 mil. investment from Vitol, sells stake in petrochemical unit - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVExNMmJpZzRKUjFCTm5VQk5zdVk5T3RQVGpad2NwTHJxbGFNRFFiM0FVVXpCaVlJY2Y2WVpBY2ItWXZvUTB3QlZ1ZFJCbTdpdEZBanUyWVltMmpXRHdTRDQzUmplUElaaXdvZ0hwbmx3RzZfdFV0d0pqczRSSk1LMG1vTFV3c05qRkdwcWtKNjk5bDFyVHZqZ09FSHBqMm9uRkpkZE8wNzdZcktEOGZLTnliQ3NGN3REMzN5UGVxaWtJWmJMak1TZ2dJbE5CXzRNbjA5enpUc9IB3AFBVV95cUxNc1NEWkdGUWZvUEhWV0dFaUh5LXMwVWtlZUJXQW96YkVyT3oyZEJJTUw3aVB2Sy1LN3hLRTN5LW5HM1Q3MGFHT1VCVGZBUk9VbmpOSzdzQWlUd09Cd3VteEtCM1NvejhFblJwcjJZMVFxelJ4UTl2NXdFMGMwM3J4M0ZLZVZia0UzQU13bVFDalVVOGtVdHRUZTdGMmVKSnpVWUF3a0lreU56cmVmSmQtdXpIT0JKWlFyV1QzaFJtbXhGOExNOXppRG5MT2FIWUJNRG4tbExkRC1ET25H?oc=5\" target=\"_blank\">SK Innovation draws $680 mil. investment from Vitol, sells stake in petrochemical unit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVExNMmJpZzRKUjFCTm5VQk5zdVk5T3RQVGpad2NwTHJxbGFNRFFiM0FVVXpCaVlJY2Y2WVpBY2ItWXZvUTB3QlZ1ZFJCbTdpdEZBanUyWVltMmpXRHdTRDQzUmplUElaaXdvZ0hwbmx3RzZfdFV0d0pqczRSSk1LMG1vTFV3c05qRkdwcWtKNjk5bDFyVHZqZ09FSHBqMm9uRkpkZE8wNzdZcktEOGZLTnliQ3NGN3REMzN5UGVxaWtJWmJMak1TZ2dJbE5CXzRNbjA5enpUc9IB3AFBVV95cUxNc1NEWkdGUWZvUEhWV0dFaUh5LXMwVWtlZUJXQW96YkVyT3oyZEJJTUw3aVB2Sy1LN3hLRTN5LW5HM1Q3MGFHT1VCVGZBUk9VbmpOSzdzQWlUd09Cd3VteEtCM1NvejhFblJwcjJZMVFxelJ4UTl2NXdFMGMwM3J4M0ZLZVZia0UzQU13bVFDalVVOGtVdHRUZTdGMmVKSnpVWUF3a0lreU56cmVmSmQtdXpIT0JKWlFyV1QzaFJtbXhGOExNOXppRG5MT2FIWUJNRG4tbExkRC1ET25H?oc=5",
           "source": "The Korea Times",
           "publishedAt": "2026-12-17",
           "views": "13.0K"
@@ -181,17 +181,17 @@
           "views": "18.0K"
         },
         {
-          "title": "Industry minister urges US to maintain 15% tariff rate - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXBtWDZKX0FMekYxeDRoeld5Ulk4bnpKbzk0Z0hjcEo0S2FWZk13TVNEU0pNYnY2Wk90ZXpfUkFTdG5nRW5qUUNnUWdZMG9tZUpWQ1d3bHpkWHZRZDJUVkFicGVPeDNpZzFDbEpJcGJmSGZmQlE5SnR1THhKaXBZMjRKR1Nsc1JIYXd5UzdlU2pGUlN1QXVvZ2FxM241RlhVSDYwM3dYMmNHUdIBrwFBVV95cUxPYnJ1ZEVFRmt5b1dhcnhHZUhhNVVEbkxxQzJnMkhOdFRiMld0STBRWTgwMUs4emsxVDdJbGZoQUlrd1hHeFlNRTdkSG5RbFFhSmMtano2cTNXUVVucDhBTF9RRG5Vdk0zOVNpRjNKeDVoNFNfblloZlBPalluZkdHVTFMem9jeTduUWc0R1RFRFpkRDFMY0lkWlI3aXNZdFpnTzFmLVZSanpjZWFIVXJ3?oc=5\" target=\"_blank\">Industry minister urges US to maintain 15% tariff rate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXBtWDZKX0FMekYxeDRoeld5Ulk4bnpKbzk0Z0hjcEo0S2FWZk13TVNEU0pNYnY2Wk90ZXpfUkFTdG5nRW5qUUNnUWdZMG9tZUpWQ1d3bHpkWHZRZDJUVkFicGVPeDNpZzFDbEpJcGJmSGZmQlE5SnR1THhKaXBZMjRKR1Nsc1JIYXd5UzdlU2pGUlN1QXVvZ2FxM241RlhVSDYwM3dYMmNHUdIBrwFBVV95cUxPYnJ1ZEVFRmt5b1dhcnhHZUhhNVVEbkxxQzJnMkhOdFRiMld0STBRWTgwMUs4emsxVDdJbGZoQUlrd1hHeFlNRTdkSG5RbFFhSmMtano2cTNXUVVucDhBTF9RRG5Vdk0zOVNpRjNKeDVoNFNfblloZlBPalluZkdHVTFMem9jeTduUWc0R1RFRFpkRDFMY0lkWlI3aXNZdFpnTzFmLVZSanpjZWFIVXJ3?oc=5",
+          "title": "Korea completes deployment of new wheeled CBRN reconnaissance vehicle - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2NpUDA3S1AwT1FoVHFZbHl4OEExb3k3Qnk4cElzSEY4T0VBUUJyZDRLeUxETFMxQmJrcmhwMnQ3dGp0RGtGMjQwbXBmV2FWRWw0VHFjNEhQbnlEUTUtZlo1TWhlWlQ1YnFaYmx4Z1BlVk5OQ3ZpZV85dXpwTC1Zd0JaYkRMdlc2TVpjZlFUUHJ6ckU2SGQ0YTlvWmdVclB0STJfU1FMT0hpYjNsVXByUW9lLWhNTnFqU3p5M2I0Zlo3U3Ru0gHKAUFVX3lxTFA2SVIxblY3SFFLZXJ2Um1wbHRJek5EcnVqUzUzcE1EbzJ6MTNVZElMcVFHc2taY2lBbDBiRWFETlVMTnhybFVaZGFvLW1Eam8zWE9YR0VNZnFXdV9scnotOUVuZUZSQ1NBNU1PV0cwa2FHMTlDdlAxcUtYSGxpQmN1d2JnN0EzbGlUaEZ5cEhrSmNGWnZKM0FES0xDby1LdzVFTG9NWEJLNjhGT2p2aDZ6TjIxN1ZTbEI3ckU3VUF5TURjblUwZXdqVWc?oc=5\" target=\"_blank\">Korea completes deployment of new wheeled CBRN reconnaissance vehicle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2NpUDA3S1AwT1FoVHFZbHl4OEExb3k3Qnk4cElzSEY4T0VBUUJyZDRLeUxETFMxQmJrcmhwMnQ3dGp0RGtGMjQwbXBmV2FWRWw0VHFjNEhQbnlEUTUtZlo1TWhlWlQ1YnFaYmx4Z1BlVk5OQ3ZpZV85dXpwTC1Zd0JaYkRMdlc2TVpjZlFUUHJ6ckU2SGQ0YTlvWmdVclB0STJfU1FMT0hpYjNsVXByUW9lLWhNTnFqU3p5M2I0Zlo3U3Ru0gHKAUFVX3lxTFA2SVIxblY3SFFLZXJ2Um1wbHRJek5EcnVqUzUzcE1EbzJ6MTNVZElMcVFHc2taY2lBbDBiRWFETlVMTnhybFVaZGFvLW1Eam8zWE9YR0VNZnFXdV9scnotOUVuZUZSQ1NBNU1PV0cwa2FHMTlDdlAxcUtYSGxpQmN1d2JnN0EzbGlUaEZ5cEhrSmNGWnZKM0FES0xDby1LdzVFTG9NWEJLNjhGT2p2aDZ6TjIxN1ZTbEI3ckU3VUF5TURjblUwZXdqVWc?oc=5",
           "source": "The Korea Times",
-          "publishedAt": "2026-12-17",
+          "publishedAt": "2026-12-18",
           "views": "13.0K"
         },
         {
-          "title": "Lee says Korea, Peru expanding cooperation into energy, science, defense industry - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVXN2bWtGNEw0Y1NoaHNObVM0VXFFVUp5cXEtZmVuaXAwVVJaVWlCTTg2SVpJY3djQmMwSkJVaUkwSl9nY1RLUFN2YXRiWGlRVUdrZWJEZUdtcFFyVFdhbURGeVp4SmVIdzIzZlpqU0ZFdEJSUnRfZ3dIS0VFQUpEYm51bl8tWGloOHNSaEFZeEFzNzl4eVZiRW4zRTBrdlByTHNzUUxMT19SX3dfdDBhU1hCRHZ2V3MybEpqNTZSZUVxMUFpdi1WWXItX3AwdFZaSDU3SdIB2gFBVV95cUxPVC1KeDJFXzV0blRkZzFyVHBrcWUwdWxBc2phb3lfT2NBUzJyZWJLMm1yd1M1V2NFczhCcEFTMHkzYkdQUEx6bDBiUVVib3lhTG8zVDRLM3Fyd1ctbjZ6N3dUeGR3RTY4ek5SQ1RSNVFUYlJmT2tBVy1CSm43blZ6eDFWS0t4eE1UeC0wX1c3aFBWVDVIbkIyeU01ZmRDMWVvRml4X0RUVTR2ekx0QWI0RkdPTjlqTFdkYnhNVDlfbVZKUVltVVJKeVdBbjM0ZEFSQW1KUzJQal9hdw?oc=5\" target=\"_blank\">Lee says Korea, Peru expanding cooperation into energy, science, defense industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVXN2bWtGNEw0Y1NoaHNObVM0VXFFVUp5cXEtZmVuaXAwVVJaVWlCTTg2SVpJY3djQmMwSkJVaUkwSl9nY1RLUFN2YXRiWGlRVUdrZWJEZUdtcFFyVFdhbURGeVp4SmVIdzIzZlpqU0ZFdEJSUnRfZ3dIS0VFQUpEYm51bl8tWGloOHNSaEFZeEFzNzl4eVZiRW4zRTBrdlByTHNzUUxMT19SX3dfdDBhU1hCRHZ2V3MybEpqNTZSZUVxMUFpdi1WWXItX3AwdFZaSDU3SdIB2gFBVV95cUxPVC1KeDJFXzV0blRkZzFyVHBrcWUwdWxBc2phb3lfT2NBUzJyZWJLMm1yd1M1V2NFczhCcEFTMHkzYkdQUEx6bDBiUVVib3lhTG8zVDRLM3Fyd1ctbjZ6N3dUeGR3RTY4ek5SQ1RSNVFUYlJmT2tBVy1CSm43blZ6eDFWS0t4eE1UeC0wX1c3aFBWVDVIbkIyeU01ZmRDMWVvRml4X0RUVTR2ekx0QWI0RkdPTjlqTFdkYnhNVDlfbVZKUVltVVJKeVdBbjM0ZEFSQW1KUzJQal9hdw?oc=5",
+          "title": "New books chronicle K-pop groups, music industry - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFIwd3ZIZWF6cE80bkVDN3FaaDlhVl9ZbW1ZSlotMjBCTkQzUXRGUXFwdVluYmdjZXJ2YTdXbTJTSzFSYTJxckVPV0RjYUVuSFlsLS16TzZVVWtobWxyREpVNGd0YTc1d3F5UFY3bU1CSTAzamEyelJtdFNnUVczaXN5R01BZ2l2N1FidkpvRFNOVHQ3UW81NWZHdW9kV042dTNn0gGoAUFVX3lxTE1Fb0ktRGZFZzZYUlJFQ2E1Z1BCa3hlc1RmdEM3aUVzaFRQNUZyYWR1T2FNRnoza2pLZmpKUXhDbXUwMDd4ek9nYmJzY1lpT2oyaFpCUURIVC1GMmo0QTIwd2JOeEpyR1psVXplalF6c0dqOE4waVdRalVMRXJxSm5nWjBuSy0zd1ozQXFtb2s5V0E4R2FEaHQzZDBqbEhjUFVYdHRqcnN0Tg?oc=5\" target=\"_blank\">New books chronicle K-pop groups, music industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFIwd3ZIZWF6cE80bkVDN3FaaDlhVl9ZbW1ZSlotMjBCTkQzUXRGUXFwdVluYmdjZXJ2YTdXbTJTSzFSYTJxckVPV0RjYUVuSFlsLS16TzZVVWtobWxyREpVNGd0YTc1d3F5UFY3bU1CSTAzamEyelJtdFNnUVczaXN5R01BZ2l2N1FidkpvRFNOVHQ3UW81NWZHdW9kV042dTNn0gGoAUFVX3lxTE1Fb0ktRGZFZzZYUlJFQ2E1Z1BCa3hlc1RmdEM3aUVzaFRQNUZyYWR1T2FNRnoza2pLZmpKUXhDbXUwMDd4ek9nYmJzY1lpT2oyaFpCUURIVC1GMmo0QTIwd2JOeEpyR1psVXplalF6c0dqOE4waVdRalVMRXJxSm5nWjBuSy0zd1ozQXFtb2s5V0E4R2FEaHQzZDBqbEhjUFVYdHRqcnN0Tg?oc=5",
           "source": "The Korea Times",
           "publishedAt": "2026-12-17",
           "views": "13.0K"
