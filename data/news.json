@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T05:27:56.297Z",
+  "lastUpdated": "2026-12-22T06:38:26.759Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,27 +49,27 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
-          "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5\" target=\"_blank\">Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5",
+          "title": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxNek9iTlNTMHlQb0hBUFhYbGhhbUxQNjlVUTV1aXRtSjlyOUc0WC13bm5hNVBEN1YzYXU1a1pfSmVYMGZmMGZodklxcmJCeG9Ob01OdTZZVFNSVzR2am5zM2wwUFlDSVBnOV9XUUlHU1pvUUdsYlpoNEtYNnBLRWpNeXg1SkNRZ2VLb2RqTEloczY5SE9POWlQVUZ2bFJuUXdWTHBfdEVhSEp4ektiTi1KcHJXcXdISWFZTl9xWWxuQkxZQWRZREVBb1VHRFN6aFVtb2w5d2hwQVNHSHhwOGhDQ1lqT1htLUlybU93R2ZlbmtONjdfRGdfRzB5OTFqRUtEV3c?oc=5\" target=\"_blank\">OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNek9iTlNTMHlQb0hBUFhYbGhhbUxQNjlVUTV1aXRtSjlyOUc0WC13bm5hNVBEN1YzYXU1a1pfSmVYMGZmMGZodklxcmJCeG9Ob01OdTZZVFNSVzR2am5zM2wwUFlDSVBnOV9XUUlHU1pvUUdsYlpoNEtYNnBLRWpNeXg1SkNRZ2VLb2RqTEloczY5SE9POWlQVUZ2bFJuUXdWTHBfdEVhSEp4ektiTi1KcHJXcXdISWFZTl9xWWxuQkxZQWRZREVBb1VHRFN6aFVtb2w5d2hwQVNHSHhwOGhDQ1lqT1htLUlybU93R2ZlbmtONjdfRGdfRzB5OTFqRUtEV3c?oc=5",
           "source": "VentureBeat AI",
-          "publishedAt": "2026-12-18",
+          "publishedAt": "2026-12-21",
+          "views": "23.0K"
+        },
+        {
+          "title": "OpenAI Voyager puts GPT-Ada to work improving chip design - AI News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeml2SW94STVRVjJZSjItUlYzb253Z2dGaWF4NkZRR3N1eUJlbFZzOGFxeEFXbEFEUXpWQWQ2QjBIbnFuWFNsamxKY3ExNGVsTURnSEhMSlduejlHdkFOOXNqa1ozb1J6M2otay1pNU1tWFBsYk8tQmxsMjFaMjlQTlJuQTZzay1GdWZudTNpcmltcU9lM25pMXptRHB0NjJZLVEzeFA1d1RZQU0?oc=5\" target=\"_blank\">OpenAI Voyager puts GPT-Ada to work improving chip design</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI News</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeml2SW94STVRVjJZSjItUlYzb253Z2dGaWF4NkZRR3N1eUJlbFZzOGFxeEFXbEFEUXpWQWQ2QjBIbnFuWFNsamxKY3ExNGVsTURnSEhMSlduejlHdkFOOXNqa1ozb1J6M2otay1pNU1tWFBsYk8tQmxsMjFaMjlQTlJuQTZzay1GdWZudTNpcmltcU9lM25pMXptRHB0NjJZLVEzeFA1d1RZQU0?oc=5",
+          "source": "AI News",
+          "publishedAt": "2026-12-21",
           "views": "18.0K"
         },
         {
-          "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5\" target=\"_blank\">Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-16",
-          "views": "18.0K"
-        },
-        {
-          "title": "STMicro to buy Almae laser chip technology capacity - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnpQbU9CNmxHc1VqUGRjYUc4VUhyY21zdUpVTHdndWZTRm9NSWQtV0xrQjhyMnFPZ3lLMVhQdTlvSHdZVk9MblYwbFdCUzdZdXRCZF9PYTlQZUtkamx3aEcxWmwwRlpER0tLTWstVXZ4eFdQbzIwV1pveXN5N2p5bE55VHp3UUhOQWdsdl8xR3RKOXJaeURkd25mSQ?oc=5\" target=\"_blank\">STMicro to buy Almae laser chip technology capacity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnpQbU9CNmxHc1VqUGRjYUc4VUhyY21zdUpVTHdndWZTRm9NSWQtV0xrQjhyMnFPZ3lLMVhQdTlvSHdZVk9MblYwbFdCUzdZdXRCZF9PYTlQZUtkamx3aEcxWmwwRlpER0tLTWstVXZ4eFdQbzIwV1pveXN5N2p5bE55VHp3UUhOQWdsdl8xR3RKOXJaeURkd25mSQ?oc=5",
+          "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5\" target=\"_blank\">Anthropic launches Claude 5.6 models with tighter safeguards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-16",
+          "publishedAt": "2026-12-21",
           "views": "18.0K"
         }
       ]
@@ -79,6 +79,14 @@
       "hashtag": "#활용사례",
       "description": "AI가 실제 업무와 서비스에 어떻게 들어가는지 보는 관점",
       "items": [
+        {
+          "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5\" target=\"_blank\">Amazon partners with AI assistant Instinct in rare opening to outside agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-21",
+          "views": "18.0K"
+        },
         {
           "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5\" target=\"_blank\">Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
@@ -94,14 +102,6 @@
           "source": "TechCrunch AI",
           "publishedAt": "2026-12-17",
           "views": "18.0K"
-        },
-        {
-          "title": "Naver joins agentic AI race with Bird assistant - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ19zRVFzNS1oNEFXYllsSzg1UGxoLW82bTBrbmRqSmtJV0VvYV9oRnhvWEtKcFZUQUtMM2xNTnRoLXdJX0N6Rkc3bjhZSTVaQ254OGZjWU1KZ3JNX01tRG9lRV9UWVk2Um9FM2VEbkVHYVFTRkwySkdKUHpNQzRoVW43SWVSSFFvM2hFQUhLZ2tMUEMwczZwSzQyemROMDRlN0lOclU1S3ZVYUXSAbABQVVfeXFMT0hjVm5qMi1wdkJlVHRsNEZ1QVBPQVZhekxMSWthUmxXangzYXk5Z2FOZEJWU3NtTVBNTk40UlhoY0FkME5vNmpDY2FGS3Zmd3R0dktZR2MzQW56VDY2TkFNcU9XM01ZYTJTUXl5eFJfaG02dV9ObnVsUFdPSHo0enc3WkptYXNfUEhJNVRfdUtVNWJNZTdFY3lBVlN4SXpjaTBwSTlYNnJRNjVWSkVwaGg?oc=5\" target=\"_blank\">Naver joins agentic AI race with Bird assistant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ19zRVFzNS1oNEFXYllsSzg1UGxoLW82bTBrbmRqSmtJV0VvYV9oRnhvWEtKcFZUQUtMM2xNTnRoLXdJX0N6Rkc3bjhZSTVaQ254OGZjWU1KZ3JNX01tRG9lRV9UWVk2Um9FM2VEbkVHYVFTRkwySkdKUHpNQzRoVW43SWVSSFFvM2hFQUhLZ2tMUEMwczZwSzQyemROMDRlN0lOclU1S3ZVYUXSAbABQVVfeXFMT0hjVm5qMi1wdkJlVHRsNEZ1QVBPQVZhekxMSWthUmxXangzYXk5Z2FOZEJWU3NtTVBNTk40UlhoY0FkME5vNmpDY2FGS3Zmd3R0dktZR2MzQW56VDY2TkFNcU9XM01ZYTJTUXl5eFJfaG02dV9ObnVsUFdPSHo0enc3WkptYXNfUEhJNVRfdUtVNWJNZTdFY3lBVlN4SXpjaTBwSTlYNnJRNjVWSkVwaGg?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-16",
-          "views": "18.0K"
         }
       ]
     },
@@ -111,14 +111,6 @@
       "description": "규제, 책임, 신뢰, 저작권 같은 문제를 보는 관점",
       "items": [
         {
-          "title": "US lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5\" target=\"_blank\">US lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV2R2xjTXg3VVhiY3phRU9ZeEV6N1M2WGR5NWJZQkdlWk5fRjM4bFdvVjRYM0JRWS1QTEszX1VtU1QtakdXUGg4akZadzdRVGlCbDV4T0s2cTVsLU1CcjMxZTdTa0h6X1NYNkl3OFZxUTdRUTJfd3pNbmdiSVJhbUF1dVJlVGQ2LTdmRHJhZ0tEYzdMSm9vQVd1RE1zWWdBYVFV?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-17",
-          "views": "18.0K"
-        },
-        {
           "title": "India opens to free trade with developed world in historic policy pivot - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5\" target=\"_blank\">India opens to free trade with developed world in historic policy pivot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5",
@@ -127,12 +119,20 @@
           "views": "18.0K"
         },
         {
-          "title": "Fed's Williams says 'flow of data' will drive future policy decisions - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEt1azBuVFA5S2Ryd3NmTnBmV0xhemx1VFpiVlAwT3pWc0JVaWN6VldsVmZ6SmtEWG1GS2dUYl82TllFMGowaWxSaG81UXJ2U2M3bEdTTm1maFlERE9Td1loNFA4SkMzTE1DRzdha0p1YXZ5Z29yZ2ZFZFlOdTdIOFBJNThuU2FNa21ta3JYWEpKTEFEQVZVelF6cmlxcWpOaS10Q1UzLXdZUlF4?oc=5\" target=\"_blank\">Fed's Williams says 'flow of data' will drive future policy decisions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEt1azBuVFA5S2Ryd3NmTnBmV0xhemx1VFpiVlAwT3pWc0JVaWN6VldsVmZ6SmtEWG1GS2dUYl82TllFMGowaWxSaG81UXJ2U2M3bEdTTm1maFlERE9Td1loNFA4SkMzTE1DRzdha0p1YXZ5Z29yZ2ZFZFlOdTdIOFBJNThuU2FNa21ta3JYWEpKTEFEQVZVelF6cmlxcWpOaS10Q1UzLXdZUlF4?oc=5",
+          "title": "FTC sues Roblox, CEO over child safety and privacy - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5\" target=\"_blank\">FTC sues Roblox, CEO over child safety and privacy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-15",
-          "views": "18.0K"
+          "publishedAt": "2026-12-22",
+          "views": "13.0K"
+        },
+        {
+          "title": "Dollar dips as improving risk appetite lifts stocks - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5\" target=\"_blank\">Dollar dips as improving risk appetite lifts stocks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-21",
+          "views": "13.0K"
         }
       ]
     },
@@ -142,27 +142,27 @@
       "description": "투자, 고용, 생산성, 산업 구조 변화를 보는 관점",
       "items": [
         {
-          "title": "US funding markets face modest year-end stress, but debt ceiling risks loom - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXR3RzdZX0ZVeUZJaVU5RlNSbS1nZUFDUmkwMXlfbDVVcjNkMkZqd01CZldpa2RCeWdyVEJ2ZFhpS1VoUlkzMndtNTBZbnBwZDB3aHAwc1czTVp3YXlTb0ZTbF9FUnVCbjIzWmFJWEp6N3htUjRFckp2N1d2MGNQSU9kdnFXeS16UTdBQUEzU1FjMk5SNWExU1Bmd0hhX3VlUnlVaWJLUGpYSVpvZVRmdXFzQmtUNldERjZVdXktRU5vSEtN?oc=5\" target=\"_blank\">US funding markets face modest year-end stress, but debt ceiling risks loom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXR3RzdZX0ZVeUZJaVU5RlNSbS1nZUFDUmkwMXlfbDVVcjNkMkZqd01CZldpa2RCeWdyVEJ2ZFhpS1VoUlkzMndtNTBZbnBwZDB3aHAwc1czTVp3YXlTb0ZTbF9FUnVCbjIzWmFJWEp6N3htUjRFckp2N1d2MGNQSU9kdnFXeS16UTdBQUEzU1FjMk5SNWExU1Bmd0hhX3VlUnlVaWJLUGpYSVpvZVRmdXFzQmtUNldERjZVdXktRU5vSEtN?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-18",
-          "views": "18.0K"
+          "title": "100 days of KRX aftermarket: Premarket turnover 4.6 times as high per minute - ETNEWS",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzWUo0S2FGZU44Y2pIVTRvTWpGZThUVjkwZGRiVXZkUUpVR1d5bkNieGFYMzJFTEk3eVZSOU01QmhOblpXNnN5QW1oRWo?oc=5\" target=\"_blank\">100 days of KRX aftermarket: Premarket turnover 4.6 times as high per minute</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzWUo0S2FGZU44Y2pIVTRvTWpGZThUVjkwZGRiVXZkUUpVR1d5bkNieGFYMzJFTEk3eVZSOU01QmhOblpXNnN5QW1oRWo?oc=5",
+          "source": "전자신문",
+          "publishedAt": "2026-12-22",
+          "views": "13.0K"
         },
         {
-          "title": "Gold muted as markets await inflation data for Fed rate clues - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5\" target=\"_blank\">Gold muted as markets await inflation data for Fed rate clues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-          "source": "Reuters AI",
+          "title": "Korea to offer 3-year military service track with tech jobs, higher pay - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTNJd2hDWEhvYXhOV2U5aTVtMkpodFIyaXg1ajRZNHVrUFF3bEJPWE1UM1hhUC16NEE3WXlBTk1xMElZd1N4QkpXX2Fkcl9PRkRFRTRiYW1MelJjNzZNczhCV1djY002ZDRiVlNtejl0NUJnNDVFOURBWnFIR2l0Rk9FVTNJbEZvaGNQbDFGZDktbzZPVklMeTdtMUkybF8yOG9rNDBvNlF2NHAzRktQMWY5bFduMGNqQmJDMThpVERZTXB0VmfSAcsBQVVfeXFMTVZTUzRBMzNUY0JzOElmZDN4REQ3bzQzV1VVMnZOdHV4Q1hzZXVLbEtRVUpkYXJCQkpNOHo4cXlIb25sVnBkTDV1Z0Q1bUVKSXd3OE54SFBmZ2ZobTFQbHF4VG0wRVBvZ2Qta3R1c3g2WklDTmNNcFlqSjRFeFl4VDFLWHNKRXdDUV9VREFuTGlfT0EwVkRwV29DVmlqWEpIOWtCQW1ady15dnkyRVFCYmgydVdNaDhabU96RExwUTdxMEpYTVJzTlNOazA?oc=5\" target=\"_blank\">Korea to offer 3-year military service track with tech jobs, higher pay</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTNJd2hDWEhvYXhOV2U5aTVtMkpodFIyaXg1ajRZNHVrUFF3bEJPWE1UM1hhUC16NEE3WXlBTk1xMElZd1N4QkpXX2Fkcl9PRkRFRTRiYW1MelJjNzZNczhCV1djY002ZDRiVlNtejl0NUJnNDVFOURBWnFIR2l0Rk9FVTNJbEZvaGNQbDFGZDktbzZPVklMeTdtMUkybF8yOG9rNDBvNlF2NHAzRktQMWY5bFduMGNqQmJDMThpVERZTXB0VmfSAcsBQVVfeXFMTVZTUzRBMzNUY0JzOElmZDN4REQ3bzQzV1VVMnZOdHV4Q1hzZXVLbEtRVUpkYXJCQkpNOHo4cXlIb25sVnBkTDV1Z0Q1bUVKSXd3OE54SFBmZ2ZobTFQbHF4VG0wRVBvZ2Qta3R1c3g2WklDTmNNcFlqSjRFeFl4VDFLWHNKRXdDUV9VREFuTGlfT0EwVkRwV29DVmlqWEpIOWtCQW1ady15dnkyRVFCYmgydVdNaDhabU96RExwUTdxMEpYTVJzTlNOazA?oc=5",
+          "source": "The Korea Times",
           "publishedAt": "2026-12-21",
           "views": "13.0K"
         },
         {
-          "title": "Trump urges Korea to expand chip investment to narrow $90 bil. trade deficit: Seoul official - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTl9nZEk5bzVCZTViY3lNUGJGTUk1QzlIUWNvV1RlUldZQlc0Vmc1OFNEckFPTFBObUlEcjF6cjJpVjlJbDdBWjJoV29OdTZkdHhxSG5FbDVpcmFIUmp5T04xSExJVHBtYlhPVk1wMFJXVlcyd2VDaUVkel9sZ2YzQ3Y5VzcwMzBVRnhubVRqR2liNlB2QzkwMlNmRjVsLXNXV21pLUdLVzZBZFF2aXh1S1dzU1UtUXRzNElfbXozdnE1bzRKaWRjRGt3eVY2SzJYRjVOeWdhNGVqd9IB3wFBVV95cUxOdjJLUDJOUXQwYjlWSlN3cmRLSi1NemFrTjZfVU5kM1FZUUxIWEY4U2dWSF9CUEdxMU95TFhsQmMyUGE0MkJoeDhiR0hQQVVtMXZnX1g3dDVZWVl6MktGYnJZNzJqUVdrSWl4X3JtZnBpdHZQQ2kxazNnTjNVYTFKaVBhWjRsLWFrdE5wQ2tVSUxUWmRLN0c2MXc2UG5NdHd5ZWNPNDFYZ1JZZ3hJSmVfcEw1VHRqNXJtNWdaLTNnUFlxTkJzaUt0STdXcC15Q012N1ItYkNvOHRLaXlSSWxv?oc=5\" target=\"_blank\">Trump urges Korea to expand chip investment to narrow $90 bil. trade deficit: Seoul official</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTl9nZEk5bzVCZTViY3lNUGJGTUk1QzlIUWNvV1RlUldZQlc0Vmc1OFNEckFPTFBObUlEcjF6cjJpVjlJbDdBWjJoV29OdTZkdHhxSG5FbDVpcmFIUmp5T04xSExJVHBtYlhPVk1wMFJXVlcyd2VDaUVkel9sZ2YzQ3Y5VzcwMzBVRnhubVRqR2liNlB2QzkwMlNmRjVsLXNXV21pLUdLVzZBZFF2aXh1S1dzU1UtUXRzNElfbXozdnE1bzRKaWRjRGt3eVY2SzJYRjVOeWdhNGVqd9IB3wFBVV95cUxOdjJLUDJOUXQwYjlWSlN3cmRLSi1NemFrTjZfVU5kM1FZUUxIWEY4U2dWSF9CUEdxMU95TFhsQmMyUGE0MkJoeDhiR0hQQVVtMXZnX1g3dDVZWVl6MktGYnJZNzJqUVdrSWl4X3JtZnBpdHZQQ2kxazNnTjNVYTFKaVBhWjRsLWFrdE5wQ2tVSUxUWmRLN0c2MXc2UG5NdHd5ZWNPNDFYZ1JZZ3hJSmVfcEw1VHRqNXJtNWdaLTNnUFlxTkJzaUt0STdXcC15Q012N1ItYkNvOHRLaXlSSWxv?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-19",
+          "title": "Carney faces climate backlash as he tries to protect Canada's economy - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTJ0LUp6cFlfc3NoSy1mek9ScWF3VVJVVzZ4UWc4cVRNeVF4TTNfa292NkVDMC1EQUlWZ2dGaWxfY0ticTA2cGVHWjUtSWV0N211b1F4M3RNTFdrblRBZ0g5YjVabW9fWXVKSnY0dEFyam85MzlnLWtHb24xSExxQS1UdTNRUUEydkNGamp5R05WT1RiRXQ5c1lmZ0h0X3ZwYnBpM1Y4ZjR6c0pNVm9UeVlhMDBsNlBu?oc=5\" target=\"_blank\">Carney faces climate backlash as he tries to protect Canada's economy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTJ0LUp6cFlfc3NoSy1mek9ScWF3VVJVVzZ4UWc4cVRNeVF4TTNfa292NkVDMC1EQUlWZ2dGaWxfY0ticTA2cGVHWjUtSWV0N211b1F4M3RNTFdrblRBZ0g5YjVabW9fWXVKSnY0dEFyam85MzlnLWtHb24xSExxQS1UdTNRUUEydkNGamp5R05WT1RiRXQ5c1lmZ0h0X3ZwYnBpM1Y4ZjR6c0pNVm9UeVlhMDBsNlBu?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-21",
           "views": "13.0K"
         }
       ]
