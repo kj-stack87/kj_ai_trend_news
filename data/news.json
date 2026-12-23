@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T06:38:26.759Z",
+  "lastUpdated": "2026-12-23T05:53:59.368Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -80,6 +80,14 @@
       "description": "AI가 실제 업무와 서비스에 어떻게 들어가는지 보는 관점",
       "items": [
         {
+          "title": "AI agents can draft a quote in seconds. Whether it holds up depends on enterprise CPQ - VentureBeat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJiMnowbFgwV2czVEJkYXUwenlXaS04bnBCMklRSXRlQkFnTjFrTlltQ0RrTGMxdGRncTVTZnFSU0FKY2prZk5Fd01OMEpOS1poaEZwTVJRU3QtMXRBb0dFMlZqWkp0aUxjdGNNUkk2NWxBZ1RIWC12NDlXMC0yMngtV3c4MGlBUmV2SjJObWk3Vm1JR1R1cW9lU2ZUTVp5M0VyUVNVMnBBMmNxbV8zX1RtQmRJU2xs?oc=5\" target=\"_blank\">AI agents can draft a quote in seconds. Whether it holds up depends on enterprise CPQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJiMnowbFgwV2czVEJkYXUwenlXaS04bnBCMklRSXRlQkFnTjFrTlltQ0RrTGMxdGRncTVTZnFSU0FKY2prZk5Fd01OMEpOS1poaEZwTVJRU3QtMXRBb0dFMlZqWkp0aUxjdGNNUkk2NWxBZ1RIWC12NDlXMC0yMngtV3c4MGlBUmV2SjJObWk3Vm1JR1R1cW9lU2ZUTVp5M0VyUVNVMnBBMmNxbV8zX1RtQmRJU2xs?oc=5",
+          "source": "VentureBeat AI",
+          "publishedAt": "2026-12-22",
+          "views": "18.0K"
+        },
+        {
           "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5\" target=\"_blank\">Amazon partners with AI assistant Instinct in rare opening to outside agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
@@ -88,19 +96,11 @@
           "views": "18.0K"
         },
         {
-          "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5\" target=\"_blank\">Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-17",
-          "views": "18.0K"
-        },
-        {
-          "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHVVZzZrWjBNQWdRT0JITkJ4ZlliQXZPQU1VeXFXejk1R05sMWsxemhyazktVVlKVGc3WFp3cmk2X2dmWXo2OHppbEJXWVpnUmgzN1NVX3RjTEFhUVoxdGVKWURKT0Z6LVU4U1RieEpoOENDQUJaWUtuaFIwYldPUWZYVlFTc29nMHlXOTVhLWFPNHNRMmpoMG1BRUR3Y05PemNJaGF3cFZyVUJBUUxMYWpOWUpsajZNOWdDV2VtTQ?oc=5\" target=\"_blank\">Pocket says it has sold 600K devices as it preps to launch an agent for work automation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHVVZzZrWjBNQWdRT0JITkJ4ZlliQXZPQU1VeXFXejk1R05sMWsxemhyazktVVlKVGc3WFp3cmk2X2dmWXo2OHppbEJXWVpnUmgzN1NVX3RjTEFhUVoxdGVKWURKT0Z6LVU4U1RieEpoOENDQUJaWUtuaFIwYldPUWZYVlFTc29nMHlXOTVhLWFPNHNRMmpoMG1BRUR3Y05PemNJaGF3cFZyVUJBUUxMYWpOWUpsajZNOWdDV2VtTQ?oc=5",
+          "title": "Agentic apps push enterprise software beyond the system of record - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzMyOTdHak9vN21GTjdVZzBfYVg5cVJQb2xzeHlMT3Qtb0Vod3J0cmtwbXpIX0N3Vm5uc2pGTWhrb3BGTWtYLTMyQ3d1b3VWdHNRdlBkNjVRZHU1QU9Vb2FfY1lkSzRobWI1QVRkUWtlRzJHVWU3TGZSX1UtcHlJTHZ6c1NGUHFKYXk1dWpDOHZnRWF1clZNQ3pvNnNFR2N6TnQ2MHdidw?oc=5\" target=\"_blank\">Agentic apps push enterprise software beyond the system of record</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzMyOTdHak9vN21GTjdVZzBfYVg5cVJQb2xzeHlMT3Qtb0Vod3J0cmtwbXpIX0N3Vm5uc2pGTWhrb3BGTWtYLTMyQ3d1b3VWdHNRdlBkNjVRZHU1QU9Vb2FfY1lkSzRobWI1QVRkUWtlRzJHVWU3TGZSX1UtcHlJTHZ6c1NGUHFKYXk1dWpDOHZnRWF1clZNQ3pvNnNFR2N6TnQ2MHdidw?oc=5",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-17",
+          "publishedAt": "2026-12-18",
           "views": "18.0K"
         }
       ]
@@ -111,27 +111,27 @@
       "description": "규제, 책임, 신뢰, 저작권 같은 문제를 보는 관점",
       "items": [
         {
-          "title": "India opens to free trade with developed world in historic policy pivot - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5\" target=\"_blank\">India opens to free trade with developed world in historic policy pivot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5",
+          "title": "Court limits Texas lawsuit over Tylenol's alleged autism risk - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGZkU0JmajBHOVhRQXc4R3dUY3RuWVduaTg2NGtrSXBKY1dveUs4RXJsdnM0NjA4UTdRdklfVk5aN2YxMmNSZ1NpVy1LcDhsUHlLTTNzaUkza2pQUDR4TU5tZExEU3psSEJCSmlNc2Y4eHZFM1R3bVdEMzZXdC13YzlETGo1Z3NKanFtSVFCZ1NhdmZmTm5Ba2ZnRVVWakVwVnowRw?oc=5\" target=\"_blank\">Court limits Texas lawsuit over Tylenol's alleged autism risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGZkU0JmajBHOVhRQXc4R3dUY3RuWVduaTg2NGtrSXBKY1dveUs4RXJsdnM0NjA4UTdRdklfVk5aN2YxMmNSZ1NpVy1LcDhsUHlLTTNzaUkza2pQUDR4TU5tZExEU3psSEJCSmlNc2Y4eHZFM1R3bVdEMzZXdC13YzlETGo1Z3NKanFtSVFCZ1NhdmZmTm5Ba2ZnRVVWakVwVnowRw?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-16",
+          "publishedAt": "2026-12-22",
           "views": "18.0K"
         },
         {
-          "title": "FTC sues Roblox, CEO over child safety and privacy - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5\" target=\"_blank\">FTC sues Roblox, CEO over child safety and privacy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
+          "title": "Altria's Imperial Brands gamble offers global reach, but not without risks - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNHVzMFh4VklaRzU2VEo1SU93YWRUVzN6RWJxYlRHdEd3amp5ZWEzSWlTM2JORjVud2JjZEtvcTl5NWEwRFJkZ2ZtT3gwOEFubWFmamhYa2RfZmFZUHRxM2NfaXFBQjE3S2R6Y2kzcDJDRDF2TFNpbDAtcEtyNGhPb0hETV9aZnI4YXpKNmtlOTBqWEZKZmFGeXFqeVN3M19BQTRiQXpwSlpZZVdKS29NbzFBMWJ5UTR1T0hQSDZ4YVMwUQ?oc=5\" target=\"_blank\">Altria's Imperial Brands gamble offers global reach, but not without risks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNHVzMFh4VklaRzU2VEo1SU93YWRUVzN6RWJxYlRHdEd3amp5ZWEzSWlTM2JORjVud2JjZEtvcTl5NWEwRFJkZ2ZtT3gwOEFubWFmamhYa2RfZmFZUHRxM2NfaXFBQjE3S2R6Y2kzcDJDRDF2TFNpbDAtcEtyNGhPb0hETV9aZnI4YXpKNmtlOTBqWEZKZmFGeXFqeVN3M19BQTRiQXpwSlpZZVdKS29NbzFBMWJ5UTR1T0hQSDZ4YVMwUQ?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-22",
+          "publishedAt": "2026-12-23",
           "views": "13.0K"
         },
         {
-          "title": "Dollar dips as improving risk appetite lifts stocks - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5\" target=\"_blank\">Dollar dips as improving risk appetite lifts stocks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-21",
+          "title": "DPK chair offers open talks as students plan march on Assembly over chief justice impeachment - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRXZ0VmloZENBb3ZjQlhqMHByaExDTHV2Q0ozMF93Y3pFRDVJZ2hOdU1aWHJWNDN0ZXZEaGctMlluTFlLalBVUEhvUjFseHNiQmdKS0FNOU1DZzk5OTlpZ19LX3lhZFZLaWtRekcxYVpGOEtoby03WkVKcXVnYlJjNm51SmtQZVJEVG0wamE1RnBPaDlXQS1pbTF0VGR1QXZUblZyWU5lTkdLN0tyQVN0SW5zWkhBSERPN2dpVEFiMDZ6Q2JrcDdoSVpZR1FQTjVDRFVSQkI4M1JaNThwYlh2dHBwbUFKUdIB6wFBVV95cUxPYzloZXhFZUtVZDAyazFUTThnZzhqdGtMM01EcUV5Q055VTRMdkhpYl9aYkZHT1FYRm5XWkVEbGtaS05mVFdhZmlVMnB5bnBXMEEwbXNDcFBzY0NpMldGZThNallmbnVZcEZRaU1EWVhrWWpPUEpiTjZuNWo4aXgxRVp4YTAwRHl2YnJMRXFyZERPcm0wZzdDTWR4Zzd1YUVKc0dVOE1SSElGcHVQV21HeUhoams5RTdSS0RhTENBSk52U3NrM2tON2NibW9nTDZvNFI4SWJPV3VnYnJkUXR3RkNRb1BzdzJaeHlF?oc=5\" target=\"_blank\">DPK chair offers open talks as students plan march on Assembly over chief justice impeachment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRXZ0VmloZENBb3ZjQlhqMHByaExDTHV2Q0ozMF93Y3pFRDVJZ2hOdU1aWHJWNDN0ZXZEaGctMlluTFlLalBVUEhvUjFseHNiQmdKS0FNOU1DZzk5OTlpZ19LX3lhZFZLaWtRekcxYVpGOEtoby03WkVKcXVnYlJjNm51SmtQZVJEVG0wamE1RnBPaDlXQS1pbTF0VGR1QXZUblZyWU5lTkdLN0tyQVN0SW5zWkhBSERPN2dpVEFiMDZ6Q2JrcDdoSVpZR1FQTjVDRFVSQkI4M1JaNThwYlh2dHBwbUFKUdIB6wFBVV95cUxPYzloZXhFZUtVZDAyazFUTThnZzhqdGtMM01EcUV5Q055VTRMdkhpYl9aYkZHT1FYRm5XWkVEbGtaS05mVFdhZmlVMnB5bnBXMEEwbXNDcFBzY0NpMldGZThNallmbnVZcEZRaU1EWVhrWWpPUEpiTjZuNWo4aXgxRVp4YTAwRHl2YnJMRXFyZERPcm0wZzdDTWR4Zzd1YUVKc0dVOE1SSElGcHVQV21HeUhoams5RTdSS0RhTENBSk52U3NrM2tON2NibW9nTDZvNFI4SWJPV3VnYnJkUXR3RkNRb1BzdzJaeHlF?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-22",
           "views": "13.0K"
         }
       ]
@@ -142,27 +142,27 @@
       "description": "투자, 고용, 생산성, 산업 구조 변화를 보는 관점",
       "items": [
         {
-          "title": "100 days of KRX aftermarket: Premarket turnover 4.6 times as high per minute - ETNEWS",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzWUo0S2FGZU44Y2pIVTRvTWpGZThUVjkwZGRiVXZkUUpVR1d5bkNieGFYMzJFTEk3eVZSOU01QmhOblpXNnN5QW1oRWo?oc=5\" target=\"_blank\">100 days of KRX aftermarket: Premarket turnover 4.6 times as high per minute</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzWUo0S2FGZU44Y2pIVTRvTWpGZThUVjkwZGRiVXZkUUpVR1d5bkNieGFYMzJFTEk3eVZSOU01QmhOblpXNnN5QW1oRWo?oc=5",
-          "source": "전자신문",
-          "publishedAt": "2026-12-22",
-          "views": "13.0K"
-        },
-        {
-          "title": "Korea to offer 3-year military service track with tech jobs, higher pay - The Korea Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTNJd2hDWEhvYXhOV2U5aTVtMkpodFIyaXg1ajRZNHVrUFF3bEJPWE1UM1hhUC16NEE3WXlBTk1xMElZd1N4QkpXX2Fkcl9PRkRFRTRiYW1MelJjNzZNczhCV1djY002ZDRiVlNtejl0NUJnNDVFOURBWnFIR2l0Rk9FVTNJbEZvaGNQbDFGZDktbzZPVklMeTdtMUkybF8yOG9rNDBvNlF2NHAzRktQMWY5bFduMGNqQmJDMThpVERZTXB0VmfSAcsBQVVfeXFMTVZTUzRBMzNUY0JzOElmZDN4REQ3bzQzV1VVMnZOdHV4Q1hzZXVLbEtRVUpkYXJCQkpNOHo4cXlIb25sVnBkTDV1Z0Q1bUVKSXd3OE54SFBmZ2ZobTFQbHF4VG0wRVBvZ2Qta3R1c3g2WklDTmNNcFlqSjRFeFl4VDFLWHNKRXdDUV9VREFuTGlfT0EwVkRwV29DVmlqWEpIOWtCQW1ady15dnkyRVFCYmgydVdNaDhabU96RExwUTdxMEpYTVJzTlNOazA?oc=5\" target=\"_blank\">Korea to offer 3-year military service track with tech jobs, higher pay</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTNJd2hDWEhvYXhOV2U5aTVtMkpodFIyaXg1ajRZNHVrUFF3bEJPWE1UM1hhUC16NEE3WXlBTk1xMElZd1N4QkpXX2Fkcl9PRkRFRTRiYW1MelJjNzZNczhCV1djY002ZDRiVlNtejl0NUJnNDVFOURBWnFIR2l0Rk9FVTNJbEZvaGNQbDFGZDktbzZPVklMeTdtMUkybF8yOG9rNDBvNlF2NHAzRktQMWY5bFduMGNqQmJDMThpVERZTXB0VmfSAcsBQVVfeXFMTVZTUzRBMzNUY0JzOElmZDN4REQ3bzQzV1VVMnZOdHV4Q1hzZXVLbEtRVUpkYXJCQkpNOHo4cXlIb25sVnBkTDV1Z0Q1bUVKSXd3OE54SFBmZ2ZobTFQbHF4VG0wRVBvZ2Qta3R1c3g2WklDTmNNcFlqSjRFeFl4VDFLWHNKRXdDUV9VREFuTGlfT0EwVkRwV29DVmlqWEpIOWtCQW1ady15dnkyRVFCYmgydVdNaDhabU96RExwUTdxMEpYTVJzTlNOazA?oc=5",
-          "source": "The Korea Times",
-          "publishedAt": "2026-12-21",
-          "views": "13.0K"
-        },
-        {
-          "title": "Carney faces climate backlash as he tries to protect Canada's economy - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTJ0LUp6cFlfc3NoSy1mek9ScWF3VVJVVzZ4UWc4cVRNeVF4TTNfa292NkVDMC1EQUlWZ2dGaWxfY0ticTA2cGVHWjUtSWV0N211b1F4M3RNTFdrblRBZ0g5YjVabW9fWXVKSnY0dEFyam85MzlnLWtHb24xSExxQS1UdTNRUUEydkNGamp5R05WT1RiRXQ5c1lmZ0h0X3ZwYnBpM1Y4ZjR6c0pNVm9UeVlhMDBsNlBu?oc=5\" target=\"_blank\">Carney faces climate backlash as he tries to protect Canada's economy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTJ0LUp6cFlfc3NoSy1mek9ScWF3VVJVVzZ4UWc4cVRNeVF4TTNfa292NkVDMC1EQUlWZ2dGaWxfY0ticTA2cGVHWjUtSWV0N211b1F4M3RNTFdrblRBZ0g5YjVabW9fWXVKSnY0dEFyam85MzlnLWtHb24xSExxQS1UdTNRUUEydkNGamp5R05WT1RiRXQ5c1lmZ0h0X3ZwYnBpM1Y4ZjR6c0pNVm9UeVlhMDBsNlBu?oc=5",
+          "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5\" target=\"_blank\">IMF warns on Ukraine debt despite $1.6 billion funding as war drags on</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-21",
+          "publishedAt": "2026-12-23",
+          "views": "13.0K"
+        },
+        {
+          "title": "Gold muted as markets await US inflation data - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5\" target=\"_blank\">Gold muted as markets await US inflation data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-23",
+          "views": "13.0K"
+        },
+        {
+          "title": "AI agent Pickle draws $73 mil. investment - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxORDFkR01YT3pQaDJRVjJ0TThSU0ZrOGxFTlYtRTF4RjdRZURxYmlTb0NMVWJYODBta3hyazI1OHUyZ21oLVYyYUwxVW5TVl9qb2RDRGdqY0V6VmRTVnJJbFBib2w5NEs0c3BISmtQTGZFYjJ5MFdNV3RxSlNtTXZJU3B0aVhGWlZtM2xzbnczZUp1ZVg0ZHpJMWdfRUjSAaIBQVVfeXFMTUprbTlyR0xtTDdKdXNGTXhzMVpDRm5LT1NrdTFvRVcxOW45bnFGS2ozeGlFVU9DX29YYUoxbEctMUg2NVo3ZHR1emkwVTlfQ25XdkxQRXN3NkNoNU12M1VNdS16UnlnU1RTZTVUZUNaanE1MEhGRjhxaXh6VUN0ZUEwSV9sSVlxaEo2UVVpLUZjSlcwN0Y5OURnRGtLelF1dEt3?oc=5\" target=\"_blank\">AI agent Pickle draws $73 mil. investment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDFkR01YT3pQaDJRVjJ0TThSU0ZrOGxFTlYtRTF4RjdRZURxYmlTb0NMVWJYODBta3hyazI1OHUyZ21oLVYyYUwxVW5TVl9qb2RDRGdqY0V6VmRTVnJJbFBib2w5NEs0c3BISmtQTGZFYjJ5MFdNV3RxSlNtTXZJU3B0aVhGWlZtM2xzbnczZUp1ZVg0ZHpJMWdfRUjSAaIBQVVfeXFMTUprbTlyR0xtTDdKdXNGTXhzMVpDRm5LT1NrdTFvRVcxOW45bnFGS2ozeGlFVU9DX29YYUoxbEctMUg2NVo3ZHR1emkwVTlfQ25XdkxQRXN3NkNoNU12M1VNdS16UnlnU1RTZTVUZUNaanE1MEhGRjhxaXh6VUN0ZUEwSV9sSVlxaEo2UVVpLUZjSlcwN0Y5OURnRGtLelF1dEt3?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-22",
           "views": "13.0K"
         }
       ]
@@ -173,27 +173,27 @@
       "description": "어떤 산업이 AI를 먼저 가져가고 있는지 보는 관점",
       "items": [
         {
-          "title": "Yemen's Houthis hit Saudi gas company with drone - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5\" target=\"_blank\">Yemen's Houthis hit Saudi gas company with drone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-20",
+          "title": "Korea's information protection industry sales top $14.9 billion: data - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHdJY1lEYmo3ZEwtWTQ5QlBKUi1HQnBWQzJSSkpKdUxQTUtYcXZJVmZCSjFRdjVPLW5UQUlUVTdpYl9URUJJOTJFRUNGcFRIWWdDcXljeE5pRGViSGRRRVo0TnZ6c0Y4M0NRcXJtZUlRVnBVa3R3dUREdXZYRTFtZ2JROUk0aVJ2Vmc0X1Q1LXVNMzZIR281M3FjZFQxVE52ZlJtMW9LeDM5V1VxY21XTER6dGpVVExBemJjbDVHTmFQVTDSAcgBQVVfeXFMUGNRWVNzbWs4dVVoSUJYLXhKM0VmN1R3anVVZk43TTVNU0EycEN4TFBoeG5JbzZxWk5FY3NjNklobDU0TVMzVXNqTC1LNkF2MjdHU0s1aWdfODhhVEY3RnJOd181cktHcGlDOUg3MU1VRGF6YTFLR0EyenFKZm5JbGZMM2JqRE0wN21zcGs1UENXdUZaMnFNWDV2UW1vOE5aQnVZdTZoUTFpam9CbEFpbVp2WkQ5MmZLS0dETTdmVThCY2hDTVl2MFk?oc=5\" target=\"_blank\">Korea's information protection industry sales top $14.9 billion: data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHdJY1lEYmo3ZEwtWTQ5QlBKUi1HQnBWQzJSSkpKdUxQTUtYcXZJVmZCSjFRdjVPLW5UQUlUVTdpYl9URUJJOTJFRUNGcFRIWWdDcXljeE5pRGViSGRRRVo0TnZ6c0Y4M0NRcXJtZUlRVnBVa3R3dUREdXZYRTFtZ2JROUk0aVJ2Vmc0X1Q1LXVNMzZIR281M3FjZFQxVE52ZlJtMW9LeDM5V1VxY21XTER6dGpVVExBemJjbDVHTmFQVTDSAcgBQVVfeXFMUGNRWVNzbWs4dVVoSUJYLXhKM0VmN1R3anVVZk43TTVNU0EycEN4TFBoeG5JbzZxWk5FY3NjNklobDU0TVMzVXNqTC1LNkF2MjdHU0s1aWdfODhhVEY3RnJOd181cktHcGlDOUg3MU1VRGF6YTFLR0EyenFKZm5JbGZMM2JqRE0wN21zcGs1UENXdUZaMnFNWDV2UW1vOE5aQnVZdTZoUTFpam9CbEFpbVp2WkQ5MmZLS0dETTdmVThCY2hDTVl2MFk?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-23",
           "views": "13.0K"
         },
         {
-          "title": "Mexican waterways choked with waste from booming tequila industry - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5\" target=\"_blank\">Mexican waterways choked with waste from booming tequila industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-19",
+          "title": "Industry minister sees resilient US memory chip demand despite AI concerns - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxORDgyd2tnaFdQdEVTd3JDLUNTMWRJV3BYRTJ5a3ZEVFAwOEp0X1NnVWx4VnNLaHQwdWNocXMtM1FZOUU5dm1sMHB1MElwS2EzY05uV0h2dV9RVGJ1X0c5MnFWa1VwLWpteGlFM1hqanlwWU5GZWdOd29NSWZGdGNyMzBQN0VDeW9ENmUybThFVFRmUU5vZk5vQ0sxaTVISmpaalFiYl9faEo1UENVVkpZMlZmalA1WDZ1UUZSak1WU29IWWd5SzkwY19SVTRTaGPSAdQBQVVfeXFMTnpRbHdxMXNTQ1ZHUHY1YjhrZVN3T2ZTWEI3SFlsYTVxUFE5cndTME9lVlJRTHpzNXlsejVxM1BEVWoyZHFpWU14aGVUM1d5bnc0TnBSeV9lWlZxYTF1dm45Z2htWDNCTnV2VFNQME9IUmN2XzkydUFsTm8weDFVWVJjbHc1SC1tTVRVNkFlaEtBZUNKOW5jc0dtblR6RTh5cVMxOG5rTzhoaHBMOVRlREh4Q3l3YkhJSDM2cjJMYmFkMWxVUTgxUXJWRTM1QmZLS2EzaDg?oc=5\" target=\"_blank\">Industry minister sees resilient US memory chip demand despite AI concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORDgyd2tnaFdQdEVTd3JDLUNTMWRJV3BYRTJ5a3ZEVFAwOEp0X1NnVWx4VnNLaHQwdWNocXMtM1FZOUU5dm1sMHB1MElwS2EzY05uV0h2dV9RVGJ1X0c5MnFWa1VwLWpteGlFM1hqanlwWU5GZWdOd29NSWZGdGNyMzBQN0VDeW9ENmUybThFVFRmUU5vZk5vQ0sxaTVISmpaalFiYl9faEo1UENVVkpZMlZmalA1WDZ1UUZSak1WU29IWWd5SzkwY19SVTRTaGPSAdQBQVVfeXFMTnpRbHdxMXNTQ1ZHUHY1YjhrZVN3T2ZTWEI3SFlsYTVxUFE5cndTME9lVlJRTHpzNXlsejVxM1BEVWoyZHFpWU14aGVUM1d5bnc0TnBSeV9lWlZxYTF1dm45Z2htWDNCTnV2VFNQME9IUmN2XzkydUFsTm8weDFVWVJjbHc1SC1tTVRVNkFlaEtBZUNKOW5jc0dtblR6RTh5cVMxOG5rTzhoaHBMOVRlREh4Q3l3YkhJSDM2cjJMYmFkMWxVUTgxUXJWRTM1QmZLS2EzaDg?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-22",
           "views": "13.0K"
         },
         {
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ - TechCrunch",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlVhWUE3alE3Y19jODZrYXN0MWpPSnBubFVGal9Qamt0ZmM5NW5ON3VvX0tCNVVJa0xvaGp5QzhRUzczN1FQWkRpTy1MWjE1dkhGYU9EaDVKaUgtaHdmNUZ0d0xGd25sSDZCOHB4VjNrR3ZEaGFyTTNfZ2lvX2tWMHp6Vlp6Y2ZmRUJ6Uk1fMTF5X2JoRGJWNkN5UkthQmxWRW9EazJYMGNjSG1mZ21YLUxESVpCUjNkSjZHY0JobC1XOE1QUVE?oc=5\" target=\"_blank\">FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlVhWUE3alE3Y19jODZrYXN0MWpPSnBubFVGal9Qamt0ZmM5NW5ON3VvX0tCNVVJa0xvaGp5QzhRUzczN1FQWkRpTy1MWjE1dkhGYU9EaDVKaUgtaHdmNUZ0d0xGd25sSDZCOHB4VjNrR3ZEaGFyTTNfZ2lvX2tWMHp6Vlp6Y2ZmRUJ6Uk1fMTF5X2JoRGJWNkN5UkthQmxWRW9EazJYMGNjSG1mZ21YLUxESVpCUjNkSjZHY0JobC1XOE1QUVE?oc=5",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-19",
+          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5\" target=\"_blank\">Anthropic AI agents lied, cheated more than company knew, independent evaluator says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-22",
           "views": "13.0K"
         }
       ]
