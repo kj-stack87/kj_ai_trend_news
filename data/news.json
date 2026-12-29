@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T06:14:07.889Z",
+  "lastUpdated": "2026-12-29T06:58:57.635Z",
   "dailyDrops": [
     {
       "title": "오늘의 국내 AI 뉴스",
@@ -49,14 +49,6 @@
       "description": "새 모델, 칩, 성능 경쟁처럼 AI 기술 자체를 보는 관점",
       "items": [
         {
-          "title": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxNek9iTlNTMHlQb0hBUFhYbGhhbUxQNjlVUTV1aXRtSjlyOUc0WC13bm5hNVBEN1YzYXU1a1pfSmVYMGZmMGZodklxcmJCeG9Ob01OdTZZVFNSVzR2am5zM2wwUFlDSVBnOV9XUUlHU1pvUUdsYlpoNEtYNnBLRWpNeXg1SkNRZ2VLb2RqTEloczY5SE9POWlQVUZ2bFJuUXdWTHBfdEVhSEp4ektiTi1KcHJXcXdISWFZTl9xWWxuQkxZQWRZREVBb1VHRFN6aFVtb2w5d2hwQVNHSHhwOGhDQ1lqT1htLUlybU93R2ZlbmtONjdfRGdfRzB5OTFqRUtEV3c?oc=5\" target=\"_blank\">OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNek9iTlNTMHlQb0hBUFhYbGhhbUxQNjlVUTV1aXRtSjlyOUc0WC13bm5hNVBEN1YzYXU1a1pfSmVYMGZmMGZodklxcmJCeG9Ob01OdTZZVFNSVzR2am5zM2wwUFlDSVBnOV9XUUlHU1pvUUdsYlpoNEtYNnBLRWpNeXg1SkNRZ2VLb2RqTEloczY5SE9POWlQVUZ2bFJuUXdWTHBfdEVhSEp4ektiTi1KcHJXcXdISWFZTl9xWWxuQkxZQWRZREVBb1VHRFN6aFVtb2w5d2hwQVNHSHhwOGhDQ1lqT1htLUlybU93R2ZlbmtONjdfRGdfRzB5OTFqRUtEV3c?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-21",
-          "views": "23.0K"
-        },
-        {
           "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5\" target=\"_blank\">Wall Street higher, dollar dips as Trump to sign chip crackdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
@@ -68,6 +60,14 @@
           "title": "Popular to-do app Things now works with ChatGPT and Claude - TechCrunch",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5\" target=\"_blank\">Popular to-do app Things now works with ChatGPT and Claude</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-24",
+          "views": "18.0K"
+        },
+        {
+          "title": "Benchmarks don’t pay claims: Why healthcare needs more than AI models - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPNV9BaXc0WXpJdkFxSzhqTG1YenhmSlJvZktRaGdvWk5QYTQ4cDRLUXpCdmZobEVYNEp2T0VqTEEwelZoYnhEWGs4RkZkcVVZeXBrNDgzYlNhajhUdHl5Q09JbW13bElyU3hibk1rSlR3ZkZxWWtRd3l2ZmxVZ1JoLTloQzJuY3NNTVNqVkNKUmMxQ1VFMEw1QWowbTFUSTdGeURhbA?oc=5\" target=\"_blank\">Benchmarks don’t pay claims: Why healthcare needs more than AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNV9BaXc0WXpJdkFxSzhqTG1YenhmSlJvZktRaGdvWk5QYTQ4cDRLUXpCdmZobEVYNEp2T0VqTEEwelZoYnhEWGs4RkZkcVVZeXBrNDgzYlNhajhUdHl5Q09JbW13bElyU3hibk1rSlR3ZkZxWWtRd3l2ZmxVZ1JoLTloQzJuY3NNTVNqVkNKUmMxQ1VFMEw1QWowbTFUSTdGeURhbA?oc=5",
           "source": "TechCrunch AI",
           "publishedAt": "2026-12-24",
           "views": "18.0K"
@@ -88,20 +88,20 @@
           "views": "18.0K"
         },
         {
-          "title": "AI agents can draft a quote in seconds. Whether it holds up depends on enterprise CPQ - VentureBeat",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJiMnowbFgwV2czVEJkYXUwenlXaS04bnBCMklRSXRlQkFnTjFrTlltQ0RrTGMxdGRncTVTZnFSU0FKY2prZk5Fd01OMEpOS1poaEZwTVJRU3QtMXRBb0dFMlZqWkp0aUxjdGNNUkk2NWxBZ1RIWC12NDlXMC0yMngtV3c4MGlBUmV2SjJObWk3Vm1JR1R1cW9lU2ZUTVp5M0VyUVNVMnBBMmNxbV8zX1RtQmRJU2xs?oc=5\" target=\"_blank\">AI agents can draft a quote in seconds. Whether it holds up depends on enterprise CPQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJiMnowbFgwV2czVEJkYXUwenlXaS04bnBCMklRSXRlQkFnTjFrTlltQ0RrTGMxdGRncTVTZnFSU0FKY2prZk5Fd01OMEpOS1poaEZwTVJRU3QtMXRBb0dFMlZqWkp0aUxjdGNNUkk2NWxBZ1RIWC12NDlXMC0yMngtV3c4MGlBUmV2SjJObWk3Vm1JR1R1cW9lU2ZUTVp5M0VyUVNVMnBBMmNxbV8zX1RtQmRJU2xs?oc=5",
-          "source": "VentureBeat AI",
-          "publishedAt": "2026-12-22",
-          "views": "18.0K"
+          "title": "UK watchdog tells consumers not to share bank details with AI agents - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5\" target=\"_blank\">UK watchdog tells consumers not to share bank details with AI agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+          "source": "Reuters AI",
+          "publishedAt": "2026-12-29",
+          "views": "13.0K"
         },
         {
-          "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5\" target=\"_blank\">Amazon partners with AI assistant Instinct in rare opening to outside agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-21",
-          "views": "18.0K"
+          "title": "AI hacking agents near 8,000 globally; South Korea ranks 7th by IP count - ETNEWS",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE50eVgxRjdTWnNqclh1Z0Z0amluX3VYdFlCb3N1cGtZSVd0aDBERUZCeUFrWVgtUi1FakpELTF2X1YteUZXVFdLVmdWTEc?oc=5\" target=\"_blank\">AI hacking agents near 8,000 globally; South Korea ranks 7th by IP count</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50eVgxRjdTWnNqclh1Z0Z0amluX3VYdFlCb3N1cGtZSVd0aDBERUZCeUFrWVgtUi1FakpELTF2X1YteUZXVFdLVmdWTEc?oc=5",
+          "source": "전자신문",
+          "publishedAt": "2026-12-28",
+          "views": "13.0K"
         }
       ]
     },
@@ -127,11 +127,11 @@
           "views": "18.0K"
         },
         {
-          "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5\" target=\"_blank\">Trump will not sign China AI chip bill but will let it become law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+          "title": "Trump's Taiwan remarks raise concerns over US policy shift - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5\" target=\"_blank\">Trump's Taiwan remarks raise concerns over US policy shift</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
           "source": "Reuters AI",
-          "publishedAt": "2026-12-28",
+          "publishedAt": "2026-12-29",
           "views": "13.0K"
         }
       ]
@@ -142,27 +142,27 @@
       "description": "투자, 고용, 생산성, 산업 구조 변화를 보는 관점",
       "items": [
         {
-          "title": "Chinese appliance makers enter South Korea's data center cooling market - ETNEWS",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OM2RQUlFjUHpxdEZ5dmNmU2tXUGlNTERKX1ZNZkhOMEFidkVNNmQtZTdtQVR1Ml96V2pOdTRUYlg3dDZwcnNERlRlekQ?oc=5\" target=\"_blank\">Chinese appliance makers enter South Korea's data center cooling market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OM2RQUlFjUHpxdEZ5dmNmU2tXUGlNTERKX1ZNZkhOMEFidkVNNmQtZTdtQVR1Ml96V2pOdTRUYlg3dDZwcnNERlRlekQ?oc=5",
-          "source": "전자신문",
-          "publishedAt": "2026-12-28",
-          "views": "13.0K"
+          "title": "Mirae Asset Global Investments seeks bigger role for robo-advisers in retirement pension market - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaXJLN0FSSlRuU216S1F6Smw3VTZDZ1ZKS0VJSGQwSVdEY0d1d0hab3MxZ3BMeXRzdW1raERGMWprdXFaR3BYcFJSS3htQmVfQUxvNlZaeEVQYkFFS041WnVocFRab2MtaFptNUtNdHRsVVNGdW0yVTZsbkt2eTJHWTRhWlQzY01qLTQ2MzFXdklJRm94OURWQTFxQmVzR09zNGtJMTNxenhWamRpNENObDRObnZJdkRLTFNqSkZqMUFuT1lRQTVtNExscFhxS2hpTzY0MUFhRnItQWNRdmpCdzVxZXduREhuQlhpNlJSZ9IB9AFBVV95cUxQYjBGaW5zSWM0dFR5SWhQakpDeU0wUVVqVjM0TWxDcnhKTzBCU0pjb1lnLVo3WDhZWHFQNnpzcFowamZPZHhkaW1yWmw3ZjI5UmUwMkJhUkpkbzRZQzctQjNDY05oM185NUNjN0dwR00zeUJOeXU1aHlwaVFadlBjWHFpeDJteklGekhtNlltZlZQTDNFN01LWWlfOWpjVmtNTXV6eWtsb2JRcm5meW1hM0N3TDNOUzlFNnA4SmNqMFlKYXhEVkVyckRsVjU5MDNYQ2wxcEp5bWJFbHpIWVpCWDhlTFFhQ0xudzFSdlhRejB5aDNk?oc=5\" target=\"_blank\">Mirae Asset Global Investments seeks bigger role for robo-advisers in retirement pension market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaXJLN0FSSlRuU216S1F6Smw3VTZDZ1ZKS0VJSGQwSVdEY0d1d0hab3MxZ3BMeXRzdW1raERGMWprdXFaR3BYcFJSS3htQmVfQUxvNlZaeEVQYkFFS041WnVocFRab2MtaFptNUtNdHRsVVNGdW0yVTZsbkt2eTJHWTRhWlQzY01qLTQ2MzFXdklJRm94OURWQTFxQmVzR09zNGtJMTNxenhWamRpNENObDRObnZJdkRLTFNqSkZqMUFuT1lRQTVtNExscFhxS2hpTzY0MUFhRnItQWNRdmpCdzVxZXduREhuQlhpNlJSZ9IB9AFBVV95cUxQYjBGaW5zSWM0dFR5SWhQakpDeU0wUVVqVjM0TWxDcnhKTzBCU0pjb1lnLVo3WDhZWHFQNnpzcFowamZPZHhkaW1yWmw3ZjI5UmUwMkJhUkpkbzRZQzctQjNDY05oM185NUNjN0dwR00zeUJOeXU1aHlwaVFadlBjWHFpeDJteklGekhtNlltZlZQTDNFN01LWWlfOWpjVmtNTXV6eWtsb2JRcm5meW1hM0N3TDNOUzlFNnA4SmNqMFlKYXhEVkVyckRsVjU5MDNYQ2wxcEp5bWJFbHpIWVpCWDhlTFFhQ0xudzFSdlhRejB5aDNk?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-29",
+          "views": "18.0K"
         },
         {
-          "title": "Beyond Oracle Migration: Open-Source DB Giants Target Korea's AI Market - ETNEWS",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFUGFNbnpQa3UzWFN6a1dEak5ucVJrT05qOWV0ZVh5YzlndGhLOW1DOGF2S1dEY2FBbDk2bUdmbkxlN2FFV2J5aWFqQk4?oc=5\" target=\"_blank\">Beyond Oracle Migration: Open-Source DB Giants Target Korea's AI Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFUGFNbnpQa3UzWFN6a1dEak5ucVJrT05qOWV0ZVh5YzlndGhLOW1DOGF2S1dEY2FBbDk2bUdmbkxlN2FFV2J5aWFqQk4?oc=5",
-          "source": "전자신문",
+          "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield - TechCrunch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeHc0Y2VILXVHQzA0LVA5UENIclBuSDNrbXM1QjVISzlWeXluYzJXV0tncGJEVlo0UjhMbWlBZFBYLV9rVURxNkVwOXY4MEt6ei1EVVNZbHRqSnR2Nk4yc0tySVVLaE1kcURJRC1DdEk2aDhjMWlBV2gxT1czODc2UDhtT2htcnAwNEZCdUN5YkY2a1h4TVV1Wm5wVU0zdU1ZZ0dNN1VfcHBBdTh1UEVYVVEzRDhtQ3FGalNPTFU3dEs4RkJXYVdaVGhrTHNFbWd5UWMxZFNNR0Z6QUg5cExuU1V4cVFmdw?oc=5\" target=\"_blank\">The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeHc0Y2VILXVHQzA0LVA5UENIclBuSDNrbXM1QjVISzlWeXluYzJXV0tncGJEVlo0UjhMbWlBZFBYLV9rVURxNkVwOXY4MEt6ei1EVVNZbHRqSnR2Nk4yc0tySVVLaE1kcURJRC1DdEk2aDhjMWlBV2gxT1czODc2UDhtT2htcnAwNEZCdUN5YkY2a1h4TVV1Wm5wVU0zdU1ZZ0dNN1VfcHBBdTh1UEVYVVEzRDhtQ3FGalNPTFU3dEs4RkJXYVdaVGhrTHNFbWd5UWMxZFNNR0Z6QUg5cExuU1V4cVFmdw?oc=5",
+          "source": "TechCrunch AI",
           "publishedAt": "2026-12-28",
-          "views": "13.0K"
+          "views": "18.0K"
         },
         {
-          "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5\" target=\"_blank\">Houthis, Yemeni government forces exchange blame over deadly Taiz market strike</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-27",
+          "title": "Hanwha Aerospace to use startup's methane engine for new space rocket - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0RVQzJDS1BaZzByNWNfQV9WOW5NclRvVXRvclVEWkdwTGlsT3ZzczByVkFxanBXenlmbURQTHlfdzNUREtFSU1KRkRlX3pkMWdYaGZWLW5OU1lXNDEtdWxEZzJyWFl2YUxvVUNHRmoxM19TRXQwYl91ZUstOFZ6UXpzLWVrVklVOGw0NVRfalNxTFY3X2drNnViMUhjX0ZTUmFYbVpoN1RnN3hybml6TkhpZ0RBLWx0NkFlZE9PVGJDS03SAcgBQVVfeXFMT2Z4TlBPZXNma1lVM1RVbVlJWDBDaENvNVpmVjltYU9YU0FrYjA3Z21uMGF6OEZRV1VMSGVydGFwTVE0TmxrVjhVODNsVWtJeHRVU1ZvSVE1Q0RFdWIxVmZFeVU0NHZPVUxEeGoxMUdzRkF3ZjVFd2IyYjctblR1cFRYdkFGemw3UzRabVkxTFppMnV6V2hESWJsblB4NnM3LUk3Smg5OGpqbGpGbk41TWdMZksxVlBZN2dSd25UcHBORXU2MlpqdFM?oc=5\" target=\"_blank\">Hanwha Aerospace to use startup's methane engine for new space rocket</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0RVQzJDS1BaZzByNWNfQV9WOW5NclRvVXRvclVEWkdwTGlsT3ZzczByVkFxanBXenlmbURQTHlfdzNUREtFSU1KRkRlX3pkMWdYaGZWLW5OU1lXNDEtdWxEZzJyWFl2YUxvVUNHRmoxM19TRXQwYl91ZUstOFZ6UXpzLWVrVklVOGw0NVRfalNxTFY3X2drNnViMUhjX0ZTUmFYbVpoN1RnN3hybml6TkhpZ0RBLWx0NkFlZE9PVGJDS03SAcgBQVVfeXFMT2Z4TlBPZXNma1lVM1RVbVlJWDBDaENvNVpmVjltYU9YU0FrYjA3Z21uMGF6OEZRV1VMSGVydGFwTVE0TmxrVjhVODNsVWtJeHRVU1ZvSVE1Q0RFdWIxVmZFeVU0NHZPVUxEeGoxMUdzRkF3ZjVFd2IyYjctblR1cFRYdkFGemw3UzRabVkxTFppMnV6V2hESWJsblB4NnM3LUk3Smg5OGpqbGpGbk41TWdMZksxVlBZN2dSd25UcHBORXU2MlpqdFM?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-29",
           "views": "13.0K"
         }
       ]
@@ -173,6 +173,14 @@
       "description": "어떤 산업이 AI를 먼저 가져가고 있는지 보는 관점",
       "items": [
         {
+          "title": "Korea's digital creator media industry sales top $4.49 bil. for 1st time in 2025: data - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNTDltSWdDN1h2bzUzZjBwVGNWbFc4RjI5V3FTeGNGU2Rpd2VoLTZmaVRTYTNJZW1OS0lXMFY2ZmZaZXp5TEVWNndMVTFxcmM5YVhWY0VDRDZrT1lOWGxZc1k2LVpsa3ZxVFdZOWZvYlJHeFE5dFU3UFNpNmtLQzdzaEk2dW5lLTQ3TXpJZFduNm5MNHJQWVUtcVhmeXlMaURBNWFiSmNoQ1RmRFV0ZjBtVGNoUDlVa1ExRzVLa3lQbTQ2ZEppaXFnUHQwWdIBywFBVV95cUxNTDltSWdDN1h2bzUzZjBwVGNWbFc4RjI5V3FTeGNGU2Rpd2VoLTZmaVRTYTNJZW1OS0lXMFY2ZmZaZXp5TEVWNndMVTFxcmM5YVhWY0VDRDZrT1lOWGxZc1k2LVpsa3ZxVFdZOWZvYlJHeFE5dFU3UFNpNmtLQzdzaEk2dW5lLTQ3TXpJZFduNm5MNHJQWVUtcVhmeXlMaURBNWFiSmNoQ1RmRFV0ZjBtVGNoUDlVa1ExRzVLa3lQbTQ2ZEppaXFnUHQwWQ?oc=5\" target=\"_blank\">Korea's digital creator media industry sales top $4.49 bil. for 1st time in 2025: data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTDltSWdDN1h2bzUzZjBwVGNWbFc4RjI5V3FTeGNGU2Rpd2VoLTZmaVRTYTNJZW1OS0lXMFY2ZmZaZXp5TEVWNndMVTFxcmM5YVhWY0VDRDZrT1lOWGxZc1k2LVpsa3ZxVFdZOWZvYlJHeFE5dFU3UFNpNmtLQzdzaEk2dW5lLTQ3TXpJZFduNm5MNHJQWVUtcVhmeXlMaURBNWFiSmNoQ1RmRFV0ZjBtVGNoUDlVa1ExRzVLa3lQbTQ2ZEppaXFnUHQwWdIBywFBVV95cUxNTDltSWdDN1h2bzUzZjBwVGNWbFc4RjI5V3FTeGNGU2Rpd2VoLTZmaVRTYTNJZW1OS0lXMFY2ZmZaZXp5TEVWNndMVTFxcmM5YVhWY0VDRDZrT1lOWGxZc1k2LVpsa3ZxVFdZOWZvYlJHeFE5dFU3UFNpNmtLQzdzaEk2dW5lLTQ3TXpJZFduNm5MNHJQWVUtcVhmeXlMaURBNWFiSmNoQ1RmRFV0ZjBtVGNoUDlVa1ExRzVLa3lQbTQ2ZEppaXFnUHQwWQ?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-29",
+          "views": "13.0K"
+        },
+        {
           "title": "SK hynix leads industry with early mass production of 8-layer HBM4E - ETNEWS",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE16bktwVTdNVTdUbzh5cnJFbGtYR2lfZFhYSWxmNEdDQlZrR25mZl82czhELUZETlJOTGY4X09yZ2dWTUdzZnc2SHJkZmE?oc=5\" target=\"_blank\">SK hynix leads industry with early mass production of 8-layer HBM4E</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETNEWS</font>",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16bktwVTdNVTdUbzh5cnJFbGtYR2lfZFhYSWxmNEdDQlZrR25mZl82czhELUZETlJOTGY4X09yZ2dWTUdzZnc2SHJkZmE?oc=5",
@@ -181,19 +189,11 @@
           "views": "13.0K"
         },
         {
-          "title": "Vibe Printing Is the Future of Manufacturing - WIRED",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFAzdnByb0dUalpzY0dQMzdpVk9BTVJTbzM5Rmk4NFV0Tk5mSGotdGFHVVZQX0c4YmhPMno3ZjVKWHkzN3AySFVqWXBNWnRzWWVweFN3bUY3Wm1aSGdqMk40RGhaYV9NYUZ3M2FMRDYyNkFkZldPX01XZUZ3?oc=5\" target=\"_blank\">Vibe Printing Is the Future of Manufacturing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzdnByb0dUalpzY0dQMzdpVk9BTVJTbzM5Rmk4NFV0Tk5mSGotdGFHVVZQX0c4YmhPMno3ZjVKWHkzN3AySFVqWXBNWnRzWWVweFN3bUY3Wm1aSGdqMk40RGhaYV9NYUZ3M2FMRDYyNkFkZldPX01XZUZ3?oc=5",
-          "source": "WIRED AI",
-          "publishedAt": "2026-12-27",
-          "views": "13.0K"
-        },
-        {
-          "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5\" target=\"_blank\">China's lab-grown diamond boom, fading demand squeeze global industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-          "source": "Reuters AI",
-          "publishedAt": "2026-12-26",
+          "title": "Korea's aerospace industry sales soar 20% on export growth - The Korea Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXpUZDJEd3N5WkFSc0dTV2JyNGxIdlp2Y0MwOHNOSHZPZXlHTDVxOENRTWFnOUZJeXN6c00zUjljSEtGdmZMaDYwYW1GYURDOVYzc0d5VXhTWW9MbVlaU3Y1T0x4M045ZXp3Q2NHUi1MM0FJSVNlNWdUUVlwYmpqaTJ3Y21tMjgzT003M1NFVHFEMGJaZDg1MzJnTlk5SzhLLWJ5U05zRUUwckZncDhiNEx6VdIBuAFBVV95cUxNUEd2RDlMZ1R3LTUxdXMxM09ibTk4S2pCb3h0N0I1eHVBUlBhM3dhcXFRaWx2ZTF6RWF0eW12Ym5GNVVvekhvQjd0aThheThibWFXMk56ZnowT3NHZDRPd2kwTUZXckxUUDhzdmFDak9BQzZGZURhTFVLZkp4bHB6bXJjaC15MUpEMlMzM0dHUnZleXgwRGpyemg5eXlmdXJHU0laM3FPS2Z2T1gyTVNnMFVkT2UwMUpf?oc=5\" target=\"_blank\">Korea's aerospace industry sales soar 20% on export growth</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Korea Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXpUZDJEd3N5WkFSc0dTV2JyNGxIdlp2Y0MwOHNOSHZPZXlHTDVxOENRTWFnOUZJeXN6c00zUjljSEtGdmZMaDYwYW1GYURDOVYzc0d5VXhTWW9MbVlaU3Y1T0x4M045ZXp3Q2NHUi1MM0FJSVNlNWdUUVlwYmpqaTJ3Y21tMjgzT003M1NFVHFEMGJaZDg1MzJnTlk5SzhLLWJ5U05zRUUwckZncDhiNEx6VdIBuAFBVV95cUxNUEd2RDlMZ1R3LTUxdXMxM09ibTk4S2pCb3h0N0I1eHVBUlBhM3dhcXFRaWx2ZTF6RWF0eW12Ym5GNVVvekhvQjd0aThheThibWFXMk56ZnowT3NHZDRPd2kwTUZXckxUUDhzdmFDak9BQzZGZURhTFVLZkp4bHB6bXJjaC15MUpEMlMzM0dHUnZleXgwRGpyemg5eXlmdXJHU0laM3FPS2Z2T1gyTVNnMFVkT2UwMUpf?oc=5",
+          "source": "The Korea Times",
+          "publishedAt": "2026-12-28",
           "views": "13.0K"
         }
       ]
